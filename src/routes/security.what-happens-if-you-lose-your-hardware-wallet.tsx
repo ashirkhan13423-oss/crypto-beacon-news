@@ -11,7 +11,7 @@ import hero from "@/assets/lost-hardware-wallet.jpg";
 
 const PAGE_URL = "https://www.cryptobeacon.site/security/what-happens-if-you-lose-your-hardware-wallet";
 const TITLE = "Lost Hardware Wallet Recovery: What You Need to Know";
-const DESC = "Lost your Ledger or Trezor device? Don't panic. Learn exactly what is safe, what is lost, and the step-by-step recovery process using your seed phrase.";
+const DESC = "Lost your Ledger or Trezor device? Learn why your funds remain safe on-chain, how to recover with your seed phrase, and critical security steps to take.";
 const PUBLISHED = "2026-09-30";
 let MODIFIED = PUBLISHED;
 let keyTakeaway = "Your crypto is not stored inside your hardware wallet; it lives on the blockchain. As long as you have your seed phrase, you can fully recover your funds on a new device.";
@@ -226,7 +226,7 @@ function ArticlePage() {
             Once you have completed your lost hardware wallet recovery, it is vital to ensure your backup strategy is robust. Relying on a single piece of paper can lead to catastrophic loss if there is a fire or flood. The entire security model of hardware wallets relies on the physical security of your seed phrase. If your seed phrase is compromised, your funds can be stolen even if you still have your device; conversely, if your seed phrase is destroyed alongside your device, the funds are gone forever.
           </P>
           <P>
-            Consider upgrading your backup medium. You can review our detailed comparison of <Link to="/security/seed-phrase-storage-steel-vs-paper-vs-metal" className="text-secondary hover:underline decoration-secondary/50 underline-offset-4">seed phrase storage options</Link> to learn how steel plates and commercial metal backups offer significantly more protection against physical damage than standard paper. Metal plates can withstand temperatures well above what a typical house fire produces, and they are impervious to water damage. 
+            Consider upgrading your backup medium. You can review our detailed comparison of <Link to="/security/how-to-store-crypto-seed-phrase-safely" className="text-secondary hover:underline decoration-secondary/50 underline-offset-4">seed phrase storage options</Link> to learn how steel plates and commercial metal backups offer significantly more protection against physical damage than standard paper. Metal plates can withstand temperatures well above what a typical house fire produces, and they are impervious to water damage. 
           </P>
           <P>
             In addition to upgrading your storage medium, consider distributing your backups. Keeping one backup in your home safe and a second backup in a secure off-site location, such as a bank deposit box or a trusted family member's safe, provides redundancy. This ensures that even in the worst-case scenario—where a natural disaster destroys your home—you will not lose access to your cryptocurrency. Always remember: the time to plan your recovery strategy is before you need it, not after the device goes missing.

@@ -422,7 +422,7 @@ function ArticlePage() {
               </h3>
             </Link>
             <Link
-              to="/bitcoin/what-is-the-bitcoin-halving"
+              to="/bitcoin/how-does-bitcoin-halving-work"
               className="block p-lg rounded-lg border border-outline-variant hover:border-secondary transition-all"
             >
               <span className="font-label-caps text-label-caps text-secondary">

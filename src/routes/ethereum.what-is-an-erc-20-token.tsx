@@ -14,8 +14,8 @@ import { FAQ } from "@/components/FAQ";
 import { RelatedArticles } from "@/components/RelatedArticles";
 
 const URL = "https://www.cryptobeacon.site/ethereum/what-is-an-erc-20-token";
-const TITLE = "What is an ERC-20 Token? | CryptoBeacon";
-const DESC = "A deep dive into the ERC-20 standard, the most common type of token on the Ethereum network.";
+const TITLE = "What Is an ERC-20 Token? Standards and Uses Explained";
+const DESC = "A complete technical guide to the ERC-20 token standard on Ethereum. Learn how smart contract tokens function, approval risks, and essential wallet safety.";
 const PUBLISHED = "2026-09-12";
 let MODIFIED = PUBLISHED;
 let keyTakeaway = "";

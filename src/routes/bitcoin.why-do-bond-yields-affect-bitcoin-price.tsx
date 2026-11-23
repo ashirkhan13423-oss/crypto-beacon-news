@@ -12,9 +12,8 @@ import { FAQ } from "@/components/FAQ";
 import { RelatedArticles } from "@/components/RelatedArticles";
 
 const URL = "https://www.cryptobeacon.site/bitcoin/why-do-bond-yields-affect-bitcoin-price";
-const TITLE = "Why Do Falling Bond Yields Affect Bitcoin's Price? | CryptoBeacon";
-const DESC =
-  "Why do bond yields affect bitcoin price: a macroeconomic look at treasury yields, opportunity cost, risk-free returns, and capital flows to digital assets.";
+const TITLE = "Why Do Falling Bond Yields Affect Bitcoin Price Action?";
+const DESC = "Explore the macroeconomic relationship between Treasury yields and Bitcoin price action. Understand risk-free rates, opportunity cost, and global capital flows.";
 const PUBLISHED = "2026-08-30";
 let MODIFIED = PUBLISHED;
 let keyTakeaway = "";

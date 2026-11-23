@@ -92,6 +92,10 @@ function AuthorPage() {
             <p className="font-body-md text-body-md text-on-surface-variant">
               Writes about cryptocurrency security, self-custody, macro analysis, and regulatory policy at CryptoBeacon.
             </p>
+            {/* TODO: Owner to supply verified professional background details, certifications, and academic or industry history */}
+            <p className="font-body-sm text-body-sm text-on-surface-variant mt-xs italic">
+              {/* TODO: Add professional bio summary */}
+            </p>
           </div>
         </header>
 

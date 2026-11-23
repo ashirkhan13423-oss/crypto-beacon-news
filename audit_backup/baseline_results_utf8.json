@@ -1,0 +1,1066 @@
+{
+  "wordCounts": [
+    {
+      "url": "/ethereum/ethereum-layer-2-scaling-rollups-explained",
+      "file": "ethereum.ethereum-layer-2-scaling-rollups-explained.tsx",
+      "wordCount": 0
+    },
+    {
+      "url": "/altcoins",
+      "file": "altcoins.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/bitcoin",
+      "file": "bitcoin.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/defi",
+      "file": "defi.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/etfs",
+      "file": "etfs.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/ethereum",
+      "file": "ethereum.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/glossary",
+      "file": "glossary.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/guides",
+      "file": "guides.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/learn",
+      "file": "learn.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/news",
+      "file": "news.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/security",
+      "file": "security.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/taxes",
+      "file": "taxes.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/news/bitcoin-jobs-report-etf-inflows-september-2026",
+      "file": "news.bitcoin-jobs-report-etf-inflows-september-2026.tsx",
+      "wordCount": 8
+    },
+    {
+      "url": "/news/liquid-network-hack-4000-btc-withdrawal",
+      "file": "news.liquid-network-hack-4000-btc-withdrawal.tsx",
+      "wordCount": 8
+    },
+    {
+      "url": "/security/common-crypto-scams",
+      "file": "security.common-crypto-scams.tsx",
+      "wordCount": 90
+    },
+    {
+      "url": "/security/two-factor-authentication-for-crypto",
+      "file": "security.two-factor-authentication-for-crypto.tsx",
+      "wordCount": 93
+    },
+    {
+      "url": "/security/exchange-account-security",
+      "file": "security.exchange-account-security.tsx",
+      "wordCount": 97
+    },
+    {
+      "url": "/security/crypto-security-hub",
+      "file": "security.crypto-security-hub.tsx",
+      "wordCount": 106
+    },
+    {
+      "url": "/security/how-to-identify-a-fake-crypto-website",
+      "file": "security.how-to-identify-a-fake-crypto-website.tsx",
+      "wordCount": 112
+    },
+    {
+      "url": "/security/how-crypto-phishing-scams-work",
+      "file": "security.how-crypto-phishing-scams-work.tsx",
+      "wordCount": 137
+    },
+    {
+      "url": "/ethereum/ethereum-complete-beginners-guide",
+      "file": "ethereum.ethereum-complete-beginners-guide.tsx",
+      "wordCount": 139
+    },
+    {
+      "url": "/guides/crypto-regulation-hub",
+      "file": "guides.crypto-regulation-hub.tsx",
+      "wordCount": 148
+    },
+    {
+      "url": "/bitcoin/common-bitcoin-wallet-scams",
+      "file": "bitcoin.common-bitcoin-wallet-scams.tsx",
+      "wordCount": 154
+    },
+    {
+      "url": "/corrections",
+      "file": "corrections.tsx",
+      "wordCount": 184
+    },
+    {
+      "url": "/ethereum/ethereum-validators-explained",
+      "file": "ethereum.ethereum-validators-explained.tsx",
+      "wordCount": 193
+    },
+    {
+      "url": "/security/fake-wallet-apps-explained",
+      "file": "security.fake-wallet-apps-explained.tsx",
+      "wordCount": 217
+    },
+    {
+      "url": "/contact",
+      "file": "contact.tsx",
+      "wordCount": 220
+    },
+    {
+      "url": "/security/what-to-do-if-your-crypto-wallet-is-hacked",
+      "file": "security.what-to-do-if-your-crypto-wallet-is-hacked.tsx",
+      "wordCount": 245
+    },
+    {
+      "url": "/guides/how-to-read-a-blockchain-explorer-etherscan",
+      "file": "guides.how-to-read-a-blockchain-explorer-etherscan.tsx",
+      "wordCount": 257
+    },
+    {
+      "url": "/bitcoin/coinbase-vs-kraken-vs-binance-exchange-comparison",
+      "file": "bitcoin.coinbase-vs-kraken-vs-binance-exchange-comparison.tsx",
+      "wordCount": 258
+    },
+    {
+      "url": "/guides/how-to-move-crypto-from-coinbase-to-hardware-wallet",
+      "file": "guides.how-to-move-crypto-from-coinbase-to-hardware-wallet.tsx",
+      "wordCount": 261
+    },
+    {
+      "url": "/guides/stablecoin-regulation-explained",
+      "file": "guides.stablecoin-regulation-explained.tsx",
+      "wordCount": 264
+    },
+    {
+      "url": "/altcoins/what-is-an-altcoin",
+      "file": "altcoins.what-is-an-altcoin.tsx",
+      "wordCount": 266
+    },
+    {
+      "url": "/bitcoin/bitcoin-wallets-complete-guide",
+      "file": "bitcoin.bitcoin-wallets-complete-guide.tsx",
+      "wordCount": 270
+    },
+    {
+      "url": "/guides/what-is-a-crypto-cold-wallet-do-you-need-one",
+      "file": "guides.what-is-a-crypto-cold-wallet-do-you-need-one.tsx",
+      "wordCount": 270
+    },
+    {
+      "url": "/guides/how-to-verify-a-crypto-wallet-address",
+      "file": "guides.how-to-verify-a-crypto-wallet-address.tsx",
+      "wordCount": 274
+    },
+    {
+      "url": "/altcoins/what-is-an-ai-crypto-token",
+      "file": "altcoins.what-is-an-ai-crypto-token.tsx",
+      "wordCount": 276
+    },
+    {
+      "url": "/guides/custodial-vs-non-custodial-wallets-explained",
+      "file": "guides.custodial-vs-non-custodial-wallets-explained.tsx",
+      "wordCount": 279
+    },
+    {
+      "url": "/guides/what-is-gas-fee-optimization-when-to-send",
+      "file": "guides.what-is-gas-fee-optimization-when-to-send.tsx",
+      "wordCount": 279
+    },
+    {
+      "url": "/guides/what-is-a-smart-contract-explained",
+      "file": "guides.what-is-a-smart-contract-explained.tsx",
+      "wordCount": 285
+    },
+    {
+      "url": "/ethereum/what-is-an-erc-20-token",
+      "file": "ethereum.what-is-an-erc-20-token.tsx",
+      "wordCount": 289
+    },
+    {
+      "url": "/author",
+      "file": "author.tsx",
+      "wordCount": 291
+    },
+    {
+      "url": "/ethereum/how-does-ethereum-staking-work",
+      "file": "ethereum.how-does-ethereum-staking-work.tsx",
+      "wordCount": 291
+    },
+    {
+      "url": "/news/what-is-on-chain-trading-vs-exchange",
+      "file": "news.what-is-on-chain-trading-vs-exchange.tsx",
+      "wordCount": 295
+    },
+    {
+      "url": "/altcoins/why-do-meme-coins-have-value",
+      "file": "altcoins.why-do-meme-coins-have-value.tsx",
+      "wordCount": 297
+    },
+    {
+      "url": "/affiliate-disclosure",
+      "file": "affiliate-disclosure.tsx",
+      "wordCount": 300
+    },
+    {
+      "url": "/disclaimer",
+      "file": "disclaimer.tsx",
+      "wordCount": 302
+    },
+    {
+      "url": "/guides/how-cryptocurrency-regulation-works",
+      "file": "guides.how-cryptocurrency-regulation-works.tsx",
+      "wordCount": 305
+    },
+    {
+      "url": "/news/ethereum-merge-two-years-later",
+      "file": "news.ethereum-merge-two-years-later.tsx",
+      "wordCount": 306
+    },
+    {
+      "url": "/news/bitcoin-rally-august-2026",
+      "file": "news.bitcoin-rally-august-2026.tsx",
+      "wordCount": 310
+    },
+    {
+      "url": "/security/what-is-a-crypto-atm-are-they-safe",
+      "file": "security.what-is-a-crypto-atm-are-they-safe.tsx",
+      "wordCount": 311
+    },
+    {
+      "url": "/bitcoin/what-happens-if-you-lose-your-seed-phrase",
+      "file": "bitcoin.what-happens-if-you-lose-your-seed-phrase.tsx",
+      "wordCount": 316
+    },
+    {
+      "url": "/ethereum/ethereum-vs-bitcoin",
+      "file": "ethereum.ethereum-vs-bitcoin.tsx",
+      "wordCount": 316
+    },
+    {
+      "url": "/security/how-to-spot-a-fake-crypto-wallet-app",
+      "file": "security.how-to-spot-a-fake-crypto-wallet-app.tsx",
+      "wordCount": 316
+    },
+    {
+      "url": "/editorial-policy",
+      "file": "editorial-policy.tsx",
+      "wordCount": 320
+    },
+    {
+      "url": "/bitcoin/why-bitcoin-mining-uses-so-much-energy",
+      "file": "bitcoin.why-bitcoin-mining-uses-so-much-energy.tsx",
+      "wordCount": 323
+    },
+    {
+      "url": "/news/why-are-crypto-atms-everywhere",
+      "file": "news.why-are-crypto-atms-everywhere.tsx",
+      "wordCount": 324
+    },
+    {
+      "url": "/guides/crypto-regulation-explained-for-beginners",
+      "file": "guides.crypto-regulation-explained-for-beginners.tsx",
+      "wordCount": 329
+    },
+    {
+      "url": "/security/what-is-a-seed-phrase",
+      "file": "security.what-is-a-seed-phrase.tsx",
+      "wordCount": 330
+    },
+    {
+      "url": "/security/address-poisoning-scams-how-they-work",
+      "file": "security.address-poisoning-scams-how-they-work.tsx",
+      "wordCount": 345
+    },
+    {
+      "url": "/security/private-key-vs-seed-phrase",
+      "file": "security.private-key-vs-seed-phrase.tsx",
+      "wordCount": 353
+    },
+    {
+      "url": "/guides/what-is-kyc-in-cryptocurrency",
+      "file": "guides.what-is-kyc-in-cryptocurrency.tsx",
+      "wordCount": 354
+    },
+    {
+      "url": "/security/sim-swap-attacks-crypto-prevention",
+      "file": "security.sim-swap-attacks-crypto-prevention.tsx",
+      "wordCount": 354
+    },
+    {
+      "url": "/guides/crypto-regulation-vs-cryptocurrency-ban",
+      "file": "guides.crypto-regulation-vs-cryptocurrency-ban.tsx",
+      "wordCount": 357
+    },
+    {
+      "url": "/guides/cryptocurrency-taxes-explained",
+      "file": "guides.cryptocurrency-taxes-explained.tsx",
+      "wordCount": 361
+    },
+    {
+      "url": "/guides/why-crypto-regulation-matters",
+      "file": "guides.why-crypto-regulation-matters.tsx",
+      "wordCount": 376
+    },
+    {
+      "url": "/ethereum/ethereum-transaction-fees-explained",
+      "file": "ethereum.ethereum-transaction-fees-explained.tsx",
+      "wordCount": 380
+    },
+    {
+      "url": "/guides/how-crypto-exchanges-are-regulated",
+      "file": "guides.how-crypto-exchanges-are-regulated.tsx",
+      "wordCount": 383
+    },
+    {
+      "url": "/security/how-to-check-if-smart-contract-is-safe",
+      "file": "security.how-to-check-if-smart-contract-is-safe.tsx",
+      "wordCount": 384
+    },
+    {
+      "url": "/ethereum/proof-of-stake-explained",
+      "file": "ethereum.proof-of-stake-explained.tsx",
+      "wordCount": 385
+    },
+    {
+      "url": "/about",
+      "file": "about.tsx",
+      "wordCount": 393
+    },
+    {
+      "url": "/ethereum/how-ethereum-works",
+      "file": "ethereum.how-ethereum-works.tsx",
+      "wordCount": 406
+    },
+    {
+      "url": "/security/fake-airdrop-scams-explained",
+      "file": "security.fake-airdrop-scams-explained.tsx",
+      "wordCount": 412
+    },
+    {
+      "url": "/ethereum/ethereum-wallets-explained",
+      "file": "ethereum.ethereum-wallets-explained.tsx",
+      "wordCount": 420
+    },
+    {
+      "url": "/guides/what-is-aml-in-crypto",
+      "file": "guides.what-is-aml-in-crypto.tsx",
+      "wordCount": 420
+    },
+    {
+      "url": "/ethereum/what-is-ethereum",
+      "file": "ethereum.what-is-ethereum.tsx",
+      "wordCount": 443
+    },
+    {
+      "url": "/bitcoin/bitcoin-address-vs-wallet-address",
+      "file": "bitcoin.bitcoin-address-vs-wallet-address.tsx",
+      "wordCount": 449
+    },
+    {
+      "url": "/security/crypto-wallet-drainer-scams-explained",
+      "file": "security.crypto-wallet-drainer-scams-explained.tsx",
+      "wordCount": 490
+    },
+    {
+      "url": "/guides/hot-wallets-vs-cold-wallets-explained",
+      "file": "guides.hot-wallets-vs-cold-wallets-explained.tsx",
+      "wordCount": 498
+    },
+    {
+      "url": "/guides/what-is-a-private-key",
+      "file": "guides.what-is-a-private-key.tsx",
+      "wordCount": 513
+    },
+    {
+      "url": "/bitcoin/how-bitcoin-wallets-work",
+      "file": "bitcoin.how-bitcoin-wallets-work.tsx",
+      "wordCount": 517
+    },
+    {
+      "url": "/guides/crypto-portfolio-rebalancing-explained",
+      "file": "guides.crypto-portfolio-rebalancing-explained.tsx",
+      "wordCount": 546
+    },
+    {
+      "url": "/guides/crypto-dollar-cost-averaging-explained",
+      "file": "guides.crypto-dollar-cost-averaging-explained.tsx",
+      "wordCount": 565
+    },
+    {
+      "url": "/guides/what-is-a-wallet-address",
+      "file": "guides.what-is-a-wallet-address.tsx",
+      "wordCount": 575
+    },
+    {
+      "url": "/bitcoin/what-is-a-bitcoin-seed-phrase",
+      "file": "bitcoin.what-is-a-bitcoin-seed-phrase.tsx",
+      "wordCount": 576
+    },
+    {
+      "url": "/news/standard-chartered-uae-institutional-bitcoin-ether-trading",
+      "file": "news.standard-chartered-uae-institutional-bitcoin-ether-trading.tsx",
+      "wordCount": 591
+    },
+    {
+      "url": "/bitcoin/what-is-a-bitcoin-wallet",
+      "file": "bitcoin.what-is-a-bitcoin-wallet.tsx",
+      "wordCount": 608
+    },
+    {
+      "url": "/terms",
+      "file": "terms.tsx",
+      "wordCount": 612
+    },
+    {
+      "url": "/security/how-to-revoke-token-approvals-metamask",
+      "file": "security.how-to-revoke-token-approvals-metamask.tsx",
+      "wordCount": 618
+    },
+    {
+      "url": "/security/how-to-verify-a-crypto-transaction",
+      "file": "security.how-to-verify-a-crypto-transaction.tsx",
+      "wordCount": 626
+    },
+    {
+      "url": "/security/how-to-spot-a-rug-pull",
+      "file": "security.how-to-spot-a-rug-pull.tsx",
+      "wordCount": 627
+    },
+    {
+      "url": "/security/defi-risks-explained",
+      "file": "security.defi-risks-explained.tsx",
+      "wordCount": 628
+    },
+    {
+      "url": "/bitcoin/what-is-the-bitcoin-halving",
+      "file": "bitcoin.what-is-the-bitcoin-halving.tsx",
+      "wordCount": 630
+    },
+    {
+      "url": "/ethereum/what-are-gas-fees-how-to-save",
+      "file": "ethereum.what-are-gas-fees-how-to-save.tsx",
+      "wordCount": 637
+    },
+    {
+      "url": "/news/symbiosis-bitcoin-bridge-exploit-sybtc-unbacked-mint",
+      "file": "news.symbiosis-bitcoin-bridge-exploit-sybtc-unbacked-mint.tsx",
+      "wordCount": 640
+    },
+    {
+      "url": "/guides/how-to-read-a-block-explorer",
+      "file": "guides.how-to-read-a-block-explorer.tsx",
+      "wordCount": 645
+    },
+    {
+      "url": "/guides/exchange-or-personal-wallet-crypto-storage",
+      "file": "guides.exchange-or-personal-wallet-crypto-storage.tsx",
+      "wordCount": 646
+    },
+    {
+      "url": "/bitcoin/why-do-bond-yields-affect-bitcoin-price",
+      "file": "bitcoin.why-do-bond-yields-affect-bitcoin-price.tsx",
+      "wordCount": 653
+    },
+    {
+      "url": "/guides/how-to-read-crypto-news-without-hype",
+      "file": "guides.how-to-read-crypto-news-without-hype.tsx",
+      "wordCount": 654
+    },
+    {
+      "url": "/ethereum/how-to-convert-bitcoin-to-ethereum",
+      "file": "ethereum.how-to-convert-bitcoin-to-ethereum.tsx",
+      "wordCount": 658
+    },
+    {
+      "url": "/ethereum/what-is-defi-decentralized-finance",
+      "file": "ethereum.what-is-defi-decentralized-finance.tsx",
+      "wordCount": 666
+    },
+    {
+      "url": "/guides/what-is-a-stablecoin",
+      "file": "guides.what-is-a-stablecoin.tsx",
+      "wordCount": 667
+    },
+    {
+      "url": "/bitcoin/bitcoin-lightning-network-explained",
+      "file": "bitcoin.bitcoin-lightning-network-explained.tsx",
+      "wordCount": 672
+    },
+    {
+      "url": "/guides/what-is-a-crypto-wallet-address",
+      "file": "guides.what-is-a-crypto-wallet-address.tsx",
+      "wordCount": 677
+    },
+    {
+      "url": "/bitcoin/how-does-bitcoin-halving-work",
+      "file": "bitcoin.how-does-bitcoin-halving-work.tsx",
+      "wordCount": 685
+    },
+    {
+      "url": "/privacy",
+      "file": "privacy.tsx",
+      "wordCount": 689
+    },
+    {
+      "url": "/ethereum/what-is-ethereum-staking",
+      "file": "ethereum.what-is-ethereum-staking.tsx",
+      "wordCount": 691
+    },
+    {
+      "url": "/ethereum/can-you-send-bitcoin-to-an-ethereum-address",
+      "file": "ethereum.can-you-send-bitcoin-to-an-ethereum-address.tsx",
+      "wordCount": 694
+    },
+    {
+      "url": "/news/liquid-network-3400-btc-returned-320-million-incident",
+      "file": "news.liquid-network-3400-btc-returned-320-million-incident.tsx",
+      "wordCount": 706
+    },
+    {
+      "url": "/guides/not-your-keys-not-your-coins-meaning",
+      "file": "guides.not-your-keys-not-your-coins-meaning.tsx",
+      "wordCount": 720
+    },
+    {
+      "url": "/news/what-is-the-clarity-act-crypto",
+      "file": "news.what-is-the-clarity-act-crypto.tsx",
+      "wordCount": 735
+    },
+    {
+      "url": "/bitcoin/what-is-a-bitcoin-node",
+      "file": "bitcoin.what-is-a-bitcoin-node.tsx",
+      "wordCount": 749
+    },
+    {
+      "url": "/ethereum/what-is-a-smart-contract",
+      "file": "ethereum.what-is-a-smart-contract.tsx",
+      "wordCount": 756
+    },
+    {
+      "url": "/bitcoin/how-do-bitcoin-etfs-affect-price",
+      "file": "bitcoin.how-do-bitcoin-etfs-affect-price.tsx",
+      "wordCount": 770
+    },
+    {
+      "url": "/bitcoin/what-is-bitcoin-mining",
+      "file": "bitcoin.what-is-bitcoin-mining.tsx",
+      "wordCount": 783
+    },
+    {
+      "url": "/news/should-cryptocurrency-be-regulated",
+      "file": "news.should-cryptocurrency-be-regulated.tsx",
+      "wordCount": 801
+    },
+    {
+      "url": "/security/what-happens-if-you-lose-your-hardware-wallet",
+      "file": "security.what-happens-if-you-lose-your-hardware-wallet.tsx",
+      "wordCount": 809
+    },
+    {
+      "url": "/guides/what-is-a-short-squeeze-crypto-explained",
+      "file": "guides.what-is-a-short-squeeze-crypto-explained.tsx",
+      "wordCount": 813
+    },
+    {
+      "url": "/security/is-this-airdrop-a-scam",
+      "file": "security.is-this-airdrop-a-scam.tsx",
+      "wordCount": 816
+    },
+    {
+      "url": "/ethereum/how-to-stake-eth-on-lido-vs-rocketpool",
+      "file": "ethereum.how-to-stake-eth-on-lido-vs-rocketpool.tsx",
+      "wordCount": 849
+    },
+    {
+      "url": "/guides/why-governments-regulate-cryptocurrency",
+      "file": "guides.why-governments-regulate-cryptocurrency.tsx",
+      "wordCount": 849
+    },
+    {
+      "url": "/guides/hardware-wallet-comparison-guide",
+      "file": "guides.hardware-wallet-comparison-guide.tsx",
+      "wordCount": 863
+    },
+    {
+      "url": "/guides/why-bitcoin-price-moves-more-than-stocks",
+      "file": "guides.why-bitcoin-price-moves-more-than-stocks.tsx",
+      "wordCount": 869
+    },
+    {
+      "url": "/guides/crypto-tax-basics-for-beginners",
+      "file": "guides.crypto-tax-basics-for-beginners.tsx",
+      "wordCount": 889
+    },
+    {
+      "url": "/guides/what-is-a-blockchain-fork",
+      "file": "guides.what-is-a-blockchain-fork.tsx",
+      "wordCount": 892
+    },
+    {
+      "url": "/security/how-to-revoke-smart-contract-approvals",
+      "file": "security.how-to-revoke-smart-contract-approvals.tsx",
+      "wordCount": 899
+    },
+    {
+      "url": "/guides/how-to-set-up-metamask-step-by-step",
+      "file": "guides.how-to-set-up-metamask-step-by-step.tsx",
+      "wordCount": 900
+    },
+    {
+      "url": "/security/hardware-wallet-mistakes-to-avoid",
+      "file": "security.hardware-wallet-mistakes-to-avoid.tsx",
+      "wordCount": 903
+    },
+    {
+      "url": "/security/seed-phrase-storage-steel-vs-paper-vs-metal",
+      "file": "security.seed-phrase-storage-steel-vs-paper-vs-metal.tsx",
+      "wordCount": 907
+    },
+    {
+      "url": "/bitcoin/how-to-buy-your-first-bitcoin-safely",
+      "file": "bitcoin.how-to-buy-your-first-bitcoin-safely.tsx",
+      "wordCount": 957
+    },
+    {
+      "url": "/guides/coin-vs-token-difference",
+      "file": "guides.coin-vs-token-difference.tsx",
+      "wordCount": 969
+    },
+    {
+      "url": "/news/oil-above-100-bitcoin-crypto-cpi-impact",
+      "file": "news.oil-above-100-bitcoin-crypto-cpi-impact.tsx",
+      "wordCount": 997
+    },
+    {
+      "url": "/bitcoin/how-to-send-bitcoin-safely",
+      "file": "bitcoin.how-to-send-bitcoin-safely.tsx",
+      "wordCount": 1000
+    },
+    {
+      "url": "/bitcoin/when-is-the-bitcoin-halving",
+      "file": "bitcoin.when-is-the-bitcoin-halving.tsx",
+      "wordCount": 1038
+    },
+    {
+      "url": "/guides/what-it-means-when-exchange-pauses-withdrawals",
+      "file": "guides.what-it-means-when-exchange-pauses-withdrawals.tsx",
+      "wordCount": 1042
+    },
+    {
+      "url": "/news/trezor-brevo-phishing-email-breach-2026",
+      "file": "news.trezor-brevo-phishing-email-breach-2026.tsx",
+      "wordCount": 1089
+    },
+    {
+      "url": "/security/how-to-avoid-crypto-phishing-scams",
+      "file": "security.how-to-avoid-crypto-phishing-scams.tsx",
+      "wordCount": 1134
+    },
+    {
+      "url": "/news/bitcoin-september-rally-macro-test",
+      "file": "news.bitcoin-september-rally-macro-test.tsx",
+      "wordCount": 1418
+    },
+    {
+      "url": "/news/bitcoin-etf-outflows-hawkish-fed-speech-crypto-rally",
+      "file": "news.bitcoin-etf-outflows-hawkish-fed-speech-crypto-rally.tsx",
+      "wordCount": 1525
+    },
+    {
+      "url": "/security/how-to-store-crypto-seed-phrase-safely",
+      "file": "security.how-to-store-crypto-seed-phrase-safely.tsx",
+      "wordCount": 1578
+    }
+  ],
+  "duplicateParagraphs": {
+    "local": [],
+    "global": []
+  },
+  "nearDuplicatePairs": [],
+  "thinContent": [
+    {
+      "url": "/about",
+      "file": "about.tsx",
+      "wordCount": 393
+    },
+    {
+      "url": "/affiliate-disclosure",
+      "file": "affiliate-disclosure.tsx",
+      "wordCount": 300
+    },
+    {
+      "url": "/altcoins",
+      "file": "altcoins.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/altcoins/what-is-an-ai-crypto-token",
+      "file": "altcoins.what-is-an-ai-crypto-token.tsx",
+      "wordCount": 276
+    },
+    {
+      "url": "/altcoins/what-is-an-altcoin",
+      "file": "altcoins.what-is-an-altcoin.tsx",
+      "wordCount": 266
+    },
+    {
+      "url": "/altcoins/why-do-meme-coins-have-value",
+      "file": "altcoins.why-do-meme-coins-have-value.tsx",
+      "wordCount": 297
+    },
+    {
+      "url": "/author",
+      "file": "author.tsx",
+      "wordCount": 291
+    },
+    {
+      "url": "/bitcoin/bitcoin-wallets-complete-guide",
+      "file": "bitcoin.bitcoin-wallets-complete-guide.tsx",
+      "wordCount": 270
+    },
+    {
+      "url": "/bitcoin/coinbase-vs-kraken-vs-binance-exchange-comparison",
+      "file": "bitcoin.coinbase-vs-kraken-vs-binance-exchange-comparison.tsx",
+      "wordCount": 258
+    },
+    {
+      "url": "/bitcoin/common-bitcoin-wallet-scams",
+      "file": "bitcoin.common-bitcoin-wallet-scams.tsx",
+      "wordCount": 154
+    },
+    {
+      "url": "/bitcoin",
+      "file": "bitcoin.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/bitcoin/what-happens-if-you-lose-your-seed-phrase",
+      "file": "bitcoin.what-happens-if-you-lose-your-seed-phrase.tsx",
+      "wordCount": 316
+    },
+    {
+      "url": "/bitcoin/why-bitcoin-mining-uses-so-much-energy",
+      "file": "bitcoin.why-bitcoin-mining-uses-so-much-energy.tsx",
+      "wordCount": 323
+    },
+    {
+      "url": "/contact",
+      "file": "contact.tsx",
+      "wordCount": 220
+    },
+    {
+      "url": "/corrections",
+      "file": "corrections.tsx",
+      "wordCount": 184
+    },
+    {
+      "url": "/defi",
+      "file": "defi.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/disclaimer",
+      "file": "disclaimer.tsx",
+      "wordCount": 302
+    },
+    {
+      "url": "/editorial-policy",
+      "file": "editorial-policy.tsx",
+      "wordCount": 320
+    },
+    {
+      "url": "/etfs",
+      "file": "etfs.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/ethereum/ethereum-complete-beginners-guide",
+      "file": "ethereum.ethereum-complete-beginners-guide.tsx",
+      "wordCount": 139
+    },
+    {
+      "url": "/ethereum/ethereum-layer-2-scaling-rollups-explained",
+      "file": "ethereum.ethereum-layer-2-scaling-rollups-explained.tsx",
+      "wordCount": 0
+    },
+    {
+      "url": "/ethereum/ethereum-transaction-fees-explained",
+      "file": "ethereum.ethereum-transaction-fees-explained.tsx",
+      "wordCount": 380
+    },
+    {
+      "url": "/ethereum/ethereum-validators-explained",
+      "file": "ethereum.ethereum-validators-explained.tsx",
+      "wordCount": 193
+    },
+    {
+      "url": "/ethereum/ethereum-vs-bitcoin",
+      "file": "ethereum.ethereum-vs-bitcoin.tsx",
+      "wordCount": 316
+    },
+    {
+      "url": "/ethereum/how-does-ethereum-staking-work",
+      "file": "ethereum.how-does-ethereum-staking-work.tsx",
+      "wordCount": 291
+    },
+    {
+      "url": "/ethereum/proof-of-stake-explained",
+      "file": "ethereum.proof-of-stake-explained.tsx",
+      "wordCount": 385
+    },
+    {
+      "url": "/ethereum",
+      "file": "ethereum.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/ethereum/what-is-an-erc-20-token",
+      "file": "ethereum.what-is-an-erc-20-token.tsx",
+      "wordCount": 289
+    },
+    {
+      "url": "/glossary",
+      "file": "glossary.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/guides/crypto-regulation-explained-for-beginners",
+      "file": "guides.crypto-regulation-explained-for-beginners.tsx",
+      "wordCount": 329
+    },
+    {
+      "url": "/guides/crypto-regulation-hub",
+      "file": "guides.crypto-regulation-hub.tsx",
+      "wordCount": 148
+    },
+    {
+      "url": "/guides/crypto-regulation-vs-cryptocurrency-ban",
+      "file": "guides.crypto-regulation-vs-cryptocurrency-ban.tsx",
+      "wordCount": 357
+    },
+    {
+      "url": "/guides/cryptocurrency-taxes-explained",
+      "file": "guides.cryptocurrency-taxes-explained.tsx",
+      "wordCount": 361
+    },
+    {
+      "url": "/guides/custodial-vs-non-custodial-wallets-explained",
+      "file": "guides.custodial-vs-non-custodial-wallets-explained.tsx",
+      "wordCount": 279
+    },
+    {
+      "url": "/guides/how-crypto-exchanges-are-regulated",
+      "file": "guides.how-crypto-exchanges-are-regulated.tsx",
+      "wordCount": 383
+    },
+    {
+      "url": "/guides/how-cryptocurrency-regulation-works",
+      "file": "guides.how-cryptocurrency-regulation-works.tsx",
+      "wordCount": 305
+    },
+    {
+      "url": "/guides/how-to-move-crypto-from-coinbase-to-hardware-wallet",
+      "file": "guides.how-to-move-crypto-from-coinbase-to-hardware-wallet.tsx",
+      "wordCount": 261
+    },
+    {
+      "url": "/guides/how-to-read-a-blockchain-explorer-etherscan",
+      "file": "guides.how-to-read-a-blockchain-explorer-etherscan.tsx",
+      "wordCount": 257
+    },
+    {
+      "url": "/guides/how-to-verify-a-crypto-wallet-address",
+      "file": "guides.how-to-verify-a-crypto-wallet-address.tsx",
+      "wordCount": 274
+    },
+    {
+      "url": "/guides/stablecoin-regulation-explained",
+      "file": "guides.stablecoin-regulation-explained.tsx",
+      "wordCount": 264
+    },
+    {
+      "url": "/guides",
+      "file": "guides.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/guides/what-is-a-crypto-cold-wallet-do-you-need-one",
+      "file": "guides.what-is-a-crypto-cold-wallet-do-you-need-one.tsx",
+      "wordCount": 270
+    },
+    {
+      "url": "/guides/what-is-a-smart-contract-explained",
+      "file": "guides.what-is-a-smart-contract-explained.tsx",
+      "wordCount": 285
+    },
+    {
+      "url": "/guides/what-is-gas-fee-optimization-when-to-send",
+      "file": "guides.what-is-gas-fee-optimization-when-to-send.tsx",
+      "wordCount": 279
+    },
+    {
+      "url": "/guides/what-is-kyc-in-cryptocurrency",
+      "file": "guides.what-is-kyc-in-cryptocurrency.tsx",
+      "wordCount": 354
+    },
+    {
+      "url": "/guides/why-crypto-regulation-matters",
+      "file": "guides.why-crypto-regulation-matters.tsx",
+      "wordCount": 376
+    },
+    {
+      "url": "/learn",
+      "file": "learn.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/news/bitcoin-jobs-report-etf-inflows-september-2026",
+      "file": "news.bitcoin-jobs-report-etf-inflows-september-2026.tsx",
+      "wordCount": 8
+    },
+    {
+      "url": "/news/bitcoin-rally-august-2026",
+      "file": "news.bitcoin-rally-august-2026.tsx",
+      "wordCount": 310
+    },
+    {
+      "url": "/news/ethereum-merge-two-years-later",
+      "file": "news.ethereum-merge-two-years-later.tsx",
+      "wordCount": 306
+    },
+    {
+      "url": "/news/liquid-network-hack-4000-btc-withdrawal",
+      "file": "news.liquid-network-hack-4000-btc-withdrawal.tsx",
+      "wordCount": 8
+    },
+    {
+      "url": "/news",
+      "file": "news.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/news/what-is-on-chain-trading-vs-exchange",
+      "file": "news.what-is-on-chain-trading-vs-exchange.tsx",
+      "wordCount": 295
+    },
+    {
+      "url": "/news/why-are-crypto-atms-everywhere",
+      "file": "news.why-are-crypto-atms-everywhere.tsx",
+      "wordCount": 324
+    },
+    {
+      "url": "/security/address-poisoning-scams-how-they-work",
+      "file": "security.address-poisoning-scams-how-they-work.tsx",
+      "wordCount": 345
+    },
+    {
+      "url": "/security/common-crypto-scams",
+      "file": "security.common-crypto-scams.tsx",
+      "wordCount": 90
+    },
+    {
+      "url": "/security/crypto-security-hub",
+      "file": "security.crypto-security-hub.tsx",
+      "wordCount": 106
+    },
+    {
+      "url": "/security/exchange-account-security",
+      "file": "security.exchange-account-security.tsx",
+      "wordCount": 97
+    },
+    {
+      "url": "/security/fake-wallet-apps-explained",
+      "file": "security.fake-wallet-apps-explained.tsx",
+      "wordCount": 217
+    },
+    {
+      "url": "/security/how-crypto-phishing-scams-work",
+      "file": "security.how-crypto-phishing-scams-work.tsx",
+      "wordCount": 137
+    },
+    {
+      "url": "/security/how-to-check-if-smart-contract-is-safe",
+      "file": "security.how-to-check-if-smart-contract-is-safe.tsx",
+      "wordCount": 384
+    },
+    {
+      "url": "/security/how-to-identify-a-fake-crypto-website",
+      "file": "security.how-to-identify-a-fake-crypto-website.tsx",
+      "wordCount": 112
+    },
+    {
+      "url": "/security/how-to-spot-a-fake-crypto-wallet-app",
+      "file": "security.how-to-spot-a-fake-crypto-wallet-app.tsx",
+      "wordCount": 316
+    },
+    {
+      "url": "/security/private-key-vs-seed-phrase",
+      "file": "security.private-key-vs-seed-phrase.tsx",
+      "wordCount": 353
+    },
+    {
+      "url": "/security/sim-swap-attacks-crypto-prevention",
+      "file": "security.sim-swap-attacks-crypto-prevention.tsx",
+      "wordCount": 354
+    },
+    {
+      "url": "/security",
+      "file": "security.tsx",
+      "wordCount": 6
+    },
+    {
+      "url": "/security/two-factor-authentication-for-crypto",
+      "file": "security.two-factor-authentication-for-crypto.tsx",
+      "wordCount": 93
+    },
+    {
+      "url": "/security/what-is-a-crypto-atm-are-they-safe",
+      "file": "security.what-is-a-crypto-atm-are-they-safe.tsx",
+      "wordCount": 311
+    },
+    {
+      "url": "/security/what-is-a-seed-phrase",
+      "file": "security.what-is-a-seed-phrase.tsx",
+      "wordCount": 330
+    },
+    {
+      "url": "/security/what-to-do-if-your-crypto-wallet-is-hacked",
+      "file": "security.what-to-do-if-your-crypto-wallet-is-hacked.tsx",
+      "wordCount": 245
+    },
+    {
+      "url": "/taxes",
+      "file": "taxes.tsx",
+      "wordCount": 6
+    }
+  ]
+}

@@ -42,7 +42,7 @@ function AboutPage() {
             <p className="mb-md">
               CryptoBeacon is edited and maintained by{" "}
               <Link to="/author" className="text-secondary font-semibold hover:underline">
-                Ashir
+                Ashir Khan
               </Link>
               , an independent writer researching cryptocurrency security and self-custody, with a focus on translating technical concepts for everyday users:
             </p>
@@ -132,7 +132,7 @@ function AboutPage() {
           <section className="bg-surface-container-lowest p-lg rounded-xl border border-outline-variant shadow-sm mt-xl">
             <h2 className="font-headline-md text-headline-md text-primary mb-sm">Publisher Information</h2>
             <p className="text-body-md text-on-surface-variant mb-md">
-              CryptoBeacon is an independent publication written and edited by Ashir, with an editorial process built around primary-source verification.
+              CryptoBeacon is an independent publication written and edited by Ashir Khan, with an editorial process built around primary-source verification.
             </p>
             <h3 className="font-headline-sm text-headline-sm text-primary mb-xs">Imagery</h3>
             <p className="text-body-md text-on-surface-variant">
@@ -146,7 +146,7 @@ function AboutPage() {
             <div>
               <h2 className="font-headline-sm text-headline-sm text-primary mb-xs">Get in Touch</h2>
               <p className="text-body-md text-on-surface-variant">
-                Have a correction or a topic suggestion? Contact Ashir.
+                Have a correction or a topic suggestion? Contact Ashir Khan.
               </p>
             </div>
             <a

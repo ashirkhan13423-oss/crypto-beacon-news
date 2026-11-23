@@ -13,9 +13,8 @@ import { RelatedArticles } from "@/components/RelatedArticles";
 import hero from "@/assets/wallet-address-marker-key.svg";
 
 const URL = "https://www.cryptobeacon.site/guides/what-is-a-wallet-address";
-const TITLE = "What Is a Wallet Address? A Beginner's Guide | CryptoBeacon";
-const DESC =
-  "A wallet address is where crypto is sent, not where it's stored. Learn what an address is, how it differs from a private key, and why it's safe to share.";
+const TITLE = "What Is a Wallet Address? Public Keys & Address Guide";
+const DESC = "Learn what a crypto wallet address is, how public keys derive addresses, format variations across chains, and how to verify recipients before sending.";
 const PUBLISHED = "2026-11-13";
 const MODIFIED = PUBLISHED;
 const keyTakeaway =

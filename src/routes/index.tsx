@@ -203,7 +203,7 @@ const articles = [
     desc: "Free tokens just showed up in your wallet — is it real? A decision chart and three automatic disqualifiers to evaluate any airdrop before you connect anything.",
   },
   {
-    to: "/security/seed-phrase-storage-steel-vs-paper-vs-metal",
+    to: "/security/how-to-store-crypto-seed-phrase-safely",
     image: hero_steel_paper,
     alt: "Illustration comparing paper and metal seed phrase backup mediums",
     tag: "Security · Article",
@@ -251,7 +251,7 @@ const articles = [
     desc: "A detailed technical explanation of the Bitcoin halving mechanism, how it controls supply issuance, and why it is programmed into the protocol.",
   },
   {
-    to: "/guides/what-is-a-smart-contract-explained",
+    to: "/ethereum/what-is-a-smart-contract",
     image: undefined,
     alt: "",
     tag: "Guides · Article",
@@ -291,7 +291,7 @@ const articles = [
     desc: "A plain-language guide to the ERC-20 token standard, how it revolutionized cryptocurrency creation on Ethereum, and why it remains the foundation of decentralized finance.",
   },
   {
-    to: "/ethereum/how-does-ethereum-staking-work",
+    to: "/ethereum/what-is-ethereum-staking",
     image: undefined,
     alt: "",
     tag: "Ethereum · Article",
@@ -355,7 +355,7 @@ const articles = [
     desc: "Fake wallet apps, clipboard hijackers, seed phrase phishing, and supply chain attacks on hardware wallets — the most common Bitcoin wallet scams explained with red flags to watch for.",
   },
   {
-    to: "/bitcoin/how-bitcoin-wallets-work",
+    to: "/bitcoin/bitcoin-wallets-complete-guide",
     image: undefined,
     alt: "",
     tag: "Bitcoin · Article",
@@ -403,7 +403,7 @@ const articles = [
     desc: "A plain-language guide to Bitcoin full nodes — what they do, how they differ from miners, and why running your own node is the strongest form of self-sovereignty in the Bitcoin network.",
   },
   {
-    to: "/bitcoin/what-is-a-bitcoin-seed-phrase",
+    to: "/security/what-is-a-seed-phrase",
     image: undefined,
     alt: "",
     tag: "Bitcoin · Article",
@@ -411,7 +411,7 @@ const articles = [
     desc: "A Bitcoin seed phrase is the 12 or 24 words that back up your entire wallet. Learn what seed phrases are, how BIP-39 works, 12 vs 24 words, and why losing yours means losing your Bitcoin.",
   },
   {
-    to: "/bitcoin/what-is-a-bitcoin-wallet",
+    to: "/bitcoin/bitcoin-wallets-complete-guide",
     image: hero_12,
     alt: "Illustration of a secure key icon connected to a Bitcoin network node",
     tag: "Bitcoin · Article",
@@ -427,7 +427,7 @@ const articles = [
     desc: "A plain-language guide to what Bitcoin mining actually is, why it exists, what miners do, and why the process is designed the way it is.",
   },
   {
-    to: "/bitcoin/what-is-the-bitcoin-halving",
+    to: "/bitcoin/how-does-bitcoin-halving-work",
     image: hero_14,
     alt: "Abstract golden glowing geometric block structure physically dividing in half, representing the bitcoin halving",
     tag: "Bitcoin · Article",
@@ -771,7 +771,7 @@ const articles = [
     desc: "A plain-language look at the structural reasons Bitcoin's price swings more than traditional assets — no predictions, just the mechanics.",
   },
   {
-    to: "/guides/why-crypto-regulation-matters",
+    to: "/guides/why-governments-regulate-cryptocurrency",
     image: undefined,
     alt: "",
     tag: "Guides · Article",

@@ -12,9 +12,8 @@ import { FAQ } from "@/components/FAQ";
 import { RelatedArticles } from "@/components/RelatedArticles";
 
 const URL = "https://www.cryptobeacon.site/ethereum/ethereum-complete-beginners-guide";
-const TITLE = "Ethereum Explained: Complete Beginner's Guide | CryptoBeacon";
-const DESC =
-  "The definitive beginner's guide to Ethereum — what it is, how it works, staking, gas fees, Layer 2, smart contracts, wallets, and how it compares to Bitcoin. All in one place.";
+const TITLE = "Ethereum Explained: Complete Beginner Guide to EVM and ETH";
+const DESC = "The definitive beginner guide to Ethereum. Learn how the EVM works, understand gas fees, smart contracts, ERC-20 tokens, and the Proof-of-Stake consensus model.";
 const PUBLISHED = "2026-09-01";
 let MODIFIED = PUBLISHED;
 let keyTakeaway = "";

@@ -12,9 +12,8 @@ import { FAQ } from "@/components/FAQ";
 import { RelatedArticles } from "@/components/RelatedArticles";
 
 const URL = "https://www.cryptobeacon.site/news/bitcoin-rally-august-2026";
-const TITLE = "Bitcoin Rallies Toward $77K: What's Driving It (Aug 2026) | CryptoBeacon";
-const DESC =
-  "Bitcoin climbed sharply the week of August 18–21, 2026. Here's a factual, dated look at what happened and why — no predictions.";
+const TITLE = "Bitcoin Rallies Toward $77K: What Is Driving the Surge?";
+const DESC = "Bitcoin surged toward $77,000 in late August 2026. An in-depth market analysis on spot ETF demand, short liquidations, and shifting macroeconomic sentiment.";
 const PUBLISHED = "2026-08-21";
 let MODIFIED = PUBLISHED;
 let keyTakeaway = "";

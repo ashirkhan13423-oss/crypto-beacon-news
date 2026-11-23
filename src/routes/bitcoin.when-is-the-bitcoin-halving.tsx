@@ -292,7 +292,7 @@ function ArticlePage() {
               how does Bitcoin halving work
             </Link>{" "}
             as well as our foundational review on{" "}
-            <Link to="/bitcoin/what-is-the-bitcoin-halving" className="text-secondary hover:underline decoration-secondary/50 underline-offset-4">
+            <Link to="/bitcoin/how-does-bitcoin-halving-work" className="text-secondary hover:underline decoration-secondary/50 underline-offset-4">
               what is the Bitcoin halving
             </Link>.
           </P>

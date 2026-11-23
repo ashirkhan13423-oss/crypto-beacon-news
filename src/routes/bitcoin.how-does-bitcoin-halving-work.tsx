@@ -14,8 +14,8 @@ import { FAQ } from "@/components/FAQ";
 import { RelatedArticles } from "@/components/RelatedArticles";
 
 const URL = "https://www.cryptobeacon.site/bitcoin/how-does-bitcoin-halving-work";
-const TITLE = "How Does Bitcoin Halving Work? | CryptoBeacon";
-const DESC = "A pure mechanism breakdown of the Bitcoin halving: the block reward reduction schedule, why it's programmed, and historical dates.";
+const TITLE = "How Does Bitcoin Halving Work? Complete Cycle Mechanics";
+const DESC = "A complete technical breakdown of the Bitcoin halving: block reward reduction schedule, inflation supply dynamics, and why the 210,000 block cycle matters.";
 const PUBLISHED = "2026-09-12";
 let MODIFIED = PUBLISHED;
 let keyTakeaway = "";

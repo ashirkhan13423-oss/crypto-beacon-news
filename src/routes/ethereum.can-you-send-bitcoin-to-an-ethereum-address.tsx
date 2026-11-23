@@ -14,9 +14,8 @@ import { FAQ } from "@/components/FAQ";
 import { RelatedArticles } from "@/components/RelatedArticles";
 
 const URL = "https://www.cryptobeacon.site/ethereum/can-you-send-bitcoin-to-an-ethereum-address";
-const TITLE = "Can You Send Bitcoin to an Ethereum Address? What Actually Happens | CryptoBeacon";
-const DESC =
-  "Worried you sent Bitcoin to an Ethereum address by mistake? Here's what actually happens, why it's rarer than you think, and what to check.";
+const TITLE = "Can You Send Bitcoin to an Ethereum Address? What Happens";
+const DESC = "Wondering if you can send Bitcoin to an Ethereum address? Discover what happens on-chain, why chains are incompatible, and safe conversion alternatives.";
 const PUBLISHED = "2026-08-15";
 let MODIFIED = PUBLISHED;
 let keyTakeaway = "";

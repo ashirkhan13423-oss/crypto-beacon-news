@@ -429,7 +429,7 @@ function ArticlePage() {
           convenience every time. If you are deciding specifically between paper, DIY-stamped metal,
           and commercial metal backup products, our{" "}
           <Link
-            to="/security/seed-phrase-storage-steel-vs-paper-vs-metal"
+            to="/security/how-to-store-crypto-seed-phrase-safely"
             className="text-[#2563EB] underline decoration-[#2563EB]/40 hover:decoration-[#2563EB]"
           >
             steel vs. paper vs. metal deep-dive
@@ -570,7 +570,7 @@ function ArticlePage() {
         <ul className="list-disc pl-lg space-y-sm font-body-md text-body-md text-on-surface leading-relaxed mb-md">
           <li>
             <Link
-              to="/bitcoin/what-is-a-bitcoin-wallet"
+              to="/bitcoin/bitcoin-wallets-complete-guide"
               className="text-[#2563EB] underline decoration-[#2563EB]/40 hover:decoration-[#2563EB]"
             >
               What Is a Bitcoin Wallet? Types, Custody, and How It Works

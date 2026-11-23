@@ -1,6 +1,6 @@
 {
   "/altcoins/what-is-an-ai-crypto-token": {
-    "wordCount": 282,
+    "wordCount": 291,
     "readTime": "2 min read",
     "fallbackDesc": "Home / Altcoins / What is an AI Crypto Token? Altcoins What is an AI Crypto Token? Artificial Intelligence (AI) and blockchain are two of the most..."
   },
@@ -40,9 +40,9 @@
     "fallbackDesc": "Home / Bitcoin / Common Bitcoin Wallet Scams Bitcoin · Security Common Bitcoin Wallet Scams Self-custody is powerful — but it also makes you the..."
   },
   "/bitcoin/how-bitcoin-wallets-work": {
-    "wordCount": 525,
-    "readTime": "3 min read",
-    "fallbackDesc": "Home / Bitcoin / How Bitcoin Wallets Work Bitcoin · Explainer How Bitcoin Wallets Work Private keys , public keys, addresses, HD wallets , and..."
+    "wordCount": 5,
+    "readTime": "1 min read",
+    "fallbackDesc": "export const Route = createFileRoute(\"/bitcoin/how-bitcoin-wallets-work\")();"
   },
   "/bitcoin/how-do-bitcoin-etfs-affect-price": {
     "wordCount": 774,
@@ -75,14 +75,14 @@
     "fallbackDesc": "Home / Bitcoin / What Is a Bitcoin Node? Bitcoin What Is a Bitcoin Node and Why Does Running One Matter? When people talk about Bitcoin, they often..."
   },
   "/bitcoin/what-is-a-bitcoin-seed-phrase": {
-    "wordCount": 586,
-    "readTime": "3 min read",
-    "fallbackDesc": "Home / Bitcoin / What Is a Bitcoin Seed Phrase? Bitcoin · Essential What Is a Bitcoin Seed Phrase? The 12 or 24 words printed on a card when you set..."
+    "wordCount": 5,
+    "readTime": "1 min read",
+    "fallbackDesc": "export const Route = createFileRoute(\"/bitcoin/what-is-a-bitcoin-seed-phrase\")();"
   },
   "/bitcoin/what-is-a-bitcoin-wallet": {
-    "wordCount": 668,
-    "readTime": "4 min read",
-    "fallbackDesc": "Home / Bitcoin / What Is a Bitcoin Wallet? Bitcoin What Is a Bitcoin Wallet? Types, Custody, and How It Works The most common misunderstanding about..."
+    "wordCount": 5,
+    "readTime": "1 min read",
+    "fallbackDesc": "export const Route = createFileRoute(\"/bitcoin/what-is-a-bitcoin-wallet\")();"
   },
   "/bitcoin/what-is-bitcoin-mining": {
     "wordCount": 787,
@@ -90,9 +90,9 @@
     "fallbackDesc": "Home / Bitcoin / What Is Bitcoin Mining? Bitcoin What Is Bitcoin Mining? How New Bitcoin Is Created \" Mining \" is a deliberately evocative word — it..."
   },
   "/bitcoin/what-is-the-bitcoin-halving": {
-    "wordCount": 635,
-    "readTime": "4 min read",
-    "fallbackDesc": "Home / Bitcoin / What is the Bitcoin Halving? Bitcoin What is the Bitcoin Halving? The Supply Schedule Explained In traditional finance, central..."
+    "wordCount": 5,
+    "readTime": "1 min read",
+    "fallbackDesc": "export const Route = createFileRoute(\"/bitcoin/what-is-the-bitcoin-halving\")();"
   },
   "/bitcoin/when-is-the-bitcoin-halving": {
     "wordCount": 1065,
@@ -120,9 +120,9 @@
     "fallbackDesc": "Home / Ethereum / Complete Beginner's Guide Ethereum · Hub Ethereum Explained: Complete Beginner's Guide Ethereum is the world's largest programmable"
   },
   "/ethereum/ethereum-layer-2-scaling-rollups-explained": {
-    "wordCount": 0,
-    "readTime": "1 min read",
-    "fallbackDesc": ""
+    "wordCount": 616,
+    "readTime": "4 min read",
+    "fallbackDesc": "The Ethereum base layer (Layer 1) was designed from inception to prioritize security and decentralized consensus above throughput. Because every..."
   },
   "/ethereum/ethereum-transaction-fees-explained": {
     "wordCount": 382,
@@ -145,9 +145,9 @@
     "fallbackDesc": "Home / Ethereum / Ethereum Wallets Explained Ethereum · Wallets Ethereum Wallets Explained EOAs vs contract wallets , MetaMask, hardware wallets with"
   },
   "/ethereum/how-does-ethereum-staking-work": {
-    "wordCount": 296,
-    "readTime": "2 min read",
-    "fallbackDesc": "Home / Ethereum / How Does Ethereum Staking Work? Ethereum How Does Ethereum Staking Work? In 2022, Ethereum executed \"The Merge,\" transitioning the..."
+    "wordCount": 5,
+    "readTime": "1 min read",
+    "fallbackDesc": "export const Route = createFileRoute(\"/ethereum/how-does-ethereum-staking-work\")();"
   },
   "/ethereum/how-ethereum-works": {
     "wordCount": 406,
@@ -335,9 +335,9 @@
     "fallbackDesc": "Home / Guides / What Is a Short Squeeze? Guides What Is a Short Squeeze in Crypto? Mechanics Explained In cryptocurrency markets, rapid price..."
   },
   "/guides/what-is-a-smart-contract-explained": {
-    "wordCount": 292,
-    "readTime": "2 min read",
-    "fallbackDesc": "Home / Guides / What is a Smart Contract? Explained Simply Guides What is a Smart Contract? Explained Simply The term smart contract is often thrown..."
+    "wordCount": 5,
+    "readTime": "1 min read",
+    "fallbackDesc": "export const Route = createFileRoute(\"/guides/what-is-a-smart-contract-explained\")();"
   },
   "/guides/what-is-a-stablecoin": {
     "wordCount": 671,
@@ -375,9 +375,9 @@
     "fallbackDesc": "Home / Guides / Why Bitcoin's Price Moves More Than Stocks Guides Why Does Bitcoin's Price Move More Than Traditional Assets? Bitcoin's price is..."
   },
   "/guides/why-crypto-regulation-matters": {
-    "wordCount": 383,
-    "readTime": "2 min read",
-    "fallbackDesc": "Home / Guides / Why Regulation Matters Guides · Analysis Why Crypto Regulation Matters to Investors Many early crypto adopters view regulation as an..."
+    "wordCount": 5,
+    "readTime": "1 min read",
+    "fallbackDesc": "export const Route = createFileRoute(\"/guides/why-crypto-regulation-matters\")();"
   },
   "/guides/why-governments-regulate-cryptocurrency": {
     "wordCount": 889,
@@ -565,9 +565,9 @@
     "fallbackDesc": "Home / Security / Private Key vs Seed Phrase Security · Explainer Private Key vs Seed Phrase Both are critical secrets in self-custody — but they..."
   },
   "/security/seed-phrase-storage-steel-vs-paper-vs-metal": {
-    "wordCount": 941,
-    "readTime": "5 min read",
-    "fallbackDesc": "Home / Security / Seed Phrase Storage: Steel vs. Paper Security Seed Phrase Storage: Steel Plates vs. Paper vs. Metal Backup Compared Once you have..."
+    "wordCount": 5,
+    "readTime": "1 min read",
+    "fallbackDesc": "export const Route = createFileRoute(\"/security/seed-phrase-storage-steel-vs-paper-vs-metal\")();"
   },
   "/security/sim-swap-attacks-crypto-prevention": {
     "wordCount": 504,

@@ -123,7 +123,7 @@ function ArticlePage() {
         </figure>
         
 
-<P>Artificial Intelligence (AI) and <Link to="/glossary#blockchain" className="text-secondary hover:underline decoration-secondary/50 underline-offset-4" title="Glossary: Blockchain">blockchain</Link> are two of the most disruptive technologies of our time. An <strong>AI crypto token</strong> is a digital asset that powers projects sitting at the intersection of these fields. These tokens are used within decentralized networks that offer AI-related services, such as machine learning model training, decentralized GPU rendering, or AI-driven trading algorithms.</P>
+<P>Artificial Intelligence (AI) and <Link to="/glossary#blockchain" className="text-secondary hover:underline decoration-secondary/50 underline-offset-4" title="Glossary: Blockchain">blockchain</Link> are two of the most disruptive technologies of our time. As a specialized sub-category of the broader <Link to="/altcoins/what-is-an-altcoin" className="text-secondary hover:underline">altcoin</Link> market, an <strong>AI crypto token</strong> is a digital asset that powers projects sitting at the intersection of these fields. These tokens are used within decentralized networks that offer AI-related services, such as machine learning model training, decentralized GPU rendering, or AI-driven trading algorithms.</P>
 
 <H2 id="how-ai-tokens-work">How Do AI Tokens Work?</H2>
 

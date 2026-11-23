@@ -14,9 +14,8 @@ import { FAQ } from "@/components/FAQ";
 import { RelatedArticles } from "@/components/RelatedArticles";
 
 const URL = "https://www.cryptobeacon.site/security/hardware-wallet-mistakes-to-avoid";
-const TITLE = "5 Fatal Hardware Wallet Mistakes and How to Avoid Them | CryptoBeacon";
-const DESC =
-  "Buying a hardware wallet isn't enough. Learn the critical operational security errors like buying from third-party resellers, digital seed storage, and blind-signing.";
+const TITLE = "5 Fatal Hardware Wallet Mistakes and How to Avoid Them";
+const DESC = "Buying a hardware wallet is not enough. Discover the 5 fatal mistakes crypto users make with Ledger and Trezor devices and how to protect your assets.";
 const PUBLISHED = "2026-08-20";
 let MODIFIED = PUBLISHED;
 let keyTakeaway = "";

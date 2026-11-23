@@ -1,0 +1,800 @@
+[
+  {
+    "file": "altcoins.index.tsx",
+    "route": "/altcoins/index",
+    "category": "altcoins",
+    "title": "Altcoins & Stablecoins | CryptoBeacon"
+  },
+  {
+    "file": "altcoins.what-is-an-ai-crypto-token.tsx",
+    "route": "/altcoins/what-is-an-ai-crypto-token",
+    "category": "altcoins",
+    "title": "What is an AI Crypto Token? | CryptoBeacon"
+  },
+  {
+    "file": "altcoins.what-is-an-altcoin.tsx",
+    "route": "/altcoins/what-is-an-altcoin",
+    "category": "altcoins",
+    "title": "What Is an Altcoin? The Complete Guide to Cryptocurrency Alternatives | CryptoBeacon"
+  },
+  {
+    "file": "altcoins.why-do-meme-coins-have-value.tsx",
+    "route": "/altcoins/why-do-meme-coins-have-value",
+    "category": "altcoins",
+    "title": "Why Do Meme Coins Have Value? | CryptoBeacon"
+  },
+  {
+    "file": "bitcoin.bitcoin-address-vs-wallet-address.tsx",
+    "route": "/bitcoin/bitcoin-address-vs-wallet-address",
+    "category": "bitcoin",
+    "title": "Bitcoin Address vs Wallet Address: What"
+  },
+  {
+    "file": "bitcoin.bitcoin-lightning-network-explained.tsx",
+    "route": "/bitcoin/bitcoin-lightning-network-explained",
+    "category": "bitcoin",
+    "title": "The Bitcoin Lightning Network Explained: Instant, Cheap Bitcoin Payments | CryptoBeacon"
+  },
+  {
+    "file": "bitcoin.bitcoin-wallets-complete-guide.tsx",
+    "route": "/bitcoin/bitcoin-wallets-complete-guide",
+    "category": "bitcoin",
+    "title": "Bitcoin Wallets: Complete Beginner"
+  },
+  {
+    "file": "bitcoin.coinbase-vs-kraken-vs-binance-exchange-comparison.tsx",
+    "route": "/bitcoin/coinbase-vs-kraken-vs-binance-exchange-comparison",
+    "category": "bitcoin",
+    "title": "Coinbase vs Kraken vs Binance: Which Crypto Exchange Is Right for You? | CryptoBeacon"
+  },
+  {
+    "file": "bitcoin.common-bitcoin-wallet-scams.tsx",
+    "route": "/bitcoin/common-bitcoin-wallet-scams",
+    "category": "bitcoin",
+    "title": "Common Bitcoin Wallet Scams: How to Spot and Avoid Them | CryptoBeacon"
+  },
+  {
+    "file": "bitcoin.how-bitcoin-wallets-work.tsx",
+    "route": "/bitcoin/how-bitcoin-wallets-work",
+    "category": "bitcoin",
+    "title": "bitcoin how bitcoin wallets work"
+  },
+  {
+    "file": "bitcoin.how-do-bitcoin-etfs-affect-price.tsx",
+    "route": "/bitcoin/how-do-bitcoin-etfs-affect-price",
+    "category": "bitcoin",
+    "title": "How Do Bitcoin ETFs Actually Affect the Price? | CryptoBeacon"
+  },
+  {
+    "file": "bitcoin.how-does-bitcoin-halving-work.tsx",
+    "route": "/bitcoin/how-does-bitcoin-halving-work",
+    "category": "bitcoin",
+    "title": "How Does Bitcoin Halving Work? | CryptoBeacon"
+  },
+  {
+    "file": "bitcoin.how-to-buy-your-first-bitcoin-safely.tsx",
+    "route": "/bitcoin/how-to-buy-your-first-bitcoin-safely",
+    "category": "bitcoin",
+    "title": "How to Buy Your First Bitcoin Safely (Beginner"
+  },
+  {
+    "file": "bitcoin.how-to-send-bitcoin-safely.tsx",
+    "route": "/bitcoin/how-to-send-bitcoin-safely",
+    "category": "bitcoin",
+    "title": "How to Send Bitcoin Safely (Beginner"
+  },
+  {
+    "file": "bitcoin.index.tsx",
+    "route": "/bitcoin/index",
+    "category": "bitcoin",
+    "title": "Bitcoin (BTC): Benchmark Cryptocurrency Architecture & Analysis — CryptoBeacon"
+  },
+  {
+    "file": "bitcoin.what-happens-if-you-lose-your-seed-phrase.tsx",
+    "route": "/bitcoin/what-happens-if-you-lose-your-seed-phrase",
+    "category": "bitcoin",
+    "title": "What Happens If You Lose Your Bitcoin Seed Phrase? | CryptoBeacon"
+  },
+  {
+    "file": "bitcoin.what-is-a-bitcoin-node.tsx",
+    "route": "/bitcoin/what-is-a-bitcoin-node",
+    "category": "bitcoin",
+    "title": "What Is a Bitcoin Node and Why Does Running One Matter? | CryptoBeacon"
+  },
+  {
+    "file": "bitcoin.what-is-a-bitcoin-seed-phrase.tsx",
+    "route": "/bitcoin/what-is-a-bitcoin-seed-phrase",
+    "category": "bitcoin",
+    "title": "bitcoin what is a bitcoin seed phrase"
+  },
+  {
+    "file": "bitcoin.what-is-a-bitcoin-wallet.tsx",
+    "route": "/bitcoin/what-is-a-bitcoin-wallet",
+    "category": "bitcoin",
+    "title": "bitcoin what is a bitcoin wallet"
+  },
+  {
+    "file": "bitcoin.what-is-bitcoin-mining.tsx",
+    "route": "/bitcoin/what-is-bitcoin-mining",
+    "category": "bitcoin",
+    "title": "What Is Bitcoin Mining? How New Bitcoin Is Created | CryptoBeacon"
+  },
+  {
+    "file": "bitcoin.what-is-the-bitcoin-halving.tsx",
+    "route": "/bitcoin/what-is-the-bitcoin-halving",
+    "category": "bitcoin",
+    "title": "bitcoin what is the bitcoin halving"
+  },
+  {
+    "file": "bitcoin.when-is-the-bitcoin-halving.tsx",
+    "route": "/bitcoin/when-is-the-bitcoin-halving",
+    "category": "bitcoin",
+    "title": "When Is the Bitcoin Halving? Next Date, Cycle & Schedule"
+  },
+  {
+    "file": "bitcoin.why-bitcoin-mining-uses-so-much-energy.tsx",
+    "route": "/bitcoin/why-bitcoin-mining-uses-so-much-energy",
+    "category": "bitcoin",
+    "title": "Why Bitcoin Mining Uses So Much Energy | CryptoBeacon"
+  },
+  {
+    "file": "bitcoin.why-do-bond-yields-affect-bitcoin-price.tsx",
+    "route": "/bitcoin/why-do-bond-yields-affect-bitcoin-price",
+    "category": "bitcoin",
+    "title": "Why Do Falling Bond Yields Affect Bitcoin"
+  },
+  {
+    "file": "defi.index.tsx",
+    "route": "/defi/index",
+    "category": "defi",
+    "title": "DeFi Explained: Protocols, Smart Contracts & Yield | CryptoBeacon"
+  },
+  {
+    "file": "etfs.index.tsx",
+    "route": "/etfs/index",
+    "category": "etfs",
+    "title": "Crypto ETFs & Institutional Investment | CryptoBeacon"
+  },
+  {
+    "file": "etfs.tsx",
+    "route": "/etfs",
+    "category": "etfs",
+    "title": "etfs"
+  },
+  {
+    "file": "ethereum.can-you-send-bitcoin-to-an-ethereum-address.tsx",
+    "route": "/ethereum/can-you-send-bitcoin-to-an-ethereum-address",
+    "category": "ethereum",
+    "title": "Can You Send Bitcoin to an Ethereum Address? What Actually Happens | CryptoBeacon"
+  },
+  {
+    "file": "ethereum.ethereum-complete-beginners-guide.tsx",
+    "route": "/ethereum/ethereum-complete-beginners-guide",
+    "category": "ethereum",
+    "title": "Ethereum Explained: Complete Beginner"
+  },
+  {
+    "file": "ethereum.ethereum-layer-2-scaling-rollups-explained.tsx",
+    "route": "/ethereum/ethereum-layer-2-scaling-rollups-explained",
+    "category": "ethereum",
+    "title": "Ethereum Layer 2 Scaling & Rollups Explained | CryptoBeacon"
+  },
+  {
+    "file": "ethereum.ethereum-transaction-fees-explained.tsx",
+    "route": "/ethereum/ethereum-transaction-fees-explained",
+    "category": "ethereum",
+    "title": "Ethereum Transaction Fees Explained: Gas, EIP-1559 & How to Save | CryptoBeacon"
+  },
+  {
+    "file": "ethereum.ethereum-validators-explained.tsx",
+    "route": "/ethereum/ethereum-validators-explained",
+    "category": "ethereum",
+    "title": "Ethereum Validators Explained: Requirements, Duties & Risks | CryptoBeacon"
+  },
+  {
+    "file": "ethereum.ethereum-vs-bitcoin.tsx",
+    "route": "/ethereum/ethereum-vs-bitcoin",
+    "category": "ethereum",
+    "title": "Ethereum vs Bitcoin: Key Differences Explained | CryptoBeacon"
+  },
+  {
+    "file": "ethereum.ethereum-wallets-explained.tsx",
+    "route": "/ethereum/ethereum-wallets-explained",
+    "category": "ethereum",
+    "title": "Ethereum Wallets Explained: EOAs, MetaMask & Hardware Wallets | CryptoBeacon"
+  },
+  {
+    "file": "ethereum.how-does-ethereum-staking-work.tsx",
+    "route": "/ethereum/how-does-ethereum-staking-work",
+    "category": "ethereum",
+    "title": "ethereum how does ethereum staking work"
+  },
+  {
+    "file": "ethereum.how-ethereum-works.tsx",
+    "route": "/ethereum/how-ethereum-works",
+    "category": "ethereum",
+    "title": "How Ethereum Works: EVM, Accounts, Transactions & Consensus | CryptoBeacon"
+  },
+  {
+    "file": "ethereum.how-to-convert-bitcoin-to-ethereum.tsx",
+    "route": "/ethereum/how-to-convert-bitcoin-to-ethereum",
+    "category": "ethereum",
+    "title": "How to Convert Bitcoin to Ethereum: Methods Explained"
+  },
+  {
+    "file": "ethereum.how-to-stake-eth-on-lido-vs-rocketpool.tsx",
+    "route": "/ethereum/how-to-stake-eth-on-lido-vs-rocketpool",
+    "category": "ethereum",
+    "title": "Staking ETH: Lido vs Rocket Pool — A Tested Comparison (2026) | CryptoBeacon"
+  },
+  {
+    "file": "ethereum.index.tsx",
+    "route": "/ethereum/index",
+    "category": "ethereum",
+    "title": "Ethereum Hub — CryptoBeacon"
+  },
+  {
+    "file": "ethereum.proof-of-stake-explained.tsx",
+    "route": "/ethereum/proof-of-stake-explained",
+    "category": "ethereum",
+    "title": "Proof of Stake Explained: How Ethereum"
+  },
+  {
+    "file": "ethereum.what-are-gas-fees-how-to-save.tsx",
+    "route": "/ethereum/what-are-gas-fees-how-to-save",
+    "category": "ethereum",
+    "title": "What Are Ethereum Gas Fees and How to Save on Them? | CryptoBeacon"
+  },
+  {
+    "file": "ethereum.what-is-a-smart-contract.tsx",
+    "route": "/ethereum/what-is-a-smart-contract",
+    "category": "ethereum",
+    "title": "What is a Smart Contract? How Blockchain Code Works | CryptoBeacon"
+  },
+  {
+    "file": "ethereum.what-is-an-erc-20-token.tsx",
+    "route": "/ethereum/what-is-an-erc-20-token",
+    "category": "ethereum",
+    "title": "What is an ERC-20 Token? | CryptoBeacon"
+  },
+  {
+    "file": "ethereum.what-is-defi-decentralized-finance.tsx",
+    "route": "/ethereum/what-is-defi-decentralized-finance",
+    "category": "ethereum",
+    "title": "What Is DeFi? Decentralized Finance Explained for Beginners | CryptoBeacon"
+  },
+  {
+    "file": "ethereum.what-is-ethereum-staking.tsx",
+    "route": "/ethereum/what-is-ethereum-staking",
+    "category": "ethereum",
+    "title": "What Is Ethereum Staking? Proof-of-Stake & Yield Explained | CryptoBeacon"
+  },
+  {
+    "file": "ethereum.what-is-ethereum.tsx",
+    "route": "/ethereum/what-is-ethereum",
+    "category": "ethereum",
+    "title": "What Is Ethereum? A Plain-Language Introduction | CryptoBeacon"
+  },
+  {
+    "file": "guides.coin-vs-token-difference.tsx",
+    "route": "/guides/coin-vs-token-difference",
+    "category": "guides",
+    "title": "The Difference Between a Coin and a Token | CryptoBeacon"
+  },
+  {
+    "file": "guides.crypto-dollar-cost-averaging-explained.tsx",
+    "route": "/guides/crypto-dollar-cost-averaging-explained",
+    "category": "guides",
+    "title": "Dollar-Cost Averaging (DCA) in Crypto: What It Is and How It Works | CryptoBeacon"
+  },
+  {
+    "file": "guides.crypto-portfolio-rebalancing-explained.tsx",
+    "route": "/guides/crypto-portfolio-rebalancing-explained",
+    "category": "guides",
+    "title": "Crypto Portfolio Rebalancing Explained (With Worked Example) | CryptoBeacon"
+  },
+  {
+    "file": "guides.crypto-regulation-explained-for-beginners.tsx",
+    "route": "/guides/crypto-regulation-explained-for-beginners",
+    "category": "guides",
+    "title": "Crypto Regulation Explained for Beginners | CryptoBeacon"
+  },
+  {
+    "file": "guides.crypto-regulation-hub.tsx",
+    "route": "/guides/crypto-regulation-hub",
+    "category": "guides",
+    "title": "Cryptocurrency Regulation Hub: Complete Guide | CryptoBeacon"
+  },
+  {
+    "file": "guides.crypto-regulation-vs-cryptocurrency-ban.tsx",
+    "route": "/guides/crypto-regulation-vs-cryptocurrency-ban",
+    "category": "guides",
+    "title": "Crypto Regulation vs Crypto Ban: Understanding the Difference | CryptoBeacon"
+  },
+  {
+    "file": "guides.crypto-tax-basics-for-beginners.tsx",
+    "route": "/guides/crypto-tax-basics-for-beginners",
+    "category": "guides",
+    "title": "Crypto Tax Basics for Beginners: What You Need to Know | CryptoBeacon"
+  },
+  {
+    "file": "guides.cryptocurrency-taxes-explained.tsx",
+    "route": "/guides/cryptocurrency-taxes-explained",
+    "category": "guides",
+    "title": "Cryptocurrency Taxes Explained: Capital Gains, Income & Reporting | CryptoBeacon"
+  },
+  {
+    "file": "guides.custodial-vs-non-custodial-wallets-explained.tsx",
+    "route": "/guides/custodial-vs-non-custodial-wallets-explained",
+    "category": "guides",
+    "title": "Custodial vs Non-Custodial Crypto Wallets Compared"
+  },
+  {
+    "file": "guides.exchange-or-personal-wallet-crypto-storage.tsx",
+    "route": "/guides/exchange-or-personal-wallet-crypto-storage",
+    "category": "guides",
+    "title": "Exchange or Personal Wallet? A Crypto Storage Guide | CryptoBeacon"
+  },
+  {
+    "file": "guides.hardware-wallet-comparison-guide.tsx",
+    "route": "/guides/hardware-wallet-comparison-guide",
+    "category": "guides",
+    "title": "Hardware Wallet Comparison Guide: Ledger, Trezor & More | CryptoBeacon"
+  },
+  {
+    "file": "guides.hot-wallets-vs-cold-wallets-explained.tsx",
+    "route": "/guides/hot-wallets-vs-cold-wallets-explained",
+    "category": "guides",
+    "title": "Hot Wallets vs. Cold Wallets: Which is Right for You? | CryptoBeacon"
+  },
+  {
+    "file": "guides.how-crypto-exchanges-are-regulated.tsx",
+    "route": "/guides/how-crypto-exchanges-are-regulated",
+    "category": "guides",
+    "title": "How Crypto Exchanges Are Regulated: Licensing & Compliance | CryptoBeacon"
+  },
+  {
+    "file": "guides.how-cryptocurrency-regulation-works.tsx",
+    "route": "/guides/how-cryptocurrency-regulation-works",
+    "category": "guides",
+    "title": "How Cryptocurrency Regulation Works: Agencies, Frameworks & Jurisdictions | CryptoBeacon"
+  },
+  {
+    "file": "guides.how-to-move-crypto-from-coinbase-to-hardware-wallet.tsx",
+    "route": "/guides/how-to-move-crypto-from-coinbase-to-hardware-wallet",
+    "category": "guides",
+    "title": "Transfer Crypto From Coinbase To A Hardware Wallet"
+  },
+  {
+    "file": "guides.how-to-read-a-block-explorer.tsx",
+    "route": "/guides/how-to-read-a-block-explorer",
+    "category": "guides",
+    "title": "How to Read a Block Explorer (Beginner"
+  },
+  {
+    "file": "guides.how-to-read-a-blockchain-explorer-etherscan.tsx",
+    "route": "/guides/how-to-read-a-blockchain-explorer-etherscan",
+    "category": "guides",
+    "title": "How to Read a Blockchain Explorer: Etherscan Guide"
+  },
+  {
+    "file": "guides.how-to-read-crypto-news-without-hype.tsx",
+    "route": "/guides/how-to-read-crypto-news-without-hype",
+    "category": "guides",
+    "title": "How to Read Crypto News Without Getting Swept Up in Hype | CryptoBeacon"
+  },
+  {
+    "file": "guides.how-to-set-up-metamask-step-by-step.tsx",
+    "route": "/guides/how-to-set-up-metamask-step-by-step",
+    "category": "guides",
+    "title": "How to Set Up MetaMask: Step-by-Step Walkthrough (2026) | CryptoBeacon"
+  },
+  {
+    "file": "guides.how-to-verify-a-crypto-wallet-address.tsx",
+    "route": "/guides/how-to-verify-a-crypto-wallet-address",
+    "category": "guides",
+    "title": "Verify a Crypto Wallet Address Before Sending Funds"
+  },
+  {
+    "file": "guides.index.tsx",
+    "route": "/guides/index",
+    "category": "guides",
+    "title": "Cryptocurrency Guides & Explanations — CryptoBeacon"
+  },
+  {
+    "file": "guides.not-your-keys-not-your-coins-meaning.tsx",
+    "route": "/guides/not-your-keys-not-your-coins-meaning",
+    "category": "guides",
+    "title": "What"
+  },
+  {
+    "file": "guides.stablecoin-regulation-explained.tsx",
+    "route": "/guides/stablecoin-regulation-explained",
+    "category": "guides",
+    "title": "Stablecoin Regulation Explained: Rules, Reserves & MiCA | CryptoBeacon"
+  },
+  {
+    "file": "guides.what-is-a-blockchain-fork.tsx",
+    "route": "/guides/what-is-a-blockchain-fork",
+    "category": "guides",
+    "title": "What Is a Blockchain Fork? Explained Simply | CryptoBeacon"
+  },
+  {
+    "file": "guides.what-is-a-crypto-cold-wallet-do-you-need-one.tsx",
+    "route": "/guides/what-is-a-crypto-cold-wallet-do-you-need-one",
+    "category": "guides",
+    "title": "What Is a Crypto Cold Wallet? Do You Actually Need One?"
+  },
+  {
+    "file": "guides.what-is-a-crypto-wallet-address.tsx",
+    "route": "/guides/what-is-a-crypto-wallet-address",
+    "category": "guides",
+    "title": "What Is a Crypto Wallet Address? How It Works and How to Use It Safely | CryptoBeacon"
+  },
+  {
+    "file": "guides.what-is-a-private-key.tsx",
+    "route": "/guides/what-is-a-private-key",
+    "category": "guides",
+    "title": "What Is a Private Key in Crypto? A Plain-Language Explainer | CryptoBeacon"
+  },
+  {
+    "file": "guides.what-is-a-short-squeeze-crypto-explained.tsx",
+    "route": "/guides/what-is-a-short-squeeze-crypto-explained",
+    "category": "guides",
+    "title": "What Is a Short Squeeze in Crypto? Mechanics Explained | CryptoBeacon"
+  },
+  {
+    "file": "guides.what-is-a-smart-contract-explained.tsx",
+    "route": "/guides/what-is-a-smart-contract-explained",
+    "category": "guides",
+    "title": "guides what is a smart contract explained"
+  },
+  {
+    "file": "guides.what-is-a-stablecoin.tsx",
+    "route": "/guides/what-is-a-stablecoin",
+    "category": "guides",
+    "title": "What is a Stablecoin? The Bridge Between Crypto and Fiat | CryptoBeacon"
+  },
+  {
+    "file": "guides.what-is-a-wallet-address.tsx",
+    "route": "/guides/what-is-a-wallet-address",
+    "category": "guides",
+    "title": "What Is a Wallet Address? A Beginner"
+  },
+  {
+    "file": "guides.what-is-aml-in-crypto.tsx",
+    "route": "/guides/what-is-aml-in-crypto",
+    "category": "guides",
+    "title": "What Is AML in Crypto? Anti-Money Laundering Rules Explained | CryptoBeacon"
+  },
+  {
+    "file": "guides.what-is-gas-fee-optimization-when-to-send.tsx",
+    "route": "/guides/what-is-gas-fee-optimization-when-to-send",
+    "category": "guides",
+    "title": "Gas Fee Optimization: Best Time To Send Transactions"
+  },
+  {
+    "file": "guides.what-is-kyc-in-cryptocurrency.tsx",
+    "route": "/guides/what-is-kyc-in-cryptocurrency",
+    "category": "guides",
+    "title": "What Is KYC in Cryptocurrency? Requirements & Why It Matters | CryptoBeacon"
+  },
+  {
+    "file": "guides.what-it-means-when-exchange-pauses-withdrawals.tsx",
+    "route": "/guides/what-it-means-when-exchange-pauses-withdrawals",
+    "category": "guides",
+    "title": "What Does It Mean When an Exchange Pauses Withdrawals? | CryptoBeacon"
+  },
+  {
+    "file": "guides.why-bitcoin-price-moves-more-than-stocks.tsx",
+    "route": "/guides/why-bitcoin-price-moves-more-than-stocks",
+    "category": "guides",
+    "title": "Why Does Bitcoin"
+  },
+  {
+    "file": "guides.why-crypto-regulation-matters.tsx",
+    "route": "/guides/why-crypto-regulation-matters",
+    "category": "guides",
+    "title": "guides why crypto regulation matters"
+  },
+  {
+    "file": "guides.why-governments-regulate-cryptocurrency.tsx",
+    "route": "/guides/why-governments-regulate-cryptocurrency",
+    "category": "guides",
+    "title": "Why Do Governments Regulate Cryptocurrency? Full Guide | CryptoBeacon"
+  },
+  {
+    "file": "learn.index.tsx",
+    "route": "/learn/index",
+    "category": "learn",
+    "title": "Learn Crypto: Blockchain, Bitcoin & Ethereum Guides | CryptoBeacon"
+  },
+  {
+    "file": "learn.tsx",
+    "route": "/learn",
+    "category": "learn",
+    "title": "learn"
+  },
+  {
+    "file": "news.bitcoin-etf-outflows-hawkish-fed-speech-crypto-rally.tsx",
+    "route": "/news/bitcoin-etf-outflows-hawkish-fed-speech-crypto-rally",
+    "category": "news",
+    "title": "Bitcoin ETF Outflows and Hawkish Fed Speech: Is the Crypto Rally Losing Momentum? | CryptoBeacon"
+  },
+  {
+    "file": "news.bitcoin-jobs-report-etf-inflows-september-2026.tsx",
+    "route": "/news/bitcoin-jobs-report-etf-inflows-september-2026",
+    "category": "news",
+    "title": "news bitcoin jobs report etf inflows september 2026"
+  },
+  {
+    "file": "news.bitcoin-rally-august-2026.tsx",
+    "route": "/news/bitcoin-rally-august-2026",
+    "category": "news",
+    "title": "Bitcoin Rallies Toward $77K: What"
+  },
+  {
+    "file": "news.bitcoin-september-rally-macro-test.tsx",
+    "route": "/news/bitcoin-september-rally-macro-test",
+    "category": "news",
+    "title": "Bitcoin"
+  },
+  {
+    "file": "news.ethereum-merge-two-years-later.tsx",
+    "route": "/news/ethereum-merge-two-years-later",
+    "category": "news",
+    "title": "The Ethereum Merge: Two Years Later — What Actually Changed | CryptoBeacon"
+  },
+  {
+    "file": "news.index.tsx",
+    "route": "/news/index",
+    "category": "news",
+    "title": "Crypto News — CryptoBeacon"
+  },
+  {
+    "file": "news.liquid-network-3400-btc-returned-320-million-incident.tsx",
+    "route": "/news/liquid-network-3400-btc-returned-320-million-incident",
+    "category": "news",
+    "title": "Liquid Network Recovers 3,400 BTC After $320 Million Incident—What Happens Next? | CryptoBeacon"
+  },
+  {
+    "file": "news.liquid-network-hack-4000-btc-withdrawal.tsx",
+    "route": "/news/liquid-network-hack-4000-btc-withdrawal",
+    "category": "news",
+    "title": "news liquid network hack 4000 btc withdrawal"
+  },
+  {
+    "file": "news.oil-above-100-bitcoin-crypto-cpi-impact.tsx",
+    "route": "/news/oil-above-100-bitcoin-crypto-cpi-impact",
+    "category": "news",
+    "title": "Oil Above $100 Ahead of U.S. CPI: What It Means for Bitcoin and Crypto | CryptoBeacon"
+  },
+  {
+    "file": "news.should-cryptocurrency-be-regulated.tsx",
+    "route": "/news/should-cryptocurrency-be-regulated",
+    "category": "news",
+    "title": "Should Crypto Be Regulated? The Arguments on Both Sides"
+  },
+  {
+    "file": "news.standard-chartered-uae-institutional-bitcoin-ether-trading.tsx",
+    "route": "/news/standard-chartered-uae-institutional-bitcoin-ether-trading",
+    "category": "news",
+    "title": "Standard Chartered Launches Bitcoin and Ether Spot Trading for UAE Institutions | CryptoBeacon"
+  },
+  {
+    "file": "news.symbiosis-bitcoin-bridge-exploit-sybtc-unbacked-mint.tsx",
+    "route": "/news/symbiosis-bitcoin-bridge-exploit-sybtc-unbacked-mint",
+    "category": "news",
+    "title": "Symbiosis Bitcoin Bridge Exploit Mints Unbacked syBTC: What Users Should Check | CryptoBeacon"
+  },
+  {
+    "file": "news.trezor-brevo-phishing-email-breach-2026.tsx",
+    "route": "/news/trezor-brevo-phishing-email-breach-2026",
+    "category": "news",
+    "title": "Trezor Email Breach Sends Fake Wallet Alert to 347,000 Users: What to Do | CryptoBeacon"
+  },
+  {
+    "file": "news.what-is-on-chain-trading-vs-exchange.tsx",
+    "route": "/news/what-is-on-chain-trading-vs-exchange",
+    "category": "news",
+    "title": "On-Chain Trading vs Exchange Trading | CryptoBeacon"
+  },
+  {
+    "file": "news.what-is-the-clarity-act-crypto.tsx",
+    "route": "/news/what-is-the-clarity-act-crypto",
+    "category": "news",
+    "title": "What Is the Clarity Act, and What Would It Actually Change? | CryptoBeacon"
+  },
+  {
+    "file": "news.why-are-crypto-atms-everywhere.tsx",
+    "route": "/news/why-are-crypto-atms-everywhere",
+    "category": "news",
+    "title": "Why Are Crypto ATMs Everywhere? | CryptoBeacon"
+  },
+  {
+    "file": "security.address-poisoning-scams-how-they-work.tsx",
+    "route": "/security/address-poisoning-scams-how-they-work",
+    "category": "security",
+    "title": "Address Poisoning Scams: How They Work & Avoid Them"
+  },
+  {
+    "file": "security.common-crypto-scams.tsx",
+    "route": "/security/common-crypto-scams",
+    "category": "security",
+    "title": "Common Crypto Scams: Rug Pulls, Pig Butchering & More | CryptoBeacon"
+  },
+  {
+    "file": "security.crypto-security-hub.tsx",
+    "route": "/security/crypto-security-hub",
+    "category": "security",
+    "title": "Crypto Security Hub: Complete Guide to Protecting Your Assets | CryptoBeacon"
+  },
+  {
+    "file": "security.crypto-wallet-drainer-scams-explained.tsx",
+    "route": "/security/crypto-wallet-drainer-scams-explained",
+    "category": "security",
+    "title": "Crypto Wallet Drainer Scams Explained | CryptoBeacon"
+  },
+  {
+    "file": "security.defi-risks-explained.tsx",
+    "route": "/security/defi-risks-explained",
+    "category": "security",
+    "title": "DeFi Risks Explained: Smart Contract Flaws & Impermanent Loss | CryptoBeacon"
+  },
+  {
+    "file": "security.exchange-account-security.tsx",
+    "route": "/security/exchange-account-security",
+    "category": "security",
+    "title": "Exchange Account Security: Protect Your Crypto on Centralised Exchanges | CryptoBeacon"
+  },
+  {
+    "file": "security.fake-airdrop-scams-explained.tsx",
+    "route": "/security/fake-airdrop-scams-explained",
+    "category": "security",
+    "title": "Fake Airdrop Scams Explained: How They Work & How to Stay Safe | CryptoBeacon"
+  },
+  {
+    "file": "security.fake-wallet-apps-explained.tsx",
+    "route": "/security/fake-wallet-apps-explained",
+    "category": "security",
+    "title": "Fake Crypto Wallet Apps: How to Spot Them Before You Download | CryptoBeacon"
+  },
+  {
+    "file": "security.hardware-wallet-mistakes-to-avoid.tsx",
+    "route": "/security/hardware-wallet-mistakes-to-avoid",
+    "category": "security",
+    "title": "5 Fatal Hardware Wallet Mistakes and How to Avoid Them | CryptoBeacon"
+  },
+  {
+    "file": "security.how-crypto-phishing-scams-work.tsx",
+    "route": "/security/how-crypto-phishing-scams-work",
+    "category": "security",
+    "title": "How Crypto Phishing Scams Work: Attack Types Explained | CryptoBeacon"
+  },
+  {
+    "file": "security.how-to-avoid-crypto-phishing-scams.tsx",
+    "route": "/security/how-to-avoid-crypto-phishing-scams",
+    "category": "security",
+    "title": "How to Avoid Crypto Phishing Scams | CryptoBeacon"
+  },
+  {
+    "file": "security.how-to-check-if-smart-contract-is-safe.tsx",
+    "route": "/security/how-to-check-if-smart-contract-is-safe",
+    "category": "security",
+    "title": "Check If a Smart Contract Is Safe Before Interacting"
+  },
+  {
+    "file": "security.how-to-identify-a-fake-crypto-website.tsx",
+    "route": "/security/how-to-identify-a-fake-crypto-website",
+    "category": "security",
+    "title": "How to Identify a Fake Crypto Website: 7 Checks | CryptoBeacon"
+  },
+  {
+    "file": "security.how-to-revoke-smart-contract-approvals.tsx",
+    "route": "/security/how-to-revoke-smart-contract-approvals",
+    "category": "security",
+    "title": "How to Revoke Smart Contract Approvals | CryptoBeacon"
+  },
+  {
+    "file": "security.how-to-revoke-token-approvals-metamask.tsx",
+    "route": "/security/how-to-revoke-token-approvals-metamask",
+    "category": "security",
+    "title": "How to Revoke Token Approvals on MetaMask | CryptoBeacon"
+  },
+  {
+    "file": "security.how-to-spot-a-fake-crypto-wallet-app.tsx",
+    "route": "/security/how-to-spot-a-fake-crypto-wallet-app",
+    "category": "security",
+    "title": "How to Spot a Fake Crypto Wallet App | CryptoBeacon"
+  },
+  {
+    "file": "security.how-to-spot-a-rug-pull.tsx",
+    "route": "/security/how-to-spot-a-rug-pull",
+    "category": "security",
+    "title": "How to Spot a Crypto Rug Pull: Red Flags to Watch For | CryptoBeacon"
+  },
+  {
+    "file": "security.how-to-store-crypto-seed-phrase-safely.tsx",
+    "route": "/security/how-to-store-crypto-seed-phrase-safely",
+    "category": "security",
+    "title": "How to Store a Crypto Seed Phrase Safely | CryptoBeacon"
+  },
+  {
+    "file": "security.how-to-verify-a-crypto-transaction.tsx",
+    "route": "/security/how-to-verify-a-crypto-transaction",
+    "category": "security",
+    "title": "How to Verify a Crypto Transaction Using a Block Explorer | CryptoBeacon"
+  },
+  {
+    "file": "security.index.tsx",
+    "route": "/security/index",
+    "category": "security",
+    "title": "Security & Scam Awareness — CryptoBeacon"
+  },
+  {
+    "file": "security.is-this-airdrop-a-scam.tsx",
+    "route": "/security/is-this-airdrop-a-scam",
+    "category": "security",
+    "title": "Is This Airdrop a Scam? How to Tell | CryptoBeacon"
+  },
+  {
+    "file": "security.private-key-vs-seed-phrase.tsx",
+    "route": "/security/private-key-vs-seed-phrase",
+    "category": "security",
+    "title": "Private Key vs Seed Phrase: What"
+  },
+  {
+    "file": "security.seed-phrase-storage-steel-vs-paper-vs-metal.tsx",
+    "route": "/security/seed-phrase-storage-steel-vs-paper-vs-metal",
+    "category": "security",
+    "title": "security seed phrase storage steel vs paper vs metal"
+  },
+  {
+    "file": "security.sim-swap-attacks-crypto-prevention.tsx",
+    "route": "/security/sim-swap-attacks-crypto-prevention",
+    "category": "security",
+    "title": "SIM Swap Attacks on Crypto Accounts: Prevention Guide"
+  },
+  {
+    "file": "security.two-factor-authentication-for-crypto.tsx",
+    "route": "/security/two-factor-authentication-for-crypto",
+    "category": "security",
+    "title": "Two-Factor Authentication for Crypto: SMS vs TOTP vs Hardware Keys | CryptoBeacon"
+  },
+  {
+    "file": "security.what-happens-if-you-lose-your-hardware-wallet.tsx",
+    "route": "/security/what-happens-if-you-lose-your-hardware-wallet",
+    "category": "security",
+    "title": "Lost Hardware Wallet Recovery: What You Need to Know"
+  },
+  {
+    "file": "security.what-is-a-crypto-atm-are-they-safe.tsx",
+    "route": "/security/what-is-a-crypto-atm-are-they-safe",
+    "category": "security",
+    "title": "What is a Crypto ATM and Are They Safe? | CryptoBeacon"
+  },
+  {
+    "file": "security.what-is-a-seed-phrase.tsx",
+    "route": "/security/what-is-a-seed-phrase",
+    "category": "security",
+    "title": "What Is a Seed Phrase? Security Guide for Crypto Users | CryptoBeacon"
+  },
+  {
+    "file": "security.what-to-do-if-your-crypto-wallet-is-hacked.tsx",
+    "route": "/security/what-to-do-if-your-crypto-wallet-is-hacked",
+    "category": "security",
+    "title": "What to Do If Your Crypto Wallet Is Hacked: Emergency Action Guide | CryptoBeacon"
+  },
+  {
+    "file": "taxes.index.tsx",
+    "route": "/taxes/index",
+    "category": "taxes",
+    "title": "Crypto Taxes: Capital Gains, Income & Reporting | CryptoBeacon"
+  },
+  {
+    "file": "taxes.tsx",
+    "route": "/taxes",
+    "category": "taxes",
+    "title": "taxes"
+  }
+]

@@ -14,9 +14,8 @@ import { FAQ } from "@/components/FAQ";
 import { RelatedArticles } from "@/components/RelatedArticles";
 
 const URL = "https://www.cryptobeacon.site/guides/why-bitcoin-price-moves-more-than-stocks";
-const TITLE = "Why Does Bitcoin's Price Move More Than Stocks? | CryptoBeacon";
-const DESC =
-  "A plain-language look at the structural reasons Bitcoin's price swings more than traditional assets — no predictions, just the mechanics.";
+const TITLE = "Why Does Bitcoin Price Move More Than Stocks? Volatility";
+const DESC = "Understand the structural reasons behind Bitcoin price volatility: 24/7 trading, lack of circuit breakers, leveraged derivatives, and market liquidity.";
 const PUBLISHED = "2026-08-12";
 let MODIFIED = PUBLISHED;
 let keyTakeaway = "";

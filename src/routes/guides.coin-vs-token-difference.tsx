@@ -14,8 +14,8 @@ import { FAQ } from "@/components/FAQ";
 import { RelatedArticles } from "@/components/RelatedArticles";
 
 const URL = "https://www.cryptobeacon.site/guides/coin-vs-token-difference";
-const TITLE = "The Difference Between a Coin and a Token | CryptoBeacon";
-const DESC = "Understand the fundamental technical and functional differences between crypto coins and tokens.";
+const TITLE = "Difference Between Coin and Token: Crypto Asset Guide";
+const DESC = "Understand the fundamental differences between cryptocurrency coins and tokens. Learn blockchain layer independence, gas utility, and token standards.";
 const PUBLISHED = "2026-09-12";
 let MODIFIED = PUBLISHED;
 let keyTakeaway = "";

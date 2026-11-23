@@ -9,10 +9,8 @@ import { Disclaimer } from "@/components/Disclaimer";
 
 
 const URL = "https://www.cryptobeacon.site/guides/what-is-a-crypto-wallet-address";
-const TITLE =
-  "What Is a Crypto Wallet Address? How It Works and How to Use It Safely | CryptoBeacon";
-const DESC =
-  "A plain-language guide to what a crypto wallet address is, how it's created, why it's safe to share, and the common mistakes that lead to lost funds.";
+const TITLE = "What Is a Crypto Wallet Address? Safe Usage Guide";
+const DESC = "A plain-language guide to crypto wallet addresses: learn address formats across blockchains, test transaction best practices, and address poisoning defense.";
 const PUBLISHED = "2026-08-06";
 
 const faqs: { q: string; a: string }[] = [

@@ -12,9 +12,8 @@ import { FAQ } from "@/components/FAQ";
 import { RelatedArticles } from "@/components/RelatedArticles";
 
 const URL = "https://www.cryptobeacon.site/security/how-to-identify-a-fake-crypto-website";
-const TITLE = "How to Identify a Fake Crypto Website: 7 Checks | CryptoBeacon";
-const DESC =
-  "Learn how to spot a fake crypto website before it's too late — URL inspection, SSL certificate checks, Whois lookups, typosquatting red flags, and clipboard address verification.";
+const TITLE = "How to Identify a Fake Crypto Website: 7 Red Flags";
+const DESC = "Learn how to spot a fake crypto website before entering keys or signing transactions. Check domain spoofing, SSL certificates, and search ad traps.";
 const PUBLISHED = "2026-09-01";
 let MODIFIED = PUBLISHED;
 let keyTakeaway = "";

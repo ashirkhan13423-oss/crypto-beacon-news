@@ -45,6 +45,7 @@ export function buildMetadata(args: MetadataArgs) {
 
   const meta = [
     { title },
+    { name: "viewport", content: "width=device-width, initial-scale=1" },
     { name: "description", content: description },
     { property: "og:title", content: title },
     { property: "og:description", content: description },

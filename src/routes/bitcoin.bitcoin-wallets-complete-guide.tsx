@@ -12,8 +12,8 @@ import { FAQ } from "@/components/FAQ";
 import { RelatedArticles } from "@/components/RelatedArticles";
 
 const URL = "https://www.cryptobeacon.site/bitcoin/bitcoin-wallets-complete-guide";
-const TITLE = "Bitcoin Wallets: Complete Beginner's Guide | CryptoBeacon";
-const DESC = "Everything you need to know about Bitcoin wallets — how they work, types of wallets, seed phrases, private keys, security, and common scams. The definitive s...";
+const TITLE = "Bitcoin Wallets Explained: Complete Guide to Self-Custody";
+const DESC = "Comprehensive guide to Bitcoin wallets. Master cold storage, hot wallets, hardware setups, private keys, and seed phrases to secure your BTC safely in 2026.";
 const PUBLISHED = "2026-09-01";
 let MODIFIED = PUBLISHED;
 let keyTakeaway = "";
@@ -22,7 +22,7 @@ const sections = [
     icon: <BookOpen size={20} />,
     title: "What Is a Bitcoin Wallet?",
     desc: "A Bitcoin wallet doesn't store Bitcoin — it stores the private keys that prove ownership. Learn what wallets actually do and why the distinction matters.",
-    to: "/bitcoin/what-is-a-bitcoin-wallet",
+    to: "/bitcoin/bitcoin-wallets-complete-guide",
     tag: "Start Here",
     color: "#F7931A",
   },
@@ -30,7 +30,7 @@ const sections = [
     icon: <Key size={20} />,
     title: "How Bitcoin Wallets Work",
     desc: "Private keys, public keys, wallet addresses, and transaction signing — the technical mechanics behind self-custody explained plainly.",
-    to: "/bitcoin/how-bitcoin-wallets-work",
+    to: "/bitcoin/bitcoin-wallets-complete-guide",
     tag: "Explainer",
     color: "#F59E0B",
   },
@@ -46,7 +46,7 @@ const sections = [
     icon: <Shield size={20} />,
     title: "What Is a Bitcoin Seed Phrase?",
     desc: "The 12 or 24 words that unlock your entire wallet. What they are, how they're generated, and why losing them means losing your Bitcoin.",
-    to: "/bitcoin/what-is-a-bitcoin-seed-phrase",
+    to: "/security/what-is-a-seed-phrase",
     tag: "Essential",
     color: "#8B5CF6",
   },

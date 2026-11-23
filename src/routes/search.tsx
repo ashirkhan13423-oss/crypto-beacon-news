@@ -36,7 +36,7 @@ const ARTICLES = [
     title: "What Is a Bitcoin Wallet? Types Explained",
     description:
       "A Bitcoin wallet doesn't hold bitcoin. It holds keys. Here's what wallets actually do, the main types, and how custody differs between each of them.",
-    path: "/bitcoin/what-is-a-bitcoin-wallet",
+    path: "/bitcoin/bitcoin-wallets-complete-guide",
     category: "Bitcoin",
   },
   {

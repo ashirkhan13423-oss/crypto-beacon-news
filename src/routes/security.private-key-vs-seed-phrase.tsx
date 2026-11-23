@@ -12,9 +12,8 @@ import { FAQ } from "@/components/FAQ";
 import { RelatedArticles } from "@/components/RelatedArticles";
 
 const URL = "https://www.cryptobeacon.site/security/private-key-vs-seed-phrase";
-const TITLE = "Private Key vs Seed Phrase: What's the Difference? | CryptoBeacon";
-const DESC =
-  "Private key vs seed phrase — what each is, how they're related, when each is used, and the security implications of each type of cryptographic secret in self-custody.";
+const TITLE = "Private Key vs Seed Phrase: What Is the Real Difference?";
+const DESC = "Understand the technical and practical differences between a private key and a seed phrase. Learn derivation paths, BIP-39 standards, and secure backup.";
 const PUBLISHED = "2026-09-01";
 let MODIFIED = PUBLISHED;
 let keyTakeaway = "";

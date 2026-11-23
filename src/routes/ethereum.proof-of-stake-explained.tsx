@@ -12,9 +12,8 @@ import { FAQ } from "@/components/FAQ";
 import { RelatedArticles } from "@/components/RelatedArticles";
 
 const URL = "https://www.cryptobeacon.site/ethereum/proof-of-stake-explained";
-const TITLE = "Proof of Stake Explained: How Ethereum's Consensus Works | CryptoBeacon";
-const DESC =
-  "How does Ethereum's Proof of Stake work? This guide explains validators, staking, finality, slashing, and how PoS replaced Proof of Work mining in The Merge.";
+const TITLE = "Proof of Stake Explained: How Ethereum Consensus Operates";
+const DESC = "Discover how Ethereum Proof of Stake works. Explore validator duties, 32 ETH requirements, slashing penalties, and how PoS differs from Proof of Work.";
 const PUBLISHED = "2026-09-01";
 let MODIFIED = PUBLISHED;
 let keyTakeaway = "";

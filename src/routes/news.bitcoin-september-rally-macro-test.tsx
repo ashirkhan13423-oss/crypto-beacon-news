@@ -7,10 +7,8 @@ import hero from "@/assets/news-btc-september-macro-test.webp";
 
 const URL =
   "https://www.cryptobeacon.site/news/bitcoin-september-rally-macro-test";
-const TITLE =
-  "Bitcoin's September Rally Faces a New Macro Test: Oil, Yields and the Fed | CryptoBeacon";
-const DESC =
-  "Brent crude near $96, the U.S. 10-year yield approaching 4.8%, and a 68% chance of a September Fed rate hike are pressuring Bitcoin toward $77K–$78K...";
+const TITLE = "Bitcoin Rally Faces Macro Test: CPI, Oil, and Fed Rates";
+const DESC = "Brent crude near $96, the U.S. 10-year yield approaching 4.8%, and a 68% chance of a September Fed rate hike are pressuring Bitcoin toward $77K–$78K levels.";
 const PUBLISHED = "2026-09-02";
 
 const faqs = [

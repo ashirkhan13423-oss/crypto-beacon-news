@@ -83,7 +83,7 @@ function AltcoinsHub() {
             Altcoins &amp; Stablecoins
           </h1>
           <p className="font-body-lg text-body-lg text-on-surface-variant">
-            "Altcoin" covers every cryptocurrency other than Bitcoin. CryptoBeacon's current coverage in this section focuses on the mechanics that apply broadly across the altcoin market: how stablecoins work and how they're regulated, what happens when a blockchain forks into two competing chains, how short squeezes and leverage affect smaller-cap tokens, and the specific risks — including rug pulls — that are more common in altcoin markets than in Bitcoin or Ethereum. Guides on specific networks (Solana, XRP, Avalanche) are planned for a future update.
+            &quot;Altcoin&quot; covers every cryptocurrency other than Bitcoin. Start with our foundational guide on <Link to="/altcoins/what-is-an-altcoin" className="text-secondary font-medium hover:underline">what is an altcoin</Link> to understand the broader market hierarchy, token classifications, and distinct risk profiles. CryptoBeacon&apos;s coverage in this section focuses on the mechanics that apply broadly across the altcoin market: how stablecoins work and how they&apos;re regulated, what happens when a blockchain forks into two competing chains, how short squeezes and leverage affect smaller-cap tokens, and the specific risks — including rug pulls — that are more common in altcoin markets than in Bitcoin or Ethereum.
           </p>
           {/* INTRO COPY SLOT */}
           <div className="mt-lg prose prose-lg dark:prose-invert text-on-surface">

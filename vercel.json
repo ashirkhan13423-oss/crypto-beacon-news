@@ -48,6 +48,16 @@
       "permanent": true
     },
     {
+      "source": "/bitcoin/what-is-a-bitcoin-wallet",
+      "destination": "/bitcoin/bitcoin-wallets-complete-guide",
+      "permanent": true
+    },
+    {
+      "source": "/news/why-governments-regulate-cryptocurrency",
+      "destination": "/guides/why-governments-regulate-cryptocurrency",
+      "permanent": true
+    },
+    {
       "source": "/security/seed-phrase-storage-steel-vs-paper-vs-metal",
       "destination": "/security/how-to-store-crypto-seed-phrase-safely",
       "permanent": true

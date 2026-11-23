@@ -9,9 +9,8 @@ import { Disclaimer } from "@/components/Disclaimer";
 
 
 const URL = "https://www.cryptobeacon.site/guides/not-your-keys-not-your-coins-meaning";
-const TITLE = 'What "Not Your Keys, Not Your Coins" Means | CryptoBeacon';
-const DESC =
-  'A plain-language explainer on what "not your keys, not your coins" means, why it matters, and how to tell if you actually control your crypto.';
+const TITLE = "Not Your Keys, Not Your Coins: Crypto Meaning Explained";
+const DESC = "Explore the meaning and history of Not Your Keys, Not Your Coins. Understand custodial exchange risks, proof of reserves, and self-custody essentials.";
 const PUBLISHED = "2026-07-06";
 
 const faqs: { q: string; a: string }[] = [
@@ -375,7 +374,7 @@ function ArticlePage() {
           <h2 className="font-headline-md text-headline-md text-primary mb-md">Related Reading</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-md">
             <Link
-              to="/bitcoin/what-is-a-bitcoin-wallet"
+              to="/bitcoin/bitcoin-wallets-complete-guide"
               className="block p-lg rounded-lg border border-outline-variant hover:border-secondary transition-all"
             >
               <span className="font-label-caps text-label-caps text-secondary">Bitcoin</span>

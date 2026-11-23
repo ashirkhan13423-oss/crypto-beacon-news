@@ -14,9 +14,8 @@ import { FAQ } from "@/components/FAQ";
 import { RelatedArticles } from "@/components/RelatedArticles";
 
 const URL = "https://www.cryptobeacon.site/guides/how-to-read-a-block-explorer";
-const TITLE = "How to Read a Block Explorer (Beginner's Guide) | CryptoBeacon";
-const DESC =
-  "A straightforward guide to using block explorers like Mempool.space and Etherscan to track your transactions, verify balances, and read blockchain data.";
+const TITLE = "How to Read a Block Explorer: Track Any Crypto Transfer";
+const DESC = "A straightforward guide to using block explorers like Mempool.space and Etherscan to track your transactions, verify balances, and read blockchain data.";
 const PUBLISHED = "2026-08-20";
 let MODIFIED = PUBLISHED;
 let keyTakeaway = "";

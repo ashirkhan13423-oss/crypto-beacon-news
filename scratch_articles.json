@@ -1,0 +1,602 @@
+[
+  {
+    "file": "/altcoins/what-is-an-ai-crypto-token",
+    "route": "/altcoins/what-is-an-ai-crypto-token",
+    "words": 291
+  },
+  {
+    "file": "/altcoins/what-is-an-altcoin",
+    "route": "/altcoins/what-is-an-altcoin",
+    "words": 359
+  },
+  {
+    "file": "/altcoins/why-do-meme-coins-have-value",
+    "route": "/altcoins/why-do-meme-coins-have-value",
+    "words": 303
+  },
+  {
+    "file": "/bitcoin/bitcoin-address-vs-wallet-address",
+    "route": "/bitcoin/bitcoin-address-vs-wallet-address",
+    "words": 505
+  },
+  {
+    "file": "/bitcoin/bitcoin-lightning-network-explained",
+    "route": "/bitcoin/bitcoin-lightning-network-explained",
+    "words": 674
+  },
+  {
+    "file": "/bitcoin/bitcoin-wallets-complete-guide",
+    "route": "/bitcoin/bitcoin-wallets-complete-guide",
+    "words": 590
+  },
+  {
+    "file": "/bitcoin/coinbase-vs-kraken-vs-binance-exchange-comparison",
+    "route": "/bitcoin/coinbase-vs-kraken-vs-binance-exchange-comparison",
+    "words": 654
+  },
+  {
+    "file": "/bitcoin/common-bitcoin-wallet-scams",
+    "route": "/bitcoin/common-bitcoin-wallet-scams",
+    "words": 477
+  },
+  {
+    "file": "/bitcoin/how-bitcoin-wallets-work",
+    "route": "/bitcoin/how-bitcoin-wallets-work",
+    "words": 5
+  },
+  {
+    "file": "/bitcoin/how-do-bitcoin-etfs-affect-price",
+    "route": "/bitcoin/how-do-bitcoin-etfs-affect-price",
+    "words": 774
+  },
+  {
+    "file": "/bitcoin/how-does-bitcoin-halving-work",
+    "route": "/bitcoin/how-does-bitcoin-halving-work",
+    "words": 690
+  },
+  {
+    "file": "/bitcoin/how-to-buy-your-first-bitcoin-safely",
+    "route": "/bitcoin/how-to-buy-your-first-bitcoin-safely",
+    "words": 1000
+  },
+  {
+    "file": "/bitcoin/how-to-send-bitcoin-safely",
+    "route": "/bitcoin/how-to-send-bitcoin-safely",
+    "words": 1043
+  },
+  {
+    "file": "/bitcoin/what-happens-if-you-lose-your-seed-phrase",
+    "route": "/bitcoin/what-happens-if-you-lose-your-seed-phrase",
+    "words": 321
+  },
+  {
+    "file": "/bitcoin/what-is-a-bitcoin-node",
+    "route": "/bitcoin/what-is-a-bitcoin-node",
+    "words": 754
+  },
+  {
+    "file": "/bitcoin/what-is-a-bitcoin-seed-phrase",
+    "route": "/bitcoin/what-is-a-bitcoin-seed-phrase",
+    "words": 5
+  },
+  {
+    "file": "/bitcoin/what-is-a-bitcoin-wallet",
+    "route": "/bitcoin/what-is-a-bitcoin-wallet",
+    "words": 5
+  },
+  {
+    "file": "/bitcoin/what-is-bitcoin-mining",
+    "route": "/bitcoin/what-is-bitcoin-mining",
+    "words": 787
+  },
+  {
+    "file": "/bitcoin/what-is-the-bitcoin-halving",
+    "route": "/bitcoin/what-is-the-bitcoin-halving",
+    "words": 5
+  },
+  {
+    "file": "/bitcoin/when-is-the-bitcoin-halving",
+    "route": "/bitcoin/when-is-the-bitcoin-halving",
+    "words": 1065
+  },
+  {
+    "file": "/bitcoin/why-bitcoin-mining-uses-so-much-energy",
+    "route": "/bitcoin/why-bitcoin-mining-uses-so-much-energy",
+    "words": 330
+  },
+  {
+    "file": "/bitcoin/why-do-bond-yields-affect-bitcoin-price",
+    "route": "/bitcoin/why-do-bond-yields-affect-bitcoin-price",
+    "words": 795
+  },
+  {
+    "file": "/ethereum/can-you-send-bitcoin-to-an-ethereum-address",
+    "route": "/ethereum/can-you-send-bitcoin-to-an-ethereum-address",
+    "words": 698
+  },
+  {
+    "file": "/ethereum/ethereum-complete-beginners-guide",
+    "route": "/ethereum/ethereum-complete-beginners-guide",
+    "words": 373
+  },
+  {
+    "file": "/ethereum/ethereum-layer-2-scaling-rollups-explained",
+    "route": "/ethereum/ethereum-layer-2-scaling-rollups-explained",
+    "words": 616
+  },
+  {
+    "file": "/ethereum/ethereum-transaction-fees-explained",
+    "route": "/ethereum/ethereum-transaction-fees-explained",
+    "words": 382
+  },
+  {
+    "file": "/ethereum/ethereum-validators-explained",
+    "route": "/ethereum/ethereum-validators-explained",
+    "words": 277
+  },
+  {
+    "file": "/ethereum/ethereum-vs-bitcoin",
+    "route": "/ethereum/ethereum-vs-bitcoin",
+    "words": 415
+  },
+  {
+    "file": "/ethereum/ethereum-wallets-explained",
+    "route": "/ethereum/ethereum-wallets-explained",
+    "words": 421
+  },
+  {
+    "file": "/ethereum/how-does-ethereum-staking-work",
+    "route": "/ethereum/how-does-ethereum-staking-work",
+    "words": 5
+  },
+  {
+    "file": "/ethereum/how-ethereum-works",
+    "route": "/ethereum/how-ethereum-works",
+    "words": 406
+  },
+  {
+    "file": "/ethereum/how-to-convert-bitcoin-to-ethereum",
+    "route": "/ethereum/how-to-convert-bitcoin-to-ethereum",
+    "words": 736
+  },
+  {
+    "file": "/ethereum/how-to-stake-eth-on-lido-vs-rocketpool",
+    "route": "/ethereum/how-to-stake-eth-on-lido-vs-rocketpool",
+    "words": 855
+  },
+  {
+    "file": "/ethereum/proof-of-stake-explained",
+    "route": "/ethereum/proof-of-stake-explained",
+    "words": 393
+  },
+  {
+    "file": "/ethereum/what-are-gas-fees-how-to-save",
+    "route": "/ethereum/what-are-gas-fees-how-to-save",
+    "words": 642
+  },
+  {
+    "file": "/ethereum/what-is-a-smart-contract",
+    "route": "/ethereum/what-is-a-smart-contract",
+    "words": 781
+  },
+  {
+    "file": "/ethereum/what-is-an-erc-20-token",
+    "route": "/ethereum/what-is-an-erc-20-token",
+    "words": 294
+  },
+  {
+    "file": "/ethereum/what-is-defi-decentralized-finance",
+    "route": "/ethereum/what-is-defi-decentralized-finance",
+    "words": 669
+  },
+  {
+    "file": "/ethereum/what-is-ethereum-staking",
+    "route": "/ethereum/what-is-ethereum-staking",
+    "words": 715
+  },
+  {
+    "file": "/ethereum/what-is-ethereum",
+    "route": "/ethereum/what-is-ethereum",
+    "words": 450
+  },
+  {
+    "file": "/guides/coin-vs-token-difference",
+    "route": "/guides/coin-vs-token-difference",
+    "words": 977
+  },
+  {
+    "file": "/guides/crypto-dollar-cost-averaging-explained",
+    "route": "/guides/crypto-dollar-cost-averaging-explained",
+    "words": 568
+  },
+  {
+    "file": "/guides/crypto-portfolio-rebalancing-explained",
+    "route": "/guides/crypto-portfolio-rebalancing-explained",
+    "words": 865
+  },
+  {
+    "file": "/guides/crypto-regulation-explained-for-beginners",
+    "route": "/guides/crypto-regulation-explained-for-beginners",
+    "words": 330
+  },
+  {
+    "file": "/guides/crypto-regulation-hub",
+    "route": "/guides/crypto-regulation-hub",
+    "words": 397
+  },
+  {
+    "file": "/guides/crypto-regulation-vs-cryptocurrency-ban",
+    "route": "/guides/crypto-regulation-vs-cryptocurrency-ban",
+    "words": 364
+  },
+  {
+    "file": "/guides/crypto-tax-basics-for-beginners",
+    "route": "/guides/crypto-tax-basics-for-beginners",
+    "words": 919
+  },
+  {
+    "file": "/guides/cryptocurrency-taxes-explained",
+    "route": "/guides/cryptocurrency-taxes-explained",
+    "words": 368
+  },
+  {
+    "file": "/guides/custodial-vs-non-custodial-wallets-explained",
+    "route": "/guides/custodial-vs-non-custodial-wallets-explained",
+    "words": 413
+  },
+  {
+    "file": "/guides/exchange-or-personal-wallet-crypto-storage",
+    "route": "/guides/exchange-or-personal-wallet-crypto-storage",
+    "words": 650
+  },
+  {
+    "file": "/guides/hardware-wallet-comparison-guide",
+    "route": "/guides/hardware-wallet-comparison-guide",
+    "words": 866
+  },
+  {
+    "file": "/guides/hot-wallets-vs-cold-wallets-explained",
+    "route": "/guides/hot-wallets-vs-cold-wallets-explained",
+    "words": 502
+  },
+  {
+    "file": "/guides/how-crypto-exchanges-are-regulated",
+    "route": "/guides/how-crypto-exchanges-are-regulated",
+    "words": 389
+  },
+  {
+    "file": "/guides/how-cryptocurrency-regulation-works",
+    "route": "/guides/how-cryptocurrency-regulation-works",
+    "words": 444
+  },
+  {
+    "file": "/guides/how-to-move-crypto-from-coinbase-to-hardware-wallet",
+    "route": "/guides/how-to-move-crypto-from-coinbase-to-hardware-wallet",
+    "words": 372
+  },
+  {
+    "file": "/guides/how-to-read-a-block-explorer",
+    "route": "/guides/how-to-read-a-block-explorer",
+    "words": 649
+  },
+  {
+    "file": "/guides/how-to-read-a-blockchain-explorer-etherscan",
+    "route": "/guides/how-to-read-a-blockchain-explorer-etherscan",
+    "words": 390
+  },
+  {
+    "file": "/guides/how-to-read-crypto-news-without-hype",
+    "route": "/guides/how-to-read-crypto-news-without-hype",
+    "words": 658
+  },
+  {
+    "file": "/guides/how-to-set-up-metamask-step-by-step",
+    "route": "/guides/how-to-set-up-metamask-step-by-step",
+    "words": 749
+  },
+  {
+    "file": "/guides/how-to-verify-a-crypto-wallet-address",
+    "route": "/guides/how-to-verify-a-crypto-wallet-address",
+    "words": 404
+  },
+  {
+    "file": "/guides/not-your-keys-not-your-coins-meaning",
+    "route": "/guides/not-your-keys-not-your-coins-meaning",
+    "words": 725
+  },
+  {
+    "file": "/guides/stablecoin-regulation-explained",
+    "route": "/guides/stablecoin-regulation-explained",
+    "words": 261
+  },
+  {
+    "file": "/guides/what-is-a-blockchain-fork",
+    "route": "/guides/what-is-a-blockchain-fork",
+    "words": 896
+  },
+  {
+    "file": "/guides/what-is-a-crypto-cold-wallet-do-you-need-one",
+    "route": "/guides/what-is-a-crypto-cold-wallet-do-you-need-one",
+    "words": 411
+  },
+  {
+    "file": "/guides/what-is-a-crypto-wallet-address",
+    "route": "/guides/what-is-a-crypto-wallet-address",
+    "words": 771
+  },
+  {
+    "file": "/guides/what-is-a-private-key",
+    "route": "/guides/what-is-a-private-key",
+    "words": 518
+  },
+  {
+    "file": "/guides/what-is-a-short-squeeze-crypto-explained",
+    "route": "/guides/what-is-a-short-squeeze-crypto-explained",
+    "words": 972
+  },
+  {
+    "file": "/guides/what-is-a-smart-contract-explained",
+    "route": "/guides/what-is-a-smart-contract-explained",
+    "words": 5
+  },
+  {
+    "file": "/guides/what-is-a-stablecoin",
+    "route": "/guides/what-is-a-stablecoin",
+    "words": 671
+  },
+  {
+    "file": "/guides/what-is-a-wallet-address",
+    "route": "/guides/what-is-a-wallet-address",
+    "words": 647
+  },
+  {
+    "file": "/guides/what-is-aml-in-crypto",
+    "route": "/guides/what-is-aml-in-crypto",
+    "words": 429
+  },
+  {
+    "file": "/guides/what-is-gas-fee-optimization-when-to-send",
+    "route": "/guides/what-is-gas-fee-optimization-when-to-send",
+    "words": 386
+  },
+  {
+    "file": "/guides/what-is-kyc-in-cryptocurrency",
+    "route": "/guides/what-is-kyc-in-cryptocurrency",
+    "words": 354
+  },
+  {
+    "file": "/guides/what-it-means-when-exchange-pauses-withdrawals",
+    "route": "/guides/what-it-means-when-exchange-pauses-withdrawals",
+    "words": 1045
+  },
+  {
+    "file": "/guides/why-bitcoin-price-moves-more-than-stocks",
+    "route": "/guides/why-bitcoin-price-moves-more-than-stocks",
+    "words": 915
+  },
+  {
+    "file": "/guides/why-crypto-regulation-matters",
+    "route": "/guides/why-crypto-regulation-matters",
+    "words": 5
+  },
+  {
+    "file": "/guides/why-governments-regulate-cryptocurrency",
+    "route": "/guides/why-governments-regulate-cryptocurrency",
+    "words": 889
+  },
+  {
+    "file": "/news/bitcoin-etf-outflows-hawkish-fed-speech-crypto-rally",
+    "route": "/news/bitcoin-etf-outflows-hawkish-fed-speech-crypto-rally",
+    "words": 1880
+  },
+  {
+    "file": "/news/bitcoin-jobs-report-etf-inflows-september-2026",
+    "route": "/news/bitcoin-jobs-report-etf-inflows-september-2026",
+    "words": 5
+  },
+  {
+    "file": "/news/bitcoin-rally-august-2026",
+    "route": "/news/bitcoin-rally-august-2026",
+    "words": 316
+  },
+  {
+    "file": "/news/bitcoin-september-rally-macro-test",
+    "route": "/news/bitcoin-september-rally-macro-test",
+    "words": 1789
+  },
+  {
+    "file": "/news/ethereum-merge-two-years-later",
+    "route": "/news/ethereum-merge-two-years-later",
+    "words": 349
+  },
+  {
+    "file": "/news/liquid-network-3400-btc-returned-320-million-incident",
+    "route": "/news/liquid-network-3400-btc-returned-320-million-incident",
+    "words": 710
+  },
+  {
+    "file": "/news/liquid-network-hack-4000-btc-withdrawal",
+    "route": "/news/liquid-network-hack-4000-btc-withdrawal",
+    "words": 5
+  },
+  {
+    "file": "/news/oil-above-100-bitcoin-crypto-cpi-impact",
+    "route": "/news/oil-above-100-bitcoin-crypto-cpi-impact",
+    "words": 1217
+  },
+  {
+    "file": "/news/should-cryptocurrency-be-regulated",
+    "route": "/news/should-cryptocurrency-be-regulated",
+    "words": 859
+  },
+  {
+    "file": "/news/standard-chartered-uae-institutional-bitcoin-ether-trading",
+    "route": "/news/standard-chartered-uae-institutional-bitcoin-ether-trading",
+    "words": 596
+  },
+  {
+    "file": "/news/symbiosis-bitcoin-bridge-exploit-sybtc-unbacked-mint",
+    "route": "/news/symbiosis-bitcoin-bridge-exploit-sybtc-unbacked-mint",
+    "words": 644
+  },
+  {
+    "file": "/news/trezor-brevo-phishing-email-breach-2026",
+    "route": "/news/trezor-brevo-phishing-email-breach-2026",
+    "words": 1092
+  },
+  {
+    "file": "/news/what-is-on-chain-trading-vs-exchange",
+    "route": "/news/what-is-on-chain-trading-vs-exchange",
+    "words": 300
+  },
+  {
+    "file": "/news/what-is-the-clarity-act-crypto",
+    "route": "/news/what-is-the-clarity-act-crypto",
+    "words": 740
+  },
+  {
+    "file": "/news/why-are-crypto-atms-everywhere",
+    "route": "/news/why-are-crypto-atms-everywhere",
+    "words": 329
+  },
+  {
+    "file": "/security/address-poisoning-scams-how-they-work",
+    "route": "/security/address-poisoning-scams-how-they-work",
+    "words": 487
+  },
+  {
+    "file": "/security/common-crypto-scams",
+    "route": "/security/common-crypto-scams",
+    "words": 396
+  },
+  {
+    "file": "/security/crypto-security-hub",
+    "route": "/security/crypto-security-hub",
+    "words": 553
+  },
+  {
+    "file": "/security/crypto-wallet-drainer-scams-explained",
+    "route": "/security/crypto-wallet-drainer-scams-explained",
+    "words": 498
+  },
+  {
+    "file": "/security/defi-risks-explained",
+    "route": "/security/defi-risks-explained",
+    "words": 631
+  },
+  {
+    "file": "/security/exchange-account-security",
+    "route": "/security/exchange-account-security",
+    "words": 358
+  },
+  {
+    "file": "/security/fake-airdrop-scams-explained",
+    "route": "/security/fake-airdrop-scams-explained",
+    "words": 420
+  },
+  {
+    "file": "/security/fake-wallet-apps-explained",
+    "route": "/security/fake-wallet-apps-explained",
+    "words": 216
+  },
+  {
+    "file": "/security/hardware-wallet-mistakes-to-avoid",
+    "route": "/security/hardware-wallet-mistakes-to-avoid",
+    "words": 906
+  },
+  {
+    "file": "/security/how-crypto-phishing-scams-work",
+    "route": "/security/how-crypto-phishing-scams-work",
+    "words": 431
+  },
+  {
+    "file": "/security/how-to-avoid-crypto-phishing-scams",
+    "route": "/security/how-to-avoid-crypto-phishing-scams",
+    "words": 1181
+  },
+  {
+    "file": "/security/how-to-check-if-smart-contract-is-safe",
+    "route": "/security/how-to-check-if-smart-contract-is-safe",
+    "words": 523
+  },
+  {
+    "file": "/security/how-to-identify-a-fake-crypto-website",
+    "route": "/security/how-to-identify-a-fake-crypto-website",
+    "words": 406
+  },
+  {
+    "file": "/security/how-to-revoke-smart-contract-approvals",
+    "route": "/security/how-to-revoke-smart-contract-approvals",
+    "words": 909
+  },
+  {
+    "file": "/security/how-to-revoke-token-approvals-metamask",
+    "route": "/security/how-to-revoke-token-approvals-metamask",
+    "words": 898
+  },
+  {
+    "file": "/security/how-to-spot-a-fake-crypto-wallet-app",
+    "route": "/security/how-to-spot-a-fake-crypto-wallet-app",
+    "words": 324
+  },
+  {
+    "file": "/security/how-to-spot-a-rug-pull",
+    "route": "/security/how-to-spot-a-rug-pull",
+    "words": 631
+  },
+  {
+    "file": "/security/how-to-store-crypto-seed-phrase-safely",
+    "route": "/security/how-to-store-crypto-seed-phrase-safely",
+    "words": 1638
+  },
+  {
+    "file": "/security/how-to-verify-a-crypto-transaction",
+    "route": "/security/how-to-verify-a-crypto-transaction",
+    "words": 629
+  },
+  {
+    "file": "/security/is-this-airdrop-a-scam",
+    "route": "/security/is-this-airdrop-a-scam",
+    "words": 858
+  },
+  {
+    "file": "/security/private-key-vs-seed-phrase",
+    "route": "/security/private-key-vs-seed-phrase",
+    "words": 355
+  },
+  {
+    "file": "/security/seed-phrase-storage-steel-vs-paper-vs-metal",
+    "route": "/security/seed-phrase-storage-steel-vs-paper-vs-metal",
+    "words": 5
+  },
+  {
+    "file": "/security/sim-swap-attacks-crypto-prevention",
+    "route": "/security/sim-swap-attacks-crypto-prevention",
+    "words": 504
+  },
+  {
+    "file": "/security/two-factor-authentication-for-crypto",
+    "route": "/security/two-factor-authentication-for-crypto",
+    "words": 343
+  },
+  {
+    "file": "/security/what-happens-if-you-lose-your-hardware-wallet",
+    "route": "/security/what-happens-if-you-lose-your-hardware-wallet",
+    "words": 842
+  },
+  {
+    "file": "/security/what-is-a-crypto-atm-are-they-safe",
+    "route": "/security/what-is-a-crypto-atm-are-they-safe",
+    "words": 320
+  },
+  {
+    "file": "/security/what-is-a-seed-phrase",
+    "route": "/security/what-is-a-seed-phrase",
+    "words": 330
+  },
+  {
+    "file": "/security/what-to-do-if-your-crypto-wallet-is-hacked",
+    "route": "/security/what-to-do-if-your-crypto-wallet-is-hacked",
+    "words": 706
+  }
+]
