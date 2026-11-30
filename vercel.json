@@ -1,14 +1,13 @@
 {
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
-  ],
   "redirects": [
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "crypto-beacon-news.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "crypto-beacon-news.vercel.app"
+        }
+      ],
       "destination": "https://www.cryptobeacon.site/$1",
       "permanent": true
     },

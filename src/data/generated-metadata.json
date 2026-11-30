@@ -39,11 +39,6 @@
     "readTime": "3 min read",
     "fallbackDesc": "Home / Bitcoin / Common Bitcoin Wallet Scams Bitcoin · Security Common Bitcoin Wallet Scams Self-custody is powerful — but it also makes you the..."
   },
-  "/bitcoin/how-bitcoin-wallets-work": {
-    "wordCount": 5,
-    "readTime": "1 min read",
-    "fallbackDesc": "export const Route = createFileRoute(\"/bitcoin/how-bitcoin-wallets-work\")();"
-  },
   "/bitcoin/how-do-bitcoin-etfs-affect-price": {
     "wordCount": 774,
     "readTime": "4 min read",
@@ -74,25 +69,10 @@
     "readTime": "4 min read",
     "fallbackDesc": "Home / Bitcoin / What Is a Bitcoin Node? Bitcoin What Is a Bitcoin Node and Why Does Running One Matter? When people talk about Bitcoin, they often..."
   },
-  "/bitcoin/what-is-a-bitcoin-seed-phrase": {
-    "wordCount": 5,
-    "readTime": "1 min read",
-    "fallbackDesc": "export const Route = createFileRoute(\"/bitcoin/what-is-a-bitcoin-seed-phrase\")();"
-  },
-  "/bitcoin/what-is-a-bitcoin-wallet": {
-    "wordCount": 5,
-    "readTime": "1 min read",
-    "fallbackDesc": "export const Route = createFileRoute(\"/bitcoin/what-is-a-bitcoin-wallet\")();"
-  },
   "/bitcoin/what-is-bitcoin-mining": {
     "wordCount": 787,
     "readTime": "4 min read",
     "fallbackDesc": "Home / Bitcoin / What Is Bitcoin Mining? Bitcoin What Is Bitcoin Mining? How New Bitcoin Is Created \" Mining \" is a deliberately evocative word — it..."
-  },
-  "/bitcoin/what-is-the-bitcoin-halving": {
-    "wordCount": 5,
-    "readTime": "1 min read",
-    "fallbackDesc": "export const Route = createFileRoute(\"/bitcoin/what-is-the-bitcoin-halving\")();"
   },
   "/bitcoin/when-is-the-bitcoin-halving": {
     "wordCount": 1065,
@@ -143,11 +123,6 @@
     "wordCount": 421,
     "readTime": "3 min read",
     "fallbackDesc": "Home / Ethereum / Ethereum Wallets Explained Ethereum · Wallets Ethereum Wallets Explained EOAs vs contract wallets , MetaMask, hardware wallets with"
-  },
-  "/ethereum/how-does-ethereum-staking-work": {
-    "wordCount": 5,
-    "readTime": "1 min read",
-    "fallbackDesc": "export const Route = createFileRoute(\"/ethereum/how-does-ethereum-staking-work\")();"
   },
   "/ethereum/how-ethereum-works": {
     "wordCount": 406,
@@ -215,9 +190,9 @@
     "fallbackDesc": "Home / Guides / Crypto Portfolio Rebalancing Guides Crypto Portfolio Rebalancing Explained (With a Worked Example) Portfolio rebalancing is one of..."
   },
   "/guides/crypto-regulation-explained-for-beginners": {
-    "wordCount": 330,
+    "wordCount": 331,
     "readTime": "2 min read",
-    "fallbackDesc": "Home / Guides / Crypto Regulation for Beginners Guides · Beginner Crypto Regulation Explained for Beginners Cryptocurrency regulation sounds..."
+    "fallbackDesc": "Home / Guides / Crypto Regulation Explained for Beginners Guides · Beginner Crypto Regulation Explained for Beginners Cryptocurrency regulation..."
   },
   "/guides/crypto-regulation-hub": {
     "wordCount": 397,
@@ -334,11 +309,6 @@
     "readTime": "5 min read",
     "fallbackDesc": "Home / Guides / What Is a Short Squeeze? Guides What Is a Short Squeeze in Crypto? Mechanics Explained In cryptocurrency markets, rapid price..."
   },
-  "/guides/what-is-a-smart-contract-explained": {
-    "wordCount": 5,
-    "readTime": "1 min read",
-    "fallbackDesc": "export const Route = createFileRoute(\"/guides/what-is-a-smart-contract-explained\")();"
-  },
   "/guides/what-is-a-stablecoin": {
     "wordCount": 671,
     "readTime": "4 min read",
@@ -374,11 +344,6 @@
     "readTime": "5 min read",
     "fallbackDesc": "Home / Guides / Why Bitcoin's Price Moves More Than Stocks Guides Why Does Bitcoin's Price Move More Than Traditional Assets? Bitcoin's price is..."
   },
-  "/guides/why-crypto-regulation-matters": {
-    "wordCount": 5,
-    "readTime": "1 min read",
-    "fallbackDesc": "export const Route = createFileRoute(\"/guides/why-crypto-regulation-matters\")();"
-  },
   "/guides/why-governments-regulate-cryptocurrency": {
     "wordCount": 889,
     "readTime": "5 min read",
@@ -413,11 +378,6 @@
     "wordCount": 710,
     "readTime": "4 min read",
     "fallbackDesc": "Home / News / Liquid Network Partial Recovery News Liquid Network Recovers 3,400 BTC After $320 Million Incident—What Happens Next? Live Development:"
-  },
-  "/news/liquid-network-hack-4000-btc-withdrawal": {
-    "wordCount": 5,
-    "readTime": "1 min read",
-    "fallbackDesc": "export const Route = createFileRoute(\"/news/liquid-network-hack-4000-btc-withdrawal\")();"
   },
   "/news/oil-above-100-bitcoin-crypto-cpi-impact": {
     "wordCount": 1217,
@@ -563,11 +523,6 @@
     "wordCount": 355,
     "readTime": "2 min read",
     "fallbackDesc": "Home / Security / Private Key vs Seed Phrase Security · Explainer Private Key vs Seed Phrase Both are critical secrets in self-custody — but they..."
-  },
-  "/security/seed-phrase-storage-steel-vs-paper-vs-metal": {
-    "wordCount": 5,
-    "readTime": "1 min read",
-    "fallbackDesc": "export const Route = createFileRoute(\"/security/seed-phrase-storage-steel-vs-paper-vs-metal\")();"
   },
   "/security/sim-swap-attacks-crypto-prevention": {
     "wordCount": 504,

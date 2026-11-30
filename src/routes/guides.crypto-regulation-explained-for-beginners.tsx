@@ -65,7 +65,7 @@ function ArticlePage() {
             <li aria-hidden>/</li>
             <li><Link to="/guides" className="hover:text-secondary">Guides</Link></li>
             <li aria-hidden>/</li>
-            <li className="text-primary">Crypto Regulation for Beginners</li>
+            <li className="text-primary">Crypto Regulation Explained for Beginners</li>
           </ol>
         </nav>
         <span className="inline-block px-sm py-xs rounded-full bg-[#0F9D58] text-white font-label-caps text-[11px] uppercase tracking-widest font-semibold">
