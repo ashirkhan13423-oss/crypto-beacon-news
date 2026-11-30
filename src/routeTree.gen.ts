@@ -41,17 +41,13 @@ import { Route as BitcoinBitcoinLightningNetworkExplainedRouteImport } from './r
 import { Route as BitcoinBitcoinWalletsCompleteGuideRouteImport } from './routes/bitcoin.bitcoin-wallets-complete-guide'
 import { Route as BitcoinCoinbaseVsKrakenVsBinanceExchangeComparisonRouteImport } from './routes/bitcoin.coinbase-vs-kraken-vs-binance-exchange-comparison'
 import { Route as BitcoinCommonBitcoinWalletScamsRouteImport } from './routes/bitcoin.common-bitcoin-wallet-scams'
-import { Route as BitcoinHowBitcoinWalletsWorkRouteImport } from './routes/bitcoin.how-bitcoin-wallets-work'
 import { Route as BitcoinHowDoBitcoinEtfsAffectPriceRouteImport } from './routes/bitcoin.how-do-bitcoin-etfs-affect-price'
 import { Route as BitcoinHowDoesBitcoinHalvingWorkRouteImport } from './routes/bitcoin.how-does-bitcoin-halving-work'
 import { Route as BitcoinHowToBuyYourFirstBitcoinSafelyRouteImport } from './routes/bitcoin.how-to-buy-your-first-bitcoin-safely'
 import { Route as BitcoinHowToSendBitcoinSafelyRouteImport } from './routes/bitcoin.how-to-send-bitcoin-safely'
 import { Route as BitcoinWhatHappensIfYouLoseYourSeedPhraseRouteImport } from './routes/bitcoin.what-happens-if-you-lose-your-seed-phrase'
 import { Route as BitcoinWhatIsABitcoinNodeRouteImport } from './routes/bitcoin.what-is-a-bitcoin-node'
-import { Route as BitcoinWhatIsABitcoinSeedPhraseRouteImport } from './routes/bitcoin.what-is-a-bitcoin-seed-phrase'
-import { Route as BitcoinWhatIsABitcoinWalletRouteImport } from './routes/bitcoin.what-is-a-bitcoin-wallet'
 import { Route as BitcoinWhatIsBitcoinMiningRouteImport } from './routes/bitcoin.what-is-bitcoin-mining'
-import { Route as BitcoinWhatIsTheBitcoinHalvingRouteImport } from './routes/bitcoin.what-is-the-bitcoin-halving'
 import { Route as BitcoinWhenIsTheBitcoinHalvingRouteImport } from './routes/bitcoin.when-is-the-bitcoin-halving'
 import { Route as BitcoinWhyBitcoinMiningUsesSoMuchEnergyRouteImport } from './routes/bitcoin.why-bitcoin-mining-uses-so-much-energy'
 import { Route as BitcoinWhyDoBondYieldsAffectBitcoinPriceRouteImport } from './routes/bitcoin.why-do-bond-yields-affect-bitcoin-price'
@@ -65,7 +61,6 @@ import { Route as EthereumEthereumTransactionFeesExplainedRouteImport } from './
 import { Route as EthereumEthereumValidatorsExplainedRouteImport } from './routes/ethereum.ethereum-validators-explained'
 import { Route as EthereumEthereumVsBitcoinRouteImport } from './routes/ethereum.ethereum-vs-bitcoin'
 import { Route as EthereumEthereumWalletsExplainedRouteImport } from './routes/ethereum.ethereum-wallets-explained'
-import { Route as EthereumHowDoesEthereumStakingWorkRouteImport } from './routes/ethereum.how-does-ethereum-staking-work'
 import { Route as EthereumHowEthereumWorksRouteImport } from './routes/ethereum.how-ethereum-works'
 import { Route as EthereumHowToConvertBitcoinToEthereumRouteImport } from './routes/ethereum.how-to-convert-bitcoin-to-ethereum'
 import { Route as EthereumHowToStakeEthOnLidoVsRocketpoolRouteImport } from './routes/ethereum.how-to-stake-eth-on-lido-vs-rocketpool'
@@ -105,7 +100,6 @@ import { Route as GuidesWhatIsACryptoColdWalletDoYouNeedOneRouteImport } from '.
 import { Route as GuidesWhatIsACryptoWalletAddressRouteImport } from './routes/guides.what-is-a-crypto-wallet-address'
 import { Route as GuidesWhatIsAPrivateKeyRouteImport } from './routes/guides.what-is-a-private-key'
 import { Route as GuidesWhatIsAShortSqueezeCryptoExplainedRouteImport } from './routes/guides.what-is-a-short-squeeze-crypto-explained'
-import { Route as GuidesWhatIsASmartContractExplainedRouteImport } from './routes/guides.what-is-a-smart-contract-explained'
 import { Route as GuidesWhatIsAStablecoinRouteImport } from './routes/guides.what-is-a-stablecoin'
 import { Route as GuidesWhatIsAWalletAddressRouteImport } from './routes/guides.what-is-a-wallet-address'
 import { Route as GuidesWhatIsAmlInCryptoRouteImport } from './routes/guides.what-is-aml-in-crypto'
@@ -113,7 +107,6 @@ import { Route as GuidesWhatIsGasFeeOptimizationWhenToSendRouteImport } from './
 import { Route as GuidesWhatIsKycInCryptocurrencyRouteImport } from './routes/guides.what-is-kyc-in-cryptocurrency'
 import { Route as GuidesWhatItMeansWhenExchangePausesWithdrawalsRouteImport } from './routes/guides.what-it-means-when-exchange-pauses-withdrawals'
 import { Route as GuidesWhyBitcoinPriceMovesMoreThanStocksRouteImport } from './routes/guides.why-bitcoin-price-moves-more-than-stocks'
-import { Route as GuidesWhyCryptoRegulationMattersRouteImport } from './routes/guides.why-crypto-regulation-matters'
 import { Route as GuidesWhyGovernmentsRegulateCryptocurrencyRouteImport } from './routes/guides.why-governments-regulate-cryptocurrency'
 import { Route as LearnIndexRouteImport } from './routes/learn.index'
 import { Route as NewsIndexRouteImport } from './routes/news.index'
@@ -123,7 +116,6 @@ import { Route as NewsBitcoinRallyAugust2026RouteImport } from './routes/news.bi
 import { Route as NewsBitcoinSeptemberRallyMacroTestRouteImport } from './routes/news.bitcoin-september-rally-macro-test'
 import { Route as NewsEthereumMergeTwoYearsLaterRouteImport } from './routes/news.ethereum-merge-two-years-later'
 import { Route as NewsLiquidNetwork3400BtcReturned320MillionIncidentRouteImport } from './routes/news.liquid-network-3400-btc-returned-320-million-incident'
-import { Route as NewsLiquidNetworkHack4000BtcWithdrawalRouteImport } from './routes/news.liquid-network-hack-4000-btc-withdrawal'
 import { Route as NewsOilAbove100BitcoinCryptoCpiImpactRouteImport } from './routes/news.oil-above-100-bitcoin-crypto-cpi-impact'
 import { Route as NewsShouldCryptocurrencyBeRegulatedRouteImport } from './routes/news.should-cryptocurrency-be-regulated'
 import { Route as NewsStandardCharteredUaeInstitutionalBitcoinEtherTradingRouteImport } from './routes/news.standard-chartered-uae-institutional-bitcoin-ether-trading'
@@ -154,7 +146,6 @@ import { Route as SecurityHowToStoreCryptoSeedPhraseSafelyRouteImport } from './
 import { Route as SecurityHowToVerifyACryptoTransactionRouteImport } from './routes/security.how-to-verify-a-crypto-transaction'
 import { Route as SecurityIsThisAirdropAScamRouteImport } from './routes/security.is-this-airdrop-a-scam'
 import { Route as SecurityPrivateKeyVsSeedPhraseRouteImport } from './routes/security.private-key-vs-seed-phrase'
-import { Route as SecuritySeedPhraseStorageSteelVsPaperVsMetalRouteImport } from './routes/security.seed-phrase-storage-steel-vs-paper-vs-metal'
 import { Route as SecuritySimSwapAttacksCryptoPreventionRouteImport } from './routes/security.sim-swap-attacks-crypto-prevention'
 import { Route as SecurityTwoFactorAuthenticationForCryptoRouteImport } from './routes/security.two-factor-authentication-for-crypto'
 import { Route as SecurityWhatHappensIfYouLoseYourHardwareWalletRouteImport } from './routes/security.what-happens-if-you-lose-your-hardware-wallet'
@@ -330,12 +321,6 @@ const BitcoinCommonBitcoinWalletScamsRoute =
     path: '/common-bitcoin-wallet-scams',
     getParentRoute: () => BitcoinRoute,
   } as any)
-const BitcoinHowBitcoinWalletsWorkRoute =
-  BitcoinHowBitcoinWalletsWorkRouteImport.update({
-    id: '/how-bitcoin-wallets-work',
-    path: '/how-bitcoin-wallets-work',
-    getParentRoute: () => BitcoinRoute,
-  } as any)
 const BitcoinHowDoBitcoinEtfsAffectPriceRoute =
   BitcoinHowDoBitcoinEtfsAffectPriceRouteImport.update({
     id: '/how-do-bitcoin-etfs-affect-price',
@@ -372,28 +357,10 @@ const BitcoinWhatIsABitcoinNodeRoute =
     path: '/what-is-a-bitcoin-node',
     getParentRoute: () => BitcoinRoute,
   } as any)
-const BitcoinWhatIsABitcoinSeedPhraseRoute =
-  BitcoinWhatIsABitcoinSeedPhraseRouteImport.update({
-    id: '/what-is-a-bitcoin-seed-phrase',
-    path: '/what-is-a-bitcoin-seed-phrase',
-    getParentRoute: () => BitcoinRoute,
-  } as any)
-const BitcoinWhatIsABitcoinWalletRoute =
-  BitcoinWhatIsABitcoinWalletRouteImport.update({
-    id: '/what-is-a-bitcoin-wallet',
-    path: '/what-is-a-bitcoin-wallet',
-    getParentRoute: () => BitcoinRoute,
-  } as any)
 const BitcoinWhatIsBitcoinMiningRoute =
   BitcoinWhatIsBitcoinMiningRouteImport.update({
     id: '/what-is-bitcoin-mining',
     path: '/what-is-bitcoin-mining',
-    getParentRoute: () => BitcoinRoute,
-  } as any)
-const BitcoinWhatIsTheBitcoinHalvingRoute =
-  BitcoinWhatIsTheBitcoinHalvingRouteImport.update({
-    id: '/what-is-the-bitcoin-halving',
-    path: '/what-is-the-bitcoin-halving',
     getParentRoute: () => BitcoinRoute,
   } as any)
 const BitcoinWhenIsTheBitcoinHalvingRoute =
@@ -469,12 +436,6 @@ const EthereumEthereumWalletsExplainedRoute =
   EthereumEthereumWalletsExplainedRouteImport.update({
     id: '/ethereum-wallets-explained',
     path: '/ethereum-wallets-explained',
-    getParentRoute: () => EthereumRoute,
-  } as any)
-const EthereumHowDoesEthereumStakingWorkRoute =
-  EthereumHowDoesEthereumStakingWorkRouteImport.update({
-    id: '/how-does-ethereum-staking-work',
-    path: '/how-does-ethereum-staking-work',
     getParentRoute: () => EthereumRoute,
   } as any)
 const EthereumHowEthereumWorksRoute =
@@ -707,12 +668,6 @@ const GuidesWhatIsAShortSqueezeCryptoExplainedRoute =
     path: '/what-is-a-short-squeeze-crypto-explained',
     getParentRoute: () => GuidesRoute,
   } as any)
-const GuidesWhatIsASmartContractExplainedRoute =
-  GuidesWhatIsASmartContractExplainedRouteImport.update({
-    id: '/what-is-a-smart-contract-explained',
-    path: '/what-is-a-smart-contract-explained',
-    getParentRoute: () => GuidesRoute,
-  } as any)
 const GuidesWhatIsAStablecoinRoute = GuidesWhatIsAStablecoinRouteImport.update({
   id: '/what-is-a-stablecoin',
   path: '/what-is-a-stablecoin',
@@ -751,12 +706,6 @@ const GuidesWhyBitcoinPriceMovesMoreThanStocksRoute =
   GuidesWhyBitcoinPriceMovesMoreThanStocksRouteImport.update({
     id: '/why-bitcoin-price-moves-more-than-stocks',
     path: '/why-bitcoin-price-moves-more-than-stocks',
-    getParentRoute: () => GuidesRoute,
-  } as any)
-const GuidesWhyCryptoRegulationMattersRoute =
-  GuidesWhyCryptoRegulationMattersRouteImport.update({
-    id: '/why-crypto-regulation-matters',
-    path: '/why-crypto-regulation-matters',
     getParentRoute: () => GuidesRoute,
   } as any)
 const GuidesWhyGovernmentsRegulateCryptocurrencyRoute =
@@ -809,12 +758,6 @@ const NewsLiquidNetwork3400BtcReturned320MillionIncidentRoute =
   NewsLiquidNetwork3400BtcReturned320MillionIncidentRouteImport.update({
     id: '/liquid-network-3400-btc-returned-320-million-incident',
     path: '/liquid-network-3400-btc-returned-320-million-incident',
-    getParentRoute: () => NewsRoute,
-  } as any)
-const NewsLiquidNetworkHack4000BtcWithdrawalRoute =
-  NewsLiquidNetworkHack4000BtcWithdrawalRouteImport.update({
-    id: '/liquid-network-hack-4000-btc-withdrawal',
-    path: '/liquid-network-hack-4000-btc-withdrawal',
     getParentRoute: () => NewsRoute,
   } as any)
 const NewsOilAbove100BitcoinCryptoCpiImpactRoute =
@@ -996,12 +939,6 @@ const SecurityPrivateKeyVsSeedPhraseRoute =
     path: '/private-key-vs-seed-phrase',
     getParentRoute: () => SecurityRoute,
   } as any)
-const SecuritySeedPhraseStorageSteelVsPaperVsMetalRoute =
-  SecuritySeedPhraseStorageSteelVsPaperVsMetalRouteImport.update({
-    id: '/seed-phrase-storage-steel-vs-paper-vs-metal',
-    path: '/seed-phrase-storage-steel-vs-paper-vs-metal',
-    getParentRoute: () => SecurityRoute,
-  } as any)
 const SecuritySimSwapAttacksCryptoPreventionRoute =
   SecuritySimSwapAttacksCryptoPreventionRouteImport.update({
     id: '/sim-swap-attacks-crypto-prevention',
@@ -1075,17 +1012,13 @@ export interface FileRoutesByFullPath {
   '/bitcoin/bitcoin-wallets-complete-guide': typeof BitcoinBitcoinWalletsCompleteGuideRoute
   '/bitcoin/coinbase-vs-kraken-vs-binance-exchange-comparison': typeof BitcoinCoinbaseVsKrakenVsBinanceExchangeComparisonRoute
   '/bitcoin/common-bitcoin-wallet-scams': typeof BitcoinCommonBitcoinWalletScamsRoute
-  '/bitcoin/how-bitcoin-wallets-work': typeof BitcoinHowBitcoinWalletsWorkRoute
   '/bitcoin/how-do-bitcoin-etfs-affect-price': typeof BitcoinHowDoBitcoinEtfsAffectPriceRoute
   '/bitcoin/how-does-bitcoin-halving-work': typeof BitcoinHowDoesBitcoinHalvingWorkRoute
   '/bitcoin/how-to-buy-your-first-bitcoin-safely': typeof BitcoinHowToBuyYourFirstBitcoinSafelyRoute
   '/bitcoin/how-to-send-bitcoin-safely': typeof BitcoinHowToSendBitcoinSafelyRoute
   '/bitcoin/what-happens-if-you-lose-your-seed-phrase': typeof BitcoinWhatHappensIfYouLoseYourSeedPhraseRoute
   '/bitcoin/what-is-a-bitcoin-node': typeof BitcoinWhatIsABitcoinNodeRoute
-  '/bitcoin/what-is-a-bitcoin-seed-phrase': typeof BitcoinWhatIsABitcoinSeedPhraseRoute
-  '/bitcoin/what-is-a-bitcoin-wallet': typeof BitcoinWhatIsABitcoinWalletRoute
   '/bitcoin/what-is-bitcoin-mining': typeof BitcoinWhatIsBitcoinMiningRoute
-  '/bitcoin/what-is-the-bitcoin-halving': typeof BitcoinWhatIsTheBitcoinHalvingRoute
   '/bitcoin/when-is-the-bitcoin-halving': typeof BitcoinWhenIsTheBitcoinHalvingRoute
   '/bitcoin/why-bitcoin-mining-uses-so-much-energy': typeof BitcoinWhyBitcoinMiningUsesSoMuchEnergyRoute
   '/bitcoin/why-do-bond-yields-affect-bitcoin-price': typeof BitcoinWhyDoBondYieldsAffectBitcoinPriceRoute
@@ -1096,7 +1029,6 @@ export interface FileRoutesByFullPath {
   '/ethereum/ethereum-validators-explained': typeof EthereumEthereumValidatorsExplainedRoute
   '/ethereum/ethereum-vs-bitcoin': typeof EthereumEthereumVsBitcoinRoute
   '/ethereum/ethereum-wallets-explained': typeof EthereumEthereumWalletsExplainedRoute
-  '/ethereum/how-does-ethereum-staking-work': typeof EthereumHowDoesEthereumStakingWorkRoute
   '/ethereum/how-ethereum-works': typeof EthereumHowEthereumWorksRoute
   '/ethereum/how-to-convert-bitcoin-to-ethereum': typeof EthereumHowToConvertBitcoinToEthereumRoute
   '/ethereum/how-to-stake-eth-on-lido-vs-rocketpool': typeof EthereumHowToStakeEthOnLidoVsRocketpoolRoute
@@ -1134,7 +1066,6 @@ export interface FileRoutesByFullPath {
   '/guides/what-is-a-crypto-wallet-address': typeof GuidesWhatIsACryptoWalletAddressRoute
   '/guides/what-is-a-private-key': typeof GuidesWhatIsAPrivateKeyRoute
   '/guides/what-is-a-short-squeeze-crypto-explained': typeof GuidesWhatIsAShortSqueezeCryptoExplainedRoute
-  '/guides/what-is-a-smart-contract-explained': typeof GuidesWhatIsASmartContractExplainedRoute
   '/guides/what-is-a-stablecoin': typeof GuidesWhatIsAStablecoinRoute
   '/guides/what-is-a-wallet-address': typeof GuidesWhatIsAWalletAddressRoute
   '/guides/what-is-aml-in-crypto': typeof GuidesWhatIsAmlInCryptoRoute
@@ -1142,7 +1073,6 @@ export interface FileRoutesByFullPath {
   '/guides/what-is-kyc-in-cryptocurrency': typeof GuidesWhatIsKycInCryptocurrencyRoute
   '/guides/what-it-means-when-exchange-pauses-withdrawals': typeof GuidesWhatItMeansWhenExchangePausesWithdrawalsRoute
   '/guides/why-bitcoin-price-moves-more-than-stocks': typeof GuidesWhyBitcoinPriceMovesMoreThanStocksRoute
-  '/guides/why-crypto-regulation-matters': typeof GuidesWhyCryptoRegulationMattersRoute
   '/guides/why-governments-regulate-cryptocurrency': typeof GuidesWhyGovernmentsRegulateCryptocurrencyRoute
   '/news/bitcoin-etf-outflows-hawkish-fed-speech-crypto-rally': typeof NewsBitcoinEtfOutflowsHawkishFedSpeechCryptoRallyRoute
   '/news/bitcoin-jobs-report-etf-inflows-september-2026': typeof NewsBitcoinJobsReportEtfInflowsSeptember2026Route
@@ -1150,7 +1080,6 @@ export interface FileRoutesByFullPath {
   '/news/bitcoin-september-rally-macro-test': typeof NewsBitcoinSeptemberRallyMacroTestRoute
   '/news/ethereum-merge-two-years-later': typeof NewsEthereumMergeTwoYearsLaterRoute
   '/news/liquid-network-3400-btc-returned-320-million-incident': typeof NewsLiquidNetwork3400BtcReturned320MillionIncidentRoute
-  '/news/liquid-network-hack-4000-btc-withdrawal': typeof NewsLiquidNetworkHack4000BtcWithdrawalRoute
   '/news/oil-above-100-bitcoin-crypto-cpi-impact': typeof NewsOilAbove100BitcoinCryptoCpiImpactRoute
   '/news/should-cryptocurrency-be-regulated': typeof NewsShouldCryptocurrencyBeRegulatedRoute
   '/news/standard-chartered-uae-institutional-bitcoin-ether-trading': typeof NewsStandardCharteredUaeInstitutionalBitcoinEtherTradingRoute
@@ -1180,7 +1109,6 @@ export interface FileRoutesByFullPath {
   '/security/how-to-verify-a-crypto-transaction': typeof SecurityHowToVerifyACryptoTransactionRoute
   '/security/is-this-airdrop-a-scam': typeof SecurityIsThisAirdropAScamRoute
   '/security/private-key-vs-seed-phrase': typeof SecurityPrivateKeyVsSeedPhraseRoute
-  '/security/seed-phrase-storage-steel-vs-paper-vs-metal': typeof SecuritySeedPhraseStorageSteelVsPaperVsMetalRoute
   '/security/sim-swap-attacks-crypto-prevention': typeof SecuritySimSwapAttacksCryptoPreventionRoute
   '/security/two-factor-authentication-for-crypto': typeof SecurityTwoFactorAuthenticationForCryptoRoute
   '/security/what-happens-if-you-lose-your-hardware-wallet': typeof SecurityWhatHappensIfYouLoseYourHardwareWalletRoute
@@ -1219,17 +1147,13 @@ export interface FileRoutesByTo {
   '/bitcoin/bitcoin-wallets-complete-guide': typeof BitcoinBitcoinWalletsCompleteGuideRoute
   '/bitcoin/coinbase-vs-kraken-vs-binance-exchange-comparison': typeof BitcoinCoinbaseVsKrakenVsBinanceExchangeComparisonRoute
   '/bitcoin/common-bitcoin-wallet-scams': typeof BitcoinCommonBitcoinWalletScamsRoute
-  '/bitcoin/how-bitcoin-wallets-work': typeof BitcoinHowBitcoinWalletsWorkRoute
   '/bitcoin/how-do-bitcoin-etfs-affect-price': typeof BitcoinHowDoBitcoinEtfsAffectPriceRoute
   '/bitcoin/how-does-bitcoin-halving-work': typeof BitcoinHowDoesBitcoinHalvingWorkRoute
   '/bitcoin/how-to-buy-your-first-bitcoin-safely': typeof BitcoinHowToBuyYourFirstBitcoinSafelyRoute
   '/bitcoin/how-to-send-bitcoin-safely': typeof BitcoinHowToSendBitcoinSafelyRoute
   '/bitcoin/what-happens-if-you-lose-your-seed-phrase': typeof BitcoinWhatHappensIfYouLoseYourSeedPhraseRoute
   '/bitcoin/what-is-a-bitcoin-node': typeof BitcoinWhatIsABitcoinNodeRoute
-  '/bitcoin/what-is-a-bitcoin-seed-phrase': typeof BitcoinWhatIsABitcoinSeedPhraseRoute
-  '/bitcoin/what-is-a-bitcoin-wallet': typeof BitcoinWhatIsABitcoinWalletRoute
   '/bitcoin/what-is-bitcoin-mining': typeof BitcoinWhatIsBitcoinMiningRoute
-  '/bitcoin/what-is-the-bitcoin-halving': typeof BitcoinWhatIsTheBitcoinHalvingRoute
   '/bitcoin/when-is-the-bitcoin-halving': typeof BitcoinWhenIsTheBitcoinHalvingRoute
   '/bitcoin/why-bitcoin-mining-uses-so-much-energy': typeof BitcoinWhyBitcoinMiningUsesSoMuchEnergyRoute
   '/bitcoin/why-do-bond-yields-affect-bitcoin-price': typeof BitcoinWhyDoBondYieldsAffectBitcoinPriceRoute
@@ -1240,7 +1164,6 @@ export interface FileRoutesByTo {
   '/ethereum/ethereum-validators-explained': typeof EthereumEthereumValidatorsExplainedRoute
   '/ethereum/ethereum-vs-bitcoin': typeof EthereumEthereumVsBitcoinRoute
   '/ethereum/ethereum-wallets-explained': typeof EthereumEthereumWalletsExplainedRoute
-  '/ethereum/how-does-ethereum-staking-work': typeof EthereumHowDoesEthereumStakingWorkRoute
   '/ethereum/how-ethereum-works': typeof EthereumHowEthereumWorksRoute
   '/ethereum/how-to-convert-bitcoin-to-ethereum': typeof EthereumHowToConvertBitcoinToEthereumRoute
   '/ethereum/how-to-stake-eth-on-lido-vs-rocketpool': typeof EthereumHowToStakeEthOnLidoVsRocketpoolRoute
@@ -1278,7 +1201,6 @@ export interface FileRoutesByTo {
   '/guides/what-is-a-crypto-wallet-address': typeof GuidesWhatIsACryptoWalletAddressRoute
   '/guides/what-is-a-private-key': typeof GuidesWhatIsAPrivateKeyRoute
   '/guides/what-is-a-short-squeeze-crypto-explained': typeof GuidesWhatIsAShortSqueezeCryptoExplainedRoute
-  '/guides/what-is-a-smart-contract-explained': typeof GuidesWhatIsASmartContractExplainedRoute
   '/guides/what-is-a-stablecoin': typeof GuidesWhatIsAStablecoinRoute
   '/guides/what-is-a-wallet-address': typeof GuidesWhatIsAWalletAddressRoute
   '/guides/what-is-aml-in-crypto': typeof GuidesWhatIsAmlInCryptoRoute
@@ -1286,7 +1208,6 @@ export interface FileRoutesByTo {
   '/guides/what-is-kyc-in-cryptocurrency': typeof GuidesWhatIsKycInCryptocurrencyRoute
   '/guides/what-it-means-when-exchange-pauses-withdrawals': typeof GuidesWhatItMeansWhenExchangePausesWithdrawalsRoute
   '/guides/why-bitcoin-price-moves-more-than-stocks': typeof GuidesWhyBitcoinPriceMovesMoreThanStocksRoute
-  '/guides/why-crypto-regulation-matters': typeof GuidesWhyCryptoRegulationMattersRoute
   '/guides/why-governments-regulate-cryptocurrency': typeof GuidesWhyGovernmentsRegulateCryptocurrencyRoute
   '/news/bitcoin-etf-outflows-hawkish-fed-speech-crypto-rally': typeof NewsBitcoinEtfOutflowsHawkishFedSpeechCryptoRallyRoute
   '/news/bitcoin-jobs-report-etf-inflows-september-2026': typeof NewsBitcoinJobsReportEtfInflowsSeptember2026Route
@@ -1294,7 +1215,6 @@ export interface FileRoutesByTo {
   '/news/bitcoin-september-rally-macro-test': typeof NewsBitcoinSeptemberRallyMacroTestRoute
   '/news/ethereum-merge-two-years-later': typeof NewsEthereumMergeTwoYearsLaterRoute
   '/news/liquid-network-3400-btc-returned-320-million-incident': typeof NewsLiquidNetwork3400BtcReturned320MillionIncidentRoute
-  '/news/liquid-network-hack-4000-btc-withdrawal': typeof NewsLiquidNetworkHack4000BtcWithdrawalRoute
   '/news/oil-above-100-bitcoin-crypto-cpi-impact': typeof NewsOilAbove100BitcoinCryptoCpiImpactRoute
   '/news/should-cryptocurrency-be-regulated': typeof NewsShouldCryptocurrencyBeRegulatedRoute
   '/news/standard-chartered-uae-institutional-bitcoin-ether-trading': typeof NewsStandardCharteredUaeInstitutionalBitcoinEtherTradingRoute
@@ -1324,7 +1244,6 @@ export interface FileRoutesByTo {
   '/security/how-to-verify-a-crypto-transaction': typeof SecurityHowToVerifyACryptoTransactionRoute
   '/security/is-this-airdrop-a-scam': typeof SecurityIsThisAirdropAScamRoute
   '/security/private-key-vs-seed-phrase': typeof SecurityPrivateKeyVsSeedPhraseRoute
-  '/security/seed-phrase-storage-steel-vs-paper-vs-metal': typeof SecuritySeedPhraseStorageSteelVsPaperVsMetalRoute
   '/security/sim-swap-attacks-crypto-prevention': typeof SecuritySimSwapAttacksCryptoPreventionRoute
   '/security/two-factor-authentication-for-crypto': typeof SecurityTwoFactorAuthenticationForCryptoRoute
   '/security/what-happens-if-you-lose-your-hardware-wallet': typeof SecurityWhatHappensIfYouLoseYourHardwareWalletRoute
@@ -1375,17 +1294,13 @@ export interface FileRoutesById {
   '/bitcoin/bitcoin-wallets-complete-guide': typeof BitcoinBitcoinWalletsCompleteGuideRoute
   '/bitcoin/coinbase-vs-kraken-vs-binance-exchange-comparison': typeof BitcoinCoinbaseVsKrakenVsBinanceExchangeComparisonRoute
   '/bitcoin/common-bitcoin-wallet-scams': typeof BitcoinCommonBitcoinWalletScamsRoute
-  '/bitcoin/how-bitcoin-wallets-work': typeof BitcoinHowBitcoinWalletsWorkRoute
   '/bitcoin/how-do-bitcoin-etfs-affect-price': typeof BitcoinHowDoBitcoinEtfsAffectPriceRoute
   '/bitcoin/how-does-bitcoin-halving-work': typeof BitcoinHowDoesBitcoinHalvingWorkRoute
   '/bitcoin/how-to-buy-your-first-bitcoin-safely': typeof BitcoinHowToBuyYourFirstBitcoinSafelyRoute
   '/bitcoin/how-to-send-bitcoin-safely': typeof BitcoinHowToSendBitcoinSafelyRoute
   '/bitcoin/what-happens-if-you-lose-your-seed-phrase': typeof BitcoinWhatHappensIfYouLoseYourSeedPhraseRoute
   '/bitcoin/what-is-a-bitcoin-node': typeof BitcoinWhatIsABitcoinNodeRoute
-  '/bitcoin/what-is-a-bitcoin-seed-phrase': typeof BitcoinWhatIsABitcoinSeedPhraseRoute
-  '/bitcoin/what-is-a-bitcoin-wallet': typeof BitcoinWhatIsABitcoinWalletRoute
   '/bitcoin/what-is-bitcoin-mining': typeof BitcoinWhatIsBitcoinMiningRoute
-  '/bitcoin/what-is-the-bitcoin-halving': typeof BitcoinWhatIsTheBitcoinHalvingRoute
   '/bitcoin/when-is-the-bitcoin-halving': typeof BitcoinWhenIsTheBitcoinHalvingRoute
   '/bitcoin/why-bitcoin-mining-uses-so-much-energy': typeof BitcoinWhyBitcoinMiningUsesSoMuchEnergyRoute
   '/bitcoin/why-do-bond-yields-affect-bitcoin-price': typeof BitcoinWhyDoBondYieldsAffectBitcoinPriceRoute
@@ -1396,7 +1311,6 @@ export interface FileRoutesById {
   '/ethereum/ethereum-validators-explained': typeof EthereumEthereumValidatorsExplainedRoute
   '/ethereum/ethereum-vs-bitcoin': typeof EthereumEthereumVsBitcoinRoute
   '/ethereum/ethereum-wallets-explained': typeof EthereumEthereumWalletsExplainedRoute
-  '/ethereum/how-does-ethereum-staking-work': typeof EthereumHowDoesEthereumStakingWorkRoute
   '/ethereum/how-ethereum-works': typeof EthereumHowEthereumWorksRoute
   '/ethereum/how-to-convert-bitcoin-to-ethereum': typeof EthereumHowToConvertBitcoinToEthereumRoute
   '/ethereum/how-to-stake-eth-on-lido-vs-rocketpool': typeof EthereumHowToStakeEthOnLidoVsRocketpoolRoute
@@ -1434,7 +1348,6 @@ export interface FileRoutesById {
   '/guides/what-is-a-crypto-wallet-address': typeof GuidesWhatIsACryptoWalletAddressRoute
   '/guides/what-is-a-private-key': typeof GuidesWhatIsAPrivateKeyRoute
   '/guides/what-is-a-short-squeeze-crypto-explained': typeof GuidesWhatIsAShortSqueezeCryptoExplainedRoute
-  '/guides/what-is-a-smart-contract-explained': typeof GuidesWhatIsASmartContractExplainedRoute
   '/guides/what-is-a-stablecoin': typeof GuidesWhatIsAStablecoinRoute
   '/guides/what-is-a-wallet-address': typeof GuidesWhatIsAWalletAddressRoute
   '/guides/what-is-aml-in-crypto': typeof GuidesWhatIsAmlInCryptoRoute
@@ -1442,7 +1355,6 @@ export interface FileRoutesById {
   '/guides/what-is-kyc-in-cryptocurrency': typeof GuidesWhatIsKycInCryptocurrencyRoute
   '/guides/what-it-means-when-exchange-pauses-withdrawals': typeof GuidesWhatItMeansWhenExchangePausesWithdrawalsRoute
   '/guides/why-bitcoin-price-moves-more-than-stocks': typeof GuidesWhyBitcoinPriceMovesMoreThanStocksRoute
-  '/guides/why-crypto-regulation-matters': typeof GuidesWhyCryptoRegulationMattersRoute
   '/guides/why-governments-regulate-cryptocurrency': typeof GuidesWhyGovernmentsRegulateCryptocurrencyRoute
   '/news/bitcoin-etf-outflows-hawkish-fed-speech-crypto-rally': typeof NewsBitcoinEtfOutflowsHawkishFedSpeechCryptoRallyRoute
   '/news/bitcoin-jobs-report-etf-inflows-september-2026': typeof NewsBitcoinJobsReportEtfInflowsSeptember2026Route
@@ -1450,7 +1362,6 @@ export interface FileRoutesById {
   '/news/bitcoin-september-rally-macro-test': typeof NewsBitcoinSeptemberRallyMacroTestRoute
   '/news/ethereum-merge-two-years-later': typeof NewsEthereumMergeTwoYearsLaterRoute
   '/news/liquid-network-3400-btc-returned-320-million-incident': typeof NewsLiquidNetwork3400BtcReturned320MillionIncidentRoute
-  '/news/liquid-network-hack-4000-btc-withdrawal': typeof NewsLiquidNetworkHack4000BtcWithdrawalRoute
   '/news/oil-above-100-bitcoin-crypto-cpi-impact': typeof NewsOilAbove100BitcoinCryptoCpiImpactRoute
   '/news/should-cryptocurrency-be-regulated': typeof NewsShouldCryptocurrencyBeRegulatedRoute
   '/news/standard-chartered-uae-institutional-bitcoin-ether-trading': typeof NewsStandardCharteredUaeInstitutionalBitcoinEtherTradingRoute
@@ -1480,7 +1391,6 @@ export interface FileRoutesById {
   '/security/how-to-verify-a-crypto-transaction': typeof SecurityHowToVerifyACryptoTransactionRoute
   '/security/is-this-airdrop-a-scam': typeof SecurityIsThisAirdropAScamRoute
   '/security/private-key-vs-seed-phrase': typeof SecurityPrivateKeyVsSeedPhraseRoute
-  '/security/seed-phrase-storage-steel-vs-paper-vs-metal': typeof SecuritySeedPhraseStorageSteelVsPaperVsMetalRoute
   '/security/sim-swap-attacks-crypto-prevention': typeof SecuritySimSwapAttacksCryptoPreventionRoute
   '/security/two-factor-authentication-for-crypto': typeof SecurityTwoFactorAuthenticationForCryptoRoute
   '/security/what-happens-if-you-lose-your-hardware-wallet': typeof SecurityWhatHappensIfYouLoseYourHardwareWalletRoute
@@ -1532,17 +1442,13 @@ export interface FileRouteTypes {
     | '/bitcoin/bitcoin-wallets-complete-guide'
     | '/bitcoin/coinbase-vs-kraken-vs-binance-exchange-comparison'
     | '/bitcoin/common-bitcoin-wallet-scams'
-    | '/bitcoin/how-bitcoin-wallets-work'
     | '/bitcoin/how-do-bitcoin-etfs-affect-price'
     | '/bitcoin/how-does-bitcoin-halving-work'
     | '/bitcoin/how-to-buy-your-first-bitcoin-safely'
     | '/bitcoin/how-to-send-bitcoin-safely'
     | '/bitcoin/what-happens-if-you-lose-your-seed-phrase'
     | '/bitcoin/what-is-a-bitcoin-node'
-    | '/bitcoin/what-is-a-bitcoin-seed-phrase'
-    | '/bitcoin/what-is-a-bitcoin-wallet'
     | '/bitcoin/what-is-bitcoin-mining'
-    | '/bitcoin/what-is-the-bitcoin-halving'
     | '/bitcoin/when-is-the-bitcoin-halving'
     | '/bitcoin/why-bitcoin-mining-uses-so-much-energy'
     | '/bitcoin/why-do-bond-yields-affect-bitcoin-price'
@@ -1553,7 +1459,6 @@ export interface FileRouteTypes {
     | '/ethereum/ethereum-validators-explained'
     | '/ethereum/ethereum-vs-bitcoin'
     | '/ethereum/ethereum-wallets-explained'
-    | '/ethereum/how-does-ethereum-staking-work'
     | '/ethereum/how-ethereum-works'
     | '/ethereum/how-to-convert-bitcoin-to-ethereum'
     | '/ethereum/how-to-stake-eth-on-lido-vs-rocketpool'
@@ -1591,7 +1496,6 @@ export interface FileRouteTypes {
     | '/guides/what-is-a-crypto-wallet-address'
     | '/guides/what-is-a-private-key'
     | '/guides/what-is-a-short-squeeze-crypto-explained'
-    | '/guides/what-is-a-smart-contract-explained'
     | '/guides/what-is-a-stablecoin'
     | '/guides/what-is-a-wallet-address'
     | '/guides/what-is-aml-in-crypto'
@@ -1599,7 +1503,6 @@ export interface FileRouteTypes {
     | '/guides/what-is-kyc-in-cryptocurrency'
     | '/guides/what-it-means-when-exchange-pauses-withdrawals'
     | '/guides/why-bitcoin-price-moves-more-than-stocks'
-    | '/guides/why-crypto-regulation-matters'
     | '/guides/why-governments-regulate-cryptocurrency'
     | '/news/bitcoin-etf-outflows-hawkish-fed-speech-crypto-rally'
     | '/news/bitcoin-jobs-report-etf-inflows-september-2026'
@@ -1607,7 +1510,6 @@ export interface FileRouteTypes {
     | '/news/bitcoin-september-rally-macro-test'
     | '/news/ethereum-merge-two-years-later'
     | '/news/liquid-network-3400-btc-returned-320-million-incident'
-    | '/news/liquid-network-hack-4000-btc-withdrawal'
     | '/news/oil-above-100-bitcoin-crypto-cpi-impact'
     | '/news/should-cryptocurrency-be-regulated'
     | '/news/standard-chartered-uae-institutional-bitcoin-ether-trading'
@@ -1637,7 +1539,6 @@ export interface FileRouteTypes {
     | '/security/how-to-verify-a-crypto-transaction'
     | '/security/is-this-airdrop-a-scam'
     | '/security/private-key-vs-seed-phrase'
-    | '/security/seed-phrase-storage-steel-vs-paper-vs-metal'
     | '/security/sim-swap-attacks-crypto-prevention'
     | '/security/two-factor-authentication-for-crypto'
     | '/security/what-happens-if-you-lose-your-hardware-wallet'
@@ -1676,17 +1577,13 @@ export interface FileRouteTypes {
     | '/bitcoin/bitcoin-wallets-complete-guide'
     | '/bitcoin/coinbase-vs-kraken-vs-binance-exchange-comparison'
     | '/bitcoin/common-bitcoin-wallet-scams'
-    | '/bitcoin/how-bitcoin-wallets-work'
     | '/bitcoin/how-do-bitcoin-etfs-affect-price'
     | '/bitcoin/how-does-bitcoin-halving-work'
     | '/bitcoin/how-to-buy-your-first-bitcoin-safely'
     | '/bitcoin/how-to-send-bitcoin-safely'
     | '/bitcoin/what-happens-if-you-lose-your-seed-phrase'
     | '/bitcoin/what-is-a-bitcoin-node'
-    | '/bitcoin/what-is-a-bitcoin-seed-phrase'
-    | '/bitcoin/what-is-a-bitcoin-wallet'
     | '/bitcoin/what-is-bitcoin-mining'
-    | '/bitcoin/what-is-the-bitcoin-halving'
     | '/bitcoin/when-is-the-bitcoin-halving'
     | '/bitcoin/why-bitcoin-mining-uses-so-much-energy'
     | '/bitcoin/why-do-bond-yields-affect-bitcoin-price'
@@ -1697,7 +1594,6 @@ export interface FileRouteTypes {
     | '/ethereum/ethereum-validators-explained'
     | '/ethereum/ethereum-vs-bitcoin'
     | '/ethereum/ethereum-wallets-explained'
-    | '/ethereum/how-does-ethereum-staking-work'
     | '/ethereum/how-ethereum-works'
     | '/ethereum/how-to-convert-bitcoin-to-ethereum'
     | '/ethereum/how-to-stake-eth-on-lido-vs-rocketpool'
@@ -1735,7 +1631,6 @@ export interface FileRouteTypes {
     | '/guides/what-is-a-crypto-wallet-address'
     | '/guides/what-is-a-private-key'
     | '/guides/what-is-a-short-squeeze-crypto-explained'
-    | '/guides/what-is-a-smart-contract-explained'
     | '/guides/what-is-a-stablecoin'
     | '/guides/what-is-a-wallet-address'
     | '/guides/what-is-aml-in-crypto'
@@ -1743,7 +1638,6 @@ export interface FileRouteTypes {
     | '/guides/what-is-kyc-in-cryptocurrency'
     | '/guides/what-it-means-when-exchange-pauses-withdrawals'
     | '/guides/why-bitcoin-price-moves-more-than-stocks'
-    | '/guides/why-crypto-regulation-matters'
     | '/guides/why-governments-regulate-cryptocurrency'
     | '/news/bitcoin-etf-outflows-hawkish-fed-speech-crypto-rally'
     | '/news/bitcoin-jobs-report-etf-inflows-september-2026'
@@ -1751,7 +1645,6 @@ export interface FileRouteTypes {
     | '/news/bitcoin-september-rally-macro-test'
     | '/news/ethereum-merge-two-years-later'
     | '/news/liquid-network-3400-btc-returned-320-million-incident'
-    | '/news/liquid-network-hack-4000-btc-withdrawal'
     | '/news/oil-above-100-bitcoin-crypto-cpi-impact'
     | '/news/should-cryptocurrency-be-regulated'
     | '/news/standard-chartered-uae-institutional-bitcoin-ether-trading'
@@ -1781,7 +1674,6 @@ export interface FileRouteTypes {
     | '/security/how-to-verify-a-crypto-transaction'
     | '/security/is-this-airdrop-a-scam'
     | '/security/private-key-vs-seed-phrase'
-    | '/security/seed-phrase-storage-steel-vs-paper-vs-metal'
     | '/security/sim-swap-attacks-crypto-prevention'
     | '/security/two-factor-authentication-for-crypto'
     | '/security/what-happens-if-you-lose-your-hardware-wallet'
@@ -1831,17 +1723,13 @@ export interface FileRouteTypes {
     | '/bitcoin/bitcoin-wallets-complete-guide'
     | '/bitcoin/coinbase-vs-kraken-vs-binance-exchange-comparison'
     | '/bitcoin/common-bitcoin-wallet-scams'
-    | '/bitcoin/how-bitcoin-wallets-work'
     | '/bitcoin/how-do-bitcoin-etfs-affect-price'
     | '/bitcoin/how-does-bitcoin-halving-work'
     | '/bitcoin/how-to-buy-your-first-bitcoin-safely'
     | '/bitcoin/how-to-send-bitcoin-safely'
     | '/bitcoin/what-happens-if-you-lose-your-seed-phrase'
     | '/bitcoin/what-is-a-bitcoin-node'
-    | '/bitcoin/what-is-a-bitcoin-seed-phrase'
-    | '/bitcoin/what-is-a-bitcoin-wallet'
     | '/bitcoin/what-is-bitcoin-mining'
-    | '/bitcoin/what-is-the-bitcoin-halving'
     | '/bitcoin/when-is-the-bitcoin-halving'
     | '/bitcoin/why-bitcoin-mining-uses-so-much-energy'
     | '/bitcoin/why-do-bond-yields-affect-bitcoin-price'
@@ -1852,7 +1740,6 @@ export interface FileRouteTypes {
     | '/ethereum/ethereum-validators-explained'
     | '/ethereum/ethereum-vs-bitcoin'
     | '/ethereum/ethereum-wallets-explained'
-    | '/ethereum/how-does-ethereum-staking-work'
     | '/ethereum/how-ethereum-works'
     | '/ethereum/how-to-convert-bitcoin-to-ethereum'
     | '/ethereum/how-to-stake-eth-on-lido-vs-rocketpool'
@@ -1890,7 +1777,6 @@ export interface FileRouteTypes {
     | '/guides/what-is-a-crypto-wallet-address'
     | '/guides/what-is-a-private-key'
     | '/guides/what-is-a-short-squeeze-crypto-explained'
-    | '/guides/what-is-a-smart-contract-explained'
     | '/guides/what-is-a-stablecoin'
     | '/guides/what-is-a-wallet-address'
     | '/guides/what-is-aml-in-crypto'
@@ -1898,7 +1784,6 @@ export interface FileRouteTypes {
     | '/guides/what-is-kyc-in-cryptocurrency'
     | '/guides/what-it-means-when-exchange-pauses-withdrawals'
     | '/guides/why-bitcoin-price-moves-more-than-stocks'
-    | '/guides/why-crypto-regulation-matters'
     | '/guides/why-governments-regulate-cryptocurrency'
     | '/news/bitcoin-etf-outflows-hawkish-fed-speech-crypto-rally'
     | '/news/bitcoin-jobs-report-etf-inflows-september-2026'
@@ -1906,7 +1791,6 @@ export interface FileRouteTypes {
     | '/news/bitcoin-september-rally-macro-test'
     | '/news/ethereum-merge-two-years-later'
     | '/news/liquid-network-3400-btc-returned-320-million-incident'
-    | '/news/liquid-network-hack-4000-btc-withdrawal'
     | '/news/oil-above-100-bitcoin-crypto-cpi-impact'
     | '/news/should-cryptocurrency-be-regulated'
     | '/news/standard-chartered-uae-institutional-bitcoin-ether-trading'
@@ -1936,7 +1820,6 @@ export interface FileRouteTypes {
     | '/security/how-to-verify-a-crypto-transaction'
     | '/security/is-this-airdrop-a-scam'
     | '/security/private-key-vs-seed-phrase'
-    | '/security/seed-phrase-storage-steel-vs-paper-vs-metal'
     | '/security/sim-swap-attacks-crypto-prevention'
     | '/security/two-factor-authentication-for-crypto'
     | '/security/what-happens-if-you-lose-your-hardware-wallet'
@@ -2207,13 +2090,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BitcoinCommonBitcoinWalletScamsRouteImport
       parentRoute: typeof BitcoinRoute
     }
-    '/bitcoin/how-bitcoin-wallets-work': {
-      id: '/bitcoin/how-bitcoin-wallets-work'
-      path: '/how-bitcoin-wallets-work'
-      fullPath: '/bitcoin/how-bitcoin-wallets-work'
-      preLoaderRoute: typeof BitcoinHowBitcoinWalletsWorkRouteImport
-      parentRoute: typeof BitcoinRoute
-    }
     '/bitcoin/how-do-bitcoin-etfs-affect-price': {
       id: '/bitcoin/how-do-bitcoin-etfs-affect-price'
       path: '/how-do-bitcoin-etfs-affect-price'
@@ -2256,32 +2132,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BitcoinWhatIsABitcoinNodeRouteImport
       parentRoute: typeof BitcoinRoute
     }
-    '/bitcoin/what-is-a-bitcoin-seed-phrase': {
-      id: '/bitcoin/what-is-a-bitcoin-seed-phrase'
-      path: '/what-is-a-bitcoin-seed-phrase'
-      fullPath: '/bitcoin/what-is-a-bitcoin-seed-phrase'
-      preLoaderRoute: typeof BitcoinWhatIsABitcoinSeedPhraseRouteImport
-      parentRoute: typeof BitcoinRoute
-    }
-    '/bitcoin/what-is-a-bitcoin-wallet': {
-      id: '/bitcoin/what-is-a-bitcoin-wallet'
-      path: '/what-is-a-bitcoin-wallet'
-      fullPath: '/bitcoin/what-is-a-bitcoin-wallet'
-      preLoaderRoute: typeof BitcoinWhatIsABitcoinWalletRouteImport
-      parentRoute: typeof BitcoinRoute
-    }
     '/bitcoin/what-is-bitcoin-mining': {
       id: '/bitcoin/what-is-bitcoin-mining'
       path: '/what-is-bitcoin-mining'
       fullPath: '/bitcoin/what-is-bitcoin-mining'
       preLoaderRoute: typeof BitcoinWhatIsBitcoinMiningRouteImport
-      parentRoute: typeof BitcoinRoute
-    }
-    '/bitcoin/what-is-the-bitcoin-halving': {
-      id: '/bitcoin/what-is-the-bitcoin-halving'
-      path: '/what-is-the-bitcoin-halving'
-      fullPath: '/bitcoin/what-is-the-bitcoin-halving'
-      preLoaderRoute: typeof BitcoinWhatIsTheBitcoinHalvingRouteImport
       parentRoute: typeof BitcoinRoute
     }
     '/bitcoin/when-is-the-bitcoin-halving': {
@@ -2373,13 +2228,6 @@ declare module '@tanstack/react-router' {
       path: '/ethereum-wallets-explained'
       fullPath: '/ethereum/ethereum-wallets-explained'
       preLoaderRoute: typeof EthereumEthereumWalletsExplainedRouteImport
-      parentRoute: typeof EthereumRoute
-    }
-    '/ethereum/how-does-ethereum-staking-work': {
-      id: '/ethereum/how-does-ethereum-staking-work'
-      path: '/how-does-ethereum-staking-work'
-      fullPath: '/ethereum/how-does-ethereum-staking-work'
-      preLoaderRoute: typeof EthereumHowDoesEthereumStakingWorkRouteImport
       parentRoute: typeof EthereumRoute
     }
     '/ethereum/how-ethereum-works': {
@@ -2655,13 +2503,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GuidesWhatIsAShortSqueezeCryptoExplainedRouteImport
       parentRoute: typeof GuidesRoute
     }
-    '/guides/what-is-a-smart-contract-explained': {
-      id: '/guides/what-is-a-smart-contract-explained'
-      path: '/what-is-a-smart-contract-explained'
-      fullPath: '/guides/what-is-a-smart-contract-explained'
-      preLoaderRoute: typeof GuidesWhatIsASmartContractExplainedRouteImport
-      parentRoute: typeof GuidesRoute
-    }
     '/guides/what-is-a-stablecoin': {
       id: '/guides/what-is-a-stablecoin'
       path: '/what-is-a-stablecoin'
@@ -2709,13 +2550,6 @@ declare module '@tanstack/react-router' {
       path: '/why-bitcoin-price-moves-more-than-stocks'
       fullPath: '/guides/why-bitcoin-price-moves-more-than-stocks'
       preLoaderRoute: typeof GuidesWhyBitcoinPriceMovesMoreThanStocksRouteImport
-      parentRoute: typeof GuidesRoute
-    }
-    '/guides/why-crypto-regulation-matters': {
-      id: '/guides/why-crypto-regulation-matters'
-      path: '/why-crypto-regulation-matters'
-      fullPath: '/guides/why-crypto-regulation-matters'
-      preLoaderRoute: typeof GuidesWhyCryptoRegulationMattersRouteImport
       parentRoute: typeof GuidesRoute
     }
     '/guides/why-governments-regulate-cryptocurrency': {
@@ -2779,13 +2613,6 @@ declare module '@tanstack/react-router' {
       path: '/liquid-network-3400-btc-returned-320-million-incident'
       fullPath: '/news/liquid-network-3400-btc-returned-320-million-incident'
       preLoaderRoute: typeof NewsLiquidNetwork3400BtcReturned320MillionIncidentRouteImport
-      parentRoute: typeof NewsRoute
-    }
-    '/news/liquid-network-hack-4000-btc-withdrawal': {
-      id: '/news/liquid-network-hack-4000-btc-withdrawal'
-      path: '/liquid-network-hack-4000-btc-withdrawal'
-      fullPath: '/news/liquid-network-hack-4000-btc-withdrawal'
-      preLoaderRoute: typeof NewsLiquidNetworkHack4000BtcWithdrawalRouteImport
       parentRoute: typeof NewsRoute
     }
     '/news/oil-above-100-bitcoin-crypto-cpi-impact': {
@@ -2998,13 +2825,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SecurityPrivateKeyVsSeedPhraseRouteImport
       parentRoute: typeof SecurityRoute
     }
-    '/security/seed-phrase-storage-steel-vs-paper-vs-metal': {
-      id: '/security/seed-phrase-storage-steel-vs-paper-vs-metal'
-      path: '/seed-phrase-storage-steel-vs-paper-vs-metal'
-      fullPath: '/security/seed-phrase-storage-steel-vs-paper-vs-metal'
-      preLoaderRoute: typeof SecuritySeedPhraseStorageSteelVsPaperVsMetalRouteImport
-      parentRoute: typeof SecurityRoute
-    }
     '/security/sim-swap-attacks-crypto-prevention': {
       id: '/security/sim-swap-attacks-crypto-prevention'
       path: '/sim-swap-attacks-crypto-prevention'
@@ -3081,17 +2901,13 @@ interface BitcoinRouteChildren {
   BitcoinBitcoinWalletsCompleteGuideRoute: typeof BitcoinBitcoinWalletsCompleteGuideRoute
   BitcoinCoinbaseVsKrakenVsBinanceExchangeComparisonRoute: typeof BitcoinCoinbaseVsKrakenVsBinanceExchangeComparisonRoute
   BitcoinCommonBitcoinWalletScamsRoute: typeof BitcoinCommonBitcoinWalletScamsRoute
-  BitcoinHowBitcoinWalletsWorkRoute: typeof BitcoinHowBitcoinWalletsWorkRoute
   BitcoinHowDoBitcoinEtfsAffectPriceRoute: typeof BitcoinHowDoBitcoinEtfsAffectPriceRoute
   BitcoinHowDoesBitcoinHalvingWorkRoute: typeof BitcoinHowDoesBitcoinHalvingWorkRoute
   BitcoinHowToBuyYourFirstBitcoinSafelyRoute: typeof BitcoinHowToBuyYourFirstBitcoinSafelyRoute
   BitcoinHowToSendBitcoinSafelyRoute: typeof BitcoinHowToSendBitcoinSafelyRoute
   BitcoinWhatHappensIfYouLoseYourSeedPhraseRoute: typeof BitcoinWhatHappensIfYouLoseYourSeedPhraseRoute
   BitcoinWhatIsABitcoinNodeRoute: typeof BitcoinWhatIsABitcoinNodeRoute
-  BitcoinWhatIsABitcoinSeedPhraseRoute: typeof BitcoinWhatIsABitcoinSeedPhraseRoute
-  BitcoinWhatIsABitcoinWalletRoute: typeof BitcoinWhatIsABitcoinWalletRoute
   BitcoinWhatIsBitcoinMiningRoute: typeof BitcoinWhatIsBitcoinMiningRoute
-  BitcoinWhatIsTheBitcoinHalvingRoute: typeof BitcoinWhatIsTheBitcoinHalvingRoute
   BitcoinWhenIsTheBitcoinHalvingRoute: typeof BitcoinWhenIsTheBitcoinHalvingRoute
   BitcoinWhyBitcoinMiningUsesSoMuchEnergyRoute: typeof BitcoinWhyBitcoinMiningUsesSoMuchEnergyRoute
   BitcoinWhyDoBondYieldsAffectBitcoinPriceRoute: typeof BitcoinWhyDoBondYieldsAffectBitcoinPriceRoute
@@ -3108,7 +2924,6 @@ const BitcoinRouteChildren: BitcoinRouteChildren = {
   BitcoinCoinbaseVsKrakenVsBinanceExchangeComparisonRoute:
     BitcoinCoinbaseVsKrakenVsBinanceExchangeComparisonRoute,
   BitcoinCommonBitcoinWalletScamsRoute: BitcoinCommonBitcoinWalletScamsRoute,
-  BitcoinHowBitcoinWalletsWorkRoute: BitcoinHowBitcoinWalletsWorkRoute,
   BitcoinHowDoBitcoinEtfsAffectPriceRoute:
     BitcoinHowDoBitcoinEtfsAffectPriceRoute,
   BitcoinHowDoesBitcoinHalvingWorkRoute: BitcoinHowDoesBitcoinHalvingWorkRoute,
@@ -3118,10 +2933,7 @@ const BitcoinRouteChildren: BitcoinRouteChildren = {
   BitcoinWhatHappensIfYouLoseYourSeedPhraseRoute:
     BitcoinWhatHappensIfYouLoseYourSeedPhraseRoute,
   BitcoinWhatIsABitcoinNodeRoute: BitcoinWhatIsABitcoinNodeRoute,
-  BitcoinWhatIsABitcoinSeedPhraseRoute: BitcoinWhatIsABitcoinSeedPhraseRoute,
-  BitcoinWhatIsABitcoinWalletRoute: BitcoinWhatIsABitcoinWalletRoute,
   BitcoinWhatIsBitcoinMiningRoute: BitcoinWhatIsBitcoinMiningRoute,
-  BitcoinWhatIsTheBitcoinHalvingRoute: BitcoinWhatIsTheBitcoinHalvingRoute,
   BitcoinWhenIsTheBitcoinHalvingRoute: BitcoinWhenIsTheBitcoinHalvingRoute,
   BitcoinWhyBitcoinMiningUsesSoMuchEnergyRoute:
     BitcoinWhyBitcoinMiningUsesSoMuchEnergyRoute,
@@ -3161,7 +2973,6 @@ interface EthereumRouteChildren {
   EthereumEthereumValidatorsExplainedRoute: typeof EthereumEthereumValidatorsExplainedRoute
   EthereumEthereumVsBitcoinRoute: typeof EthereumEthereumVsBitcoinRoute
   EthereumEthereumWalletsExplainedRoute: typeof EthereumEthereumWalletsExplainedRoute
-  EthereumHowDoesEthereumStakingWorkRoute: typeof EthereumHowDoesEthereumStakingWorkRoute
   EthereumHowEthereumWorksRoute: typeof EthereumHowEthereumWorksRoute
   EthereumHowToConvertBitcoinToEthereumRoute: typeof EthereumHowToConvertBitcoinToEthereumRoute
   EthereumHowToStakeEthOnLidoVsRocketpoolRoute: typeof EthereumHowToStakeEthOnLidoVsRocketpoolRoute
@@ -3188,8 +2999,6 @@ const EthereumRouteChildren: EthereumRouteChildren = {
     EthereumEthereumValidatorsExplainedRoute,
   EthereumEthereumVsBitcoinRoute: EthereumEthereumVsBitcoinRoute,
   EthereumEthereumWalletsExplainedRoute: EthereumEthereumWalletsExplainedRoute,
-  EthereumHowDoesEthereumStakingWorkRoute:
-    EthereumHowDoesEthereumStakingWorkRoute,
   EthereumHowEthereumWorksRoute: EthereumHowEthereumWorksRoute,
   EthereumHowToConvertBitcoinToEthereumRoute:
     EthereumHowToConvertBitcoinToEthereumRoute,
@@ -3250,7 +3059,6 @@ interface GuidesRouteChildren {
   GuidesWhatIsACryptoWalletAddressRoute: typeof GuidesWhatIsACryptoWalletAddressRoute
   GuidesWhatIsAPrivateKeyRoute: typeof GuidesWhatIsAPrivateKeyRoute
   GuidesWhatIsAShortSqueezeCryptoExplainedRoute: typeof GuidesWhatIsAShortSqueezeCryptoExplainedRoute
-  GuidesWhatIsASmartContractExplainedRoute: typeof GuidesWhatIsASmartContractExplainedRoute
   GuidesWhatIsAStablecoinRoute: typeof GuidesWhatIsAStablecoinRoute
   GuidesWhatIsAWalletAddressRoute: typeof GuidesWhatIsAWalletAddressRoute
   GuidesWhatIsAmlInCryptoRoute: typeof GuidesWhatIsAmlInCryptoRoute
@@ -3258,7 +3066,6 @@ interface GuidesRouteChildren {
   GuidesWhatIsKycInCryptocurrencyRoute: typeof GuidesWhatIsKycInCryptocurrencyRoute
   GuidesWhatItMeansWhenExchangePausesWithdrawalsRoute: typeof GuidesWhatItMeansWhenExchangePausesWithdrawalsRoute
   GuidesWhyBitcoinPriceMovesMoreThanStocksRoute: typeof GuidesWhyBitcoinPriceMovesMoreThanStocksRoute
-  GuidesWhyCryptoRegulationMattersRoute: typeof GuidesWhyCryptoRegulationMattersRoute
   GuidesWhyGovernmentsRegulateCryptocurrencyRoute: typeof GuidesWhyGovernmentsRegulateCryptocurrencyRoute
   GuidesIndexRoute: typeof GuidesIndexRoute
 }
@@ -3312,8 +3119,6 @@ const GuidesRouteChildren: GuidesRouteChildren = {
   GuidesWhatIsAPrivateKeyRoute: GuidesWhatIsAPrivateKeyRoute,
   GuidesWhatIsAShortSqueezeCryptoExplainedRoute:
     GuidesWhatIsAShortSqueezeCryptoExplainedRoute,
-  GuidesWhatIsASmartContractExplainedRoute:
-    GuidesWhatIsASmartContractExplainedRoute,
   GuidesWhatIsAStablecoinRoute: GuidesWhatIsAStablecoinRoute,
   GuidesWhatIsAWalletAddressRoute: GuidesWhatIsAWalletAddressRoute,
   GuidesWhatIsAmlInCryptoRoute: GuidesWhatIsAmlInCryptoRoute,
@@ -3324,7 +3129,6 @@ const GuidesRouteChildren: GuidesRouteChildren = {
     GuidesWhatItMeansWhenExchangePausesWithdrawalsRoute,
   GuidesWhyBitcoinPriceMovesMoreThanStocksRoute:
     GuidesWhyBitcoinPriceMovesMoreThanStocksRoute,
-  GuidesWhyCryptoRegulationMattersRoute: GuidesWhyCryptoRegulationMattersRoute,
   GuidesWhyGovernmentsRegulateCryptocurrencyRoute:
     GuidesWhyGovernmentsRegulateCryptocurrencyRoute,
   GuidesIndexRoute: GuidesIndexRoute,
@@ -3350,7 +3154,6 @@ interface NewsRouteChildren {
   NewsBitcoinSeptemberRallyMacroTestRoute: typeof NewsBitcoinSeptemberRallyMacroTestRoute
   NewsEthereumMergeTwoYearsLaterRoute: typeof NewsEthereumMergeTwoYearsLaterRoute
   NewsLiquidNetwork3400BtcReturned320MillionIncidentRoute: typeof NewsLiquidNetwork3400BtcReturned320MillionIncidentRoute
-  NewsLiquidNetworkHack4000BtcWithdrawalRoute: typeof NewsLiquidNetworkHack4000BtcWithdrawalRoute
   NewsOilAbove100BitcoinCryptoCpiImpactRoute: typeof NewsOilAbove100BitcoinCryptoCpiImpactRoute
   NewsShouldCryptocurrencyBeRegulatedRoute: typeof NewsShouldCryptocurrencyBeRegulatedRoute
   NewsStandardCharteredUaeInstitutionalBitcoinEtherTradingRoute: typeof NewsStandardCharteredUaeInstitutionalBitcoinEtherTradingRoute
@@ -3373,8 +3176,6 @@ const NewsRouteChildren: NewsRouteChildren = {
   NewsEthereumMergeTwoYearsLaterRoute: NewsEthereumMergeTwoYearsLaterRoute,
   NewsLiquidNetwork3400BtcReturned320MillionIncidentRoute:
     NewsLiquidNetwork3400BtcReturned320MillionIncidentRoute,
-  NewsLiquidNetworkHack4000BtcWithdrawalRoute:
-    NewsLiquidNetworkHack4000BtcWithdrawalRoute,
   NewsOilAbove100BitcoinCryptoCpiImpactRoute:
     NewsOilAbove100BitcoinCryptoCpiImpactRoute,
   NewsShouldCryptocurrencyBeRegulatedRoute:
@@ -3416,7 +3217,6 @@ interface SecurityRouteChildren {
   SecurityHowToVerifyACryptoTransactionRoute: typeof SecurityHowToVerifyACryptoTransactionRoute
   SecurityIsThisAirdropAScamRoute: typeof SecurityIsThisAirdropAScamRoute
   SecurityPrivateKeyVsSeedPhraseRoute: typeof SecurityPrivateKeyVsSeedPhraseRoute
-  SecuritySeedPhraseStorageSteelVsPaperVsMetalRoute: typeof SecuritySeedPhraseStorageSteelVsPaperVsMetalRoute
   SecuritySimSwapAttacksCryptoPreventionRoute: typeof SecuritySimSwapAttacksCryptoPreventionRoute
   SecurityTwoFactorAuthenticationForCryptoRoute: typeof SecurityTwoFactorAuthenticationForCryptoRoute
   SecurityWhatHappensIfYouLoseYourHardwareWalletRoute: typeof SecurityWhatHappensIfYouLoseYourHardwareWalletRoute
@@ -3461,8 +3261,6 @@ const SecurityRouteChildren: SecurityRouteChildren = {
     SecurityHowToVerifyACryptoTransactionRoute,
   SecurityIsThisAirdropAScamRoute: SecurityIsThisAirdropAScamRoute,
   SecurityPrivateKeyVsSeedPhraseRoute: SecurityPrivateKeyVsSeedPhraseRoute,
-  SecuritySeedPhraseStorageSteelVsPaperVsMetalRoute:
-    SecuritySeedPhraseStorageSteelVsPaperVsMetalRoute,
   SecuritySimSwapAttacksCryptoPreventionRoute:
     SecuritySimSwapAttacksCryptoPreventionRoute,
   SecurityTwoFactorAuthenticationForCryptoRoute:
@@ -3518,3 +3316,13 @@ const rootRouteChildren: RootRouteChildren = {
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}

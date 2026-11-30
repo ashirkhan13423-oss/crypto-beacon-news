@@ -27,6 +27,16 @@ const PUBLIC_DIR = path.join(process.cwd(), 'public');
 // ── 1. Read redirect sources from vercel.json ─────────────────────────────────
 const vercelJson = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'vercel.json'), 'utf8'));
 
+
+const GONE_PATHS = new Set([
+  '/news/bitcoin-fed-rate-hike-jobs-report-september-2026',
+  '/news/bitcoin-jobs-report-september-2026-fed-rate-risk',
+  '/news/notebooklm-review-2026-gemini-notebook-ai-research-tool',
+  '/news/what-is-a-blockchain-fork',
+  '/news/what-it-means-when-exchange-pauses-withdrawals',
+  '/news/why-bitcoin-price-moves-more-than-stocks',
+]);
+
 const redirectSources = new Set(
   (vercelJson.redirects || [])
     // Skip host-conditional redirects (they have a `has` condition)
@@ -67,6 +77,11 @@ for (const f of files) {
   const source   = fs.readFileSync(filePath, 'utf8');
 
   // Skip: vercel.json redirect source
+  if (GONE_PATHS.has(slug)) {
+    removed.push({ slug, reason: "410 permanently removed route" });
+    continue;
+  }
+
   if (redirectSources.has(slug)) {
     removed.push({ slug, reason: 'vercel.json redirect source' });
     continue;
